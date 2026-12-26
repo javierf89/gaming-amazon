@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gaming Amazon — Todo el gaming al precio más bajo en vivo y con cupones</title>
+  <meta name="description" content="Radar en vivo de todos los productos gaming de Amazon: mouses, teclados mecánicos, headsets, monitores, mandos, consolas, componentes/SSD, laptops, streaming y sillas. Con filtros por plataforma, marca y cupones.">
+  <meta property="og:title" content="Gaming Amazon — Radar en Vivo de Precios y Cupones">
+  <meta property="og:description" content="Todos los productos gaming de Amazon actualizados en vivo, ordenados de menor a mayor precio, con enlaces directos ASIN y cupones activos.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" id="brand-link" aria-label="Gaming Amazon inicio">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="2" y="8" width="28" height="16" rx="8" fill="currentColor"/>
+            <path d="M10.5 13v6M7.5 16h6" stroke="var(--surface)" stroke-width="2.2" stroke-linecap="round"/>
+            <circle cx="21" cy="14" r="1.6" fill="var(--accent)"/>
+            <circle cx="24" cy="17.5" r="1.6" fill="var(--surface)"/>
+            <circle cx="18.5" cy="17.5" r="1.6" fill="var(--surface)"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>Gaming Amazon</strong>
+          <small>Todo el gaming en vivo · cupones</small>
+        </span>
+      </a>
+
+      <div class="header-actions">
+        <div class="live-indicator" id="live-indicator" aria-live="polite">
+          <span class="live-dot" id="live-dot" aria-hidden="true"></span>
+          <span id="live-status-text">Cargando...</span>
+        </div>
+
+        <button type="button" class="btn btn-auto btn-sm is-active" id="auto-refresh-toggle" aria-pressed="true" title="Activar o pausar actualización automática en vivo">
+          <span id="auto-refresh-label">Auto</span>
+        </button>
+
+        <button type="button" class="btn btn-secondary btn-sm" id="refresh-btn" title="Actualizar en vivo ahora">
+          <svg class="icon-spin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12a9 9 0 1 1-2.64-6.36"/>
+            <path d="M21 3v6h-6"/>
+          </svg>
+          <span>Actualizar ahora</span>
+        </button>
+
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Cambiar entre tema claro y oscuro" title="Cambiar tema">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1>Todo el gaming de Amazon al precio más bajo, en vivo y con cupones</h1>
+          <p class="hero-subtitle">
+            Mouses, teclados mecánicos, headsets, monitores, mandos, consolas, juegos, componentes/SSD, laptops, streaming y sillas. Filtra por plataforma, marca, descuento o atributo y salta directo a Amazon.
+          </p>
+          <div class="hero-cta-row">
+            <a href="#ofertas" class="btn btn-primary" id="hero-deals-cta">Explorar productos</a>
+            <a href="#amazon-builder" class="btn btn-ghost" id="hero-builder-cta">Generador directo Amazon ↓</a>
+          </div>
+        </div>
+
+        <div class="metrics-strip" aria-label="Resumen de ofertas actuales">
+          <div class="metric-cell">
+            <span class="metric-label">Más barato hoy</span>
+            <strong class="metric-value mono" id="metric-cheapest">—</strong>
+          </div>
+          <div class="metric-cell">
+            <span class="metric-label">Productos activos</span>
+            <strong class="metric-value mono" id="metric-total">—</strong>
+          </div>
+          <button type="button" class="metric-cell metric-cell-action" id="metric-coupons-btn" title="Filtrar solo productos con cupón">
+            <span class="metric-label">Con cupón</span>
+            <strong class="metric-value metric-coupon mono" id="metric-coupons">—</strong>
+            <span class="metric-hint">Filtrar</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="controls-band" aria-label="Filtros y búsqueda en vivo de productos gaming">
+      <div class="container controls-inner">
+        <!-- Row 1: Search + Live Search + Coupon Select + Sort + Currency + Filters Toggle -->
+        <div class="controls-top-row">
+          <form class="search-combo" id="live-search-form" role="search">
+            <div class="search-field">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"/>
+                <path d="m21 21-4.3-4.3"/>
+              </svg>
+              <input type="search" id="search-input" placeholder="Buscar marca, modelo o juego (Razer, DualSense, OLED, SSD...)" aria-label="Buscar productos gaming">
+            </div>
+            <button type="submit" class="btn btn-primary btn-search-live" id="live-search-btn" title="Buscar ofertas gaming adicionales en vivo">
+              <span>Buscar en vivo</span>
+            </button>
+          </form>
+
+          <div class="select-wrap">
+            <label for="coupon-filter-select" class="sr-only">Filtrar por cupón</label>
+            <select id="coupon-filter-select" aria-label="Filtrar por cupón">
+              <option value="all">Todos los cupones</option>
+              <option value="any">Solo con cupón (todos)</option>
+              <option value="code">Solo código promocional</option>
+              <option value="clip">Solo cupón en página</option>
+            </select>
+          </div>
+
+          <div class="select-wrap">
+            <label for="sort-select" class="sr-only">Ordenar resultados</label>
+            <select id="sort-select" aria-label="Ordenar resultados">
+              <option value="price-asc">Más baratos primero</option>
+              <option value="price-desc">Más caros primero</option>
+              <option value="discount-desc">Mayor descuento (%)</option>
+              <option value="savings-desc">Mayor ahorro ($)</option>
+              <option value="coupons-first">Cupones primero</option>
+              <option value="newest">Más recientes</option>
+            </select>
+          </div>
+
+          <div class="currency-control" role="group" aria-label="Moneda de visualización">
+            <button type="button" class="curr-btn is-active" id="curr-usd" data-currency="USD" aria-pressed="true">USD $</button>
+            <button type="button" class="curr-btn" id="curr-hnl" data-currency="HNL" aria-pressed="false">HNL L</button>
+          </div>
+
+          <button type="button" class="btn btn-secondary btn-filters-toggle" id="advanced-filters-toggle" aria-expanded="true" aria-controls="advanced-filters-panel">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="4" y1="6" x2="20" y2="6"/>
+              <line x1="7" y1="12" x2="17" y2="12"/>
+              <line x1="10" y1="18" x2="14" y2="18"/>
+            </svg>
+            <span id="advanced-filters-label">Filtros</span>
+          </button>
+        </div>
+
+        <!-- Row 2: All 10 Gaming Categories with Live Counts -->
+        <div class="chip-group" id="category-chips" role="tablist" aria-label="Categorías gaming">
+          <button type="button" class="chip is-active" data-category="all" id="cat-all">Todos</button>
+        </div>
+
+        <!-- Row 2b: Popular Gaming Brands Quick Filter Bar -->
+        <div class="brand-chips-row" id="brand-chips-row" aria-label="Marcas gaming populares">
+          <span class="group-label">Marcas:</span>
+          <div class="chip-group" id="brand-chips"></div>
+        </div>
+
+        <!-- Row 3: Full Advanced Filters Panel -->
+        <div class="advanced-filters-panel" id="advanced-filters-panel">
+          <div class="adv-grid">
+            <div class="adv-field">
+              <label for="platform-select">Plataforma</label>
+              <select id="platform-select">
+                <option value="all">Todas las plataformas</option>
+                <option value="pc">PC Gaming</option>
+                <option value="ps">PlayStation (PS5 / PS4)</option>
+                <option value="xbox">Xbox (Series X|S)</option>
+                <option value="switch">Nintendo Switch</option>
+                <option value="handheld">Steam Deck / Portátiles</option>
+                <option value="vr">VR / Meta Quest</option>
+              </select>
+            </div>
+
+            <div class="adv-field">
+              <label for="brand-select">Marca</label>
+              <select id="brand-select">
+                <option value="all">Todas las marcas</option>
+              </select>
+            </div>
+
+            <div class="adv-field">
+              <label for="min-price-input">Rango de precio (USD)</label>
+              <div class="price-range-inputs">
+                <input type="number" id="min-price-input" min="0" max="5000" step="1" placeholder="Mín $" aria-label="Precio mínimo en USD" inputmode="decimal">
+                <span class="range-sep" aria-hidden="true">–</span>
+                <input type="number" id="max-price-input" min="0" max="5000" step="1" placeholder="Máx $" aria-label="Precio máximo en USD" inputmode="decimal">
+              </div>
+            </div>
+
+            <div class="adv-field">
+              <label for="discount-select">Descuento mínimo</label>
+              <select id="discount-select">
+                <option value="0">Cualquier descuento</option>
+                <option value="15">15%+ OFF</option>
+                <option value="30">30%+ OFF</option>
+                <option value="50">50%+ OFF</option>
+              </select>
+            </div>
+
+            <div class="adv-field adv-field-wide">
+              <span class="adv-label">Tope rápido</span>
+              <div class="price-ceiling-group" id="price-chips" role="group" aria-label="Precio máximo rápido">
+                <button type="button" class="chip chip-sm is-active" data-max="0" id="max-all">Todos</button>
+                <button type="button" class="chip chip-sm" data-max="25" id="max-25">≤ $25</button>
+                <button type="button" class="chip chip-sm" data-max="50" id="max-50">≤ $50</button>
+                <button type="button" class="chip chip-sm" data-max="100" id="max-100">≤ $100</button>
+                <button type="button" class="chip chip-sm" data-max="300" id="max-300">≤ $300</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="attr-row">
+            <span class="group-label">Atributos:</span>
+            <button type="button" class="attr-chip" id="attr-known-brand" data-attr="knownBrand" aria-pressed="false">Solo marcas reconocidas</button>
+            <button type="button" class="attr-chip" id="attr-wireless" data-attr="wireless" aria-pressed="false">Inalámbrico / Wireless</button>
+            <button type="button" class="attr-chip" id="attr-rgb" data-attr="rgb" aria-pressed="false">RGB</button>
+            <button type="button" class="attr-chip" id="attr-asin" data-attr="directAsin" aria-pressed="false">Link directo ASIN</button>
+            <button type="button" class="attr-chip" id="attr-shipping" data-attr="freeShipping" aria-pressed="false">Envío gratis US</button>
+            <button type="button" class="attr-chip" id="attr-prime" data-attr="prime" aria-pressed="false">Prime</button>
+          </div>
+        </div>
+
+        <!-- HNL Reference Rate Bar (only visible when HNL is selected) -->
+        <div class="hnl-rate-bar" id="hnl-rate-bar" hidden>
+          <label for="hnl-rate-input">Tasa de referencia aproximada (1 USD =</label>
+          <input type="number" id="hnl-rate-input" value="25.50" min="15" max="40" step="0.05" inputmode="decimal">
+          <span>HNL). Los precios reales en Amazon se cobran en USD.</span>
+        </div>
+
+        <!-- Active Filter Pills Strip -->
+        <div class="active-filters-bar" id="active-filters-bar" hidden>
+          <span class="group-label">Filtros activos:</span>
+          <div class="active-pills-list" id="active-pills-list"></div>
+          <button type="button" class="link-reset-btn" id="clear-all-filters-btn">Limpiar filtros</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="deals-section" id="ofertas" aria-label="Lista de productos gaming en oferta">
+      <div class="container">
+        <div class="section-meta">
+          <h2 id="results-heading">Catálogo gaming en vivo ordenado por precio</h2>
+          <div class="section-meta-right">
+            <span class="last-sync-meta" id="sync-status" aria-live="polite">Sincronizando...</span>
+            <span class="results-count" id="results-count" aria-live="polite">Cargando...</span>
+          </div>
+        </div>
+
+        <div class="deals-grid" id="deals-grid">
+          <div class="skeleton-card" aria-hidden="true"></div>
+          <div class="skeleton-card" aria-hidden="true"></div>
+          <div class="skeleton-card" aria-hidden="true"></div>
+          <div class="skeleton-card" aria-hidden="true"></div>
+          <div class="skeleton-card" aria-hidden="true"></div>
+          <div class="skeleton-card" aria-hidden="true"></div>
+        </div>
+
+        <div class="empty-state" id="empty-state" hidden>
+          <p class="empty-title">No hay productos gaming que coincidan con tus filtros.</p>
+          <p class="empty-desc">Prueba limpiar algunos filtros o pulsa “Buscar en vivo” para consultar ofertas adicionales en tiempo real.</p>
+          <button type="button" class="btn btn-secondary" id="reset-filters-btn">Restablecer filtros</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="builder-section" id="amazon-builder" aria-label="Buscador directo en Amazon Gaming">
+      <div class="container">
+        <div class="builder-layout">
+          <div class="builder-intro">
+            <p class="eyebrow">Directo en Amazon</p>
+            <h2>Generador de búsqueda gaming: más baratos y cupones</h2>
+            <p class="builder-desc">
+              Abre Amazon filtrado por cualquier categoría gaming, marca y rango de precio exacto en USD, ordenado de menor a mayor precio (<code>price-asc-rank</code>) y listo para aplicar cupones oficiales.
+            </p>
+
+            <div class="shortcuts-block">
+              <span class="group-label">Accesos rápidos</span>
+              <div class="shortcuts-grid">
+                <a class="shortcut-link" id="quick-mice-25" href="https://www.amazon.com/s?k=gaming+mouse&rh=p_36%3A1000-2500&s=price-asc-rank" target="_blank" rel="noopener noreferrer">
+                  <span>Mouses Gaming &lt; $25</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+                <a class="shortcut-link" id="quick-kb-50" href="https://www.amazon.com/s?k=mechanical+gaming+keyboard&rh=p_36%3A1500-5000&s=price-asc-rank" target="_blank" rel="noopener noreferrer">
+                  <span>Teclados Mecánicos &lt; $50</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+                <a class="shortcut-link shortcut-coupon" id="quick-coupons-hub" href="https://www.amazon.com/coupons" target="_blank" rel="noopener noreferrer">
+                  <span>Centro de cupones Amazon</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+                <a class="shortcut-link" id="quick-controllers-4s" href="https://www.amazon.com/s?k=wireless+gaming+controller&rh=p_36%3A1500-%2Cp_72%3A2661618011&s=price-asc-rank" target="_blank" rel="noopener noreferrer">
+                  <span>Mandos Inalámbricos 4+★</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="builder-panel">
+            <div class="form-row-2">
+              <div class="field">
+                <label for="builder-market">Tienda Amazon</label>
+                <select id="builder-market">
+                  <option value="US">Amazon US (amazon.com)</option>
+                  <option value="MX">Amazon México (amazon.com.mx)</option>
+                  <option value="ES">Amazon España (amazon.es)</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="builder-category">Categoría gaming</label>
+                <select id="builder-category">
+                  <option value="ratones">Mouses / Ratones</option>
+                  <option value="teclados">Teclados Mecánicos</option>
+                  <option value="audifonos">Headsets / Audio</option>
+                  <option value="monitores">Monitores Gaming</option>
+                  <option value="mandos">Mandos / Controles</option>
+                  <option value="consolas">Consolas y Juegos</option>
+                  <option value="componentes">Componentes / NVMe SSD</option>
+                  <option value="pc_laptops">Laptops y PCs Gaming</option>
+                  <option value="streaming">Streaming / Captura</option>
+                  <option value="sillas">Sillas y Setup</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="builder-brand">Marca (opcional)</label>
+              <select id="builder-brand">
+                <option value="">Todas las marcas</option>
+                <option value="Logitech G">Logitech G</option>
+                <option value="Razer">Razer</option>
+                <option value="Corsair">Corsair</option>
+                <option value="HyperX">HyperX</option>
+                <option value="SteelSeries">SteelSeries</option>
+                <option value="8BitDo">8BitDo</option>
+                <option value="Turtle Beach">Turtle Beach</option>
+                <option value="Redragon">Redragon</option>
+                <option value="Keychron">Keychron</option>
+                <option value="Elgato">Elgato</option>
+                <option value="ASUS">ASUS ROG / TUF</option>
+                <option value="PlayStation">PlayStation</option>
+                <option value="Xbox">Xbox</option>
+                <option value="Nintendo">Nintendo</option>
+                <option value="Samsung">Samsung Odyssey</option>
+                <option value="LG">LG UltraGear</option>
+                <option value="MSI">MSI</option>
+              </select>
+            </div>
+
+            <div class="form-row-2">
+              <div class="field">
+                <label for="builder-min-price">Precio mínimo (USD)</label>
+                <input type="number" id="builder-min-price" value="10" min="0" max="5000" step="1" inputmode="decimal">
+              </div>
+
+              <div class="field">
+                <label for="builder-max-price">Precio máximo (USD)</label>
+                <input type="number" id="builder-max-price" value="80" min="1" max="5000" step="1" inputmode="decimal">
+              </div>
+            </div>
+
+            <div class="checkbox-row">
+              <label class="check-label">
+                <input type="checkbox" id="builder-stars" checked>
+                <span>4+ estrellas</span>
+              </label>
+              <label class="check-label">
+                <input type="checkbox" id="builder-discount">
+                <span>Solo 20%+ OFF</span>
+              </label>
+              <label class="check-label">
+                <input type="checkbox" id="builder-sold-amz">
+                <span>Vendido por Amazon</span>
+              </label>
+            </div>
+
+            <div class="url-preview-wrap">
+              <span class="url-preview-label">Enlace generado</span>
+              <code class="url-preview mono" id="builder-url-preview">https://www.amazon.com/...</code>
+            </div>
+
+            <div class="builder-actions">
+              <a class="btn btn-primary" id="builder-open-search" href="https://www.amazon.com/s?k=gaming+mouse&s=price-asc-rank" target="_blank" rel="noopener noreferrer">
+                Abrir en Amazon (Más baratos) ↗
+              </a>
+              <a class="btn btn-coupon" id="builder-open-coupons" href="https://www.amazon.com/coupons" target="_blank" rel="noopener noreferrer">
+                Abrir Cupones de Amazon ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <p class="footer-brand">Gaming Amazon</p>
+        <p class="footer-note" id="footer-sources">
+          Sincronización en vivo cada 60 s en pantalla, cada 15 min en Cloudflare Workers y respaldo horario en GitHub Actions.
+        </p>
+        <p class="footer-disclaimer">
+          Los precios, existencias y cupones de Amazon cambian sin previo aviso. Verifica el precio final y la casilla del cupón antes de completar tu compra.
+        </p>
+      </div>
+      <div class="footer-links">
+        <a href="https://parlantes-amazon.cruzjostin987.workers.dev" target="_blank" rel="noopener noreferrer" id="footer-speakers-link">Parlantes Amazon ↗</a>
+        <a href="https://github.com/javierf89/gaming-amazon" target="_blank" rel="noopener noreferrer" id="footer-github-link">Repositorio GitHub ↗</a>
+        <a href="/api/health" target="_blank" rel="noopener noreferrer" id="footer-health-link">Estado API (/api/health) ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

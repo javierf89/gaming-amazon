@@ -1,0 +1,16 @@
+{
+  "name": "gaming-amazon",
+  "version": "1.0.0",
+  "description": "Radar en vivo de todos los productos gaming más baratos de Amazon con enlaces directos, filtros por plataforma/marca/categoría y cupones.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "fetch": "node scripts/fetch-deals.mjs",
+    "verify": "node scripts/verify-deals.mjs",
+    "dev": "npx wrangler dev",
+    "deploy": "npx wrangler deploy"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
