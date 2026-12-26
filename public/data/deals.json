@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-26T20:37:01.054Z",
-  "totalDeals": 221,
+  "updatedAt": "2026-12-26T20:37:46.229Z",
+  "totalDeals": 222,
   "couponDeals": 9,
-  "directAsinDeals": 182,
+  "directAsinDeals": 183,
   "cheapestPrice": 4.99,
   "stats": {
     "minPrice": 4.99,
@@ -11,7 +11,7 @@
       "ratones": 25,
       "teclados": 31,
       "audifonos": 12,
-      "monitores": 31,
+      "monitores": 32,
       "mandos": 36,
       "consolas": 42,
       "componentes": 10,
@@ -20,7 +20,7 @@
       "sillas": 16
     },
     "byPlatform": {
-      "pc": 173,
+      "pc": 174,
       "ps": 26,
       "xbox": 18,
       "switch": 24,
@@ -31,7 +31,7 @@
       "Logitech": 6,
       "Razer": 12,
       "Logitech G": 26,
-      "Otra marca": 20,
+      "Otra marca": 21,
       "Corsair": 13,
       "PlayStation": 19,
       "Xbox": 7,
@@ -67,7 +67,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 962
+      "ms": 1249
     },
     {
       "id": "sd_keyboard",
@@ -76,7 +76,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 12,
-      "ms": 1170
+      "ms": 888
     },
     {
       "id": "sd_mech_kb",
@@ -85,7 +85,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 3,
-      "ms": 1081
+      "ms": 806
     },
     {
       "id": "sd_headset",
@@ -94,7 +94,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 9,
-      "ms": 1095
+      "ms": 951
     },
     {
       "id": "sd_monitor",
@@ -103,7 +103,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 1044
+      "ms": 1155
     },
     {
       "id": "sd_oled",
@@ -112,7 +112,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 942
+      "ms": 829
     },
     {
       "id": "sd_controller",
@@ -121,7 +121,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 923
+      "ms": 720
     },
     {
       "id": "sd_ps5",
@@ -130,7 +130,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 1048
+      "ms": 741
     },
     {
       "id": "sd_switch",
@@ -139,7 +139,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 12,
-      "ms": 1151
+      "ms": 695
     },
     {
       "id": "sd_xbox",
@@ -148,7 +148,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 8,
-      "ms": 966
+      "ms": 706
     },
     {
       "id": "sd_chair",
@@ -157,7 +157,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 3,
-      "ms": 913
+      "ms": 698
     },
     {
       "id": "sd_ssd",
@@ -166,7 +166,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 2,
-      "ms": 1039
+      "ms": 848
     },
     {
       "id": "sd_razer",
@@ -175,7 +175,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 860
+      "ms": 667
     },
     {
       "id": "sd_logitech_g",
@@ -184,7 +184,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 22,
-      "ms": 796
+      "ms": 1036
     },
     {
       "id": "sd_corsair",
@@ -193,7 +193,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 14,
-      "ms": 1016
+      "ms": 853
     },
     {
       "id": "sd_asus_rog",
@@ -202,7 +202,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 8,
-      "ms": 787
+      "ms": 992
     },
     {
       "id": "sd_steelseries",
@@ -211,7 +211,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 4,
-      "ms": 894
+      "ms": 681
     },
     {
       "id": "sd_hyperx",
@@ -220,7 +220,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 4,
-      "ms": 804
+      "ms": 634
     },
     {
       "id": "sd_8bitdo",
@@ -229,7 +229,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 945
+      "ms": 595
     },
     {
       "id": "sd_turtle_beach",
@@ -238,7 +238,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 19,
-      "ms": 845
+      "ms": 567
     },
     {
       "id": "sd_redragon",
@@ -247,7 +247,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 18,
-      "ms": 934
+      "ms": 599
     },
     {
       "id": "sd_keychron",
@@ -256,7 +256,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 7,
-      "ms": 970
+      "ms": 591
     },
     {
       "id": "sd_elgato",
@@ -265,7 +265,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 834
+      "ms": 446
     },
     {
       "id": "sd_coupons",
@@ -273,8 +273,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 17,
-      "ms": 1019
+      "itemsKept": 18,
+      "ms": 765
     },
     {
       "id": "dn_videogames",
@@ -283,7 +283,7 @@
       "status": 200,
       "itemsParsed": 23,
       "itemsKept": 20,
-      "ms": 654
+      "ms": 596
     },
     {
       "id": "dn_monitors",
@@ -292,7 +292,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 12,
-      "ms": 518
+      "ms": 467
     },
     {
       "id": "dn_input",
@@ -301,7 +301,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 12,
-      "ms": 417
+      "ms": 450
     }
   ],
   "deals": [
@@ -6951,6 +6951,45 @@
       "rgb": false,
       "snippet": "INNOCN 27\" QHD 2560 x 1440P 144Hz USB C Monitor, 1ms Display, White -CB27Q1 | HDR400, IPS, Ultra-Slim, Vertical, Mountable, for Working, Lite Gaming, White Gaming Monitor",
       "publishedAt": "2026-12-23T17:06:32.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "amz-B0F2T9J4GY",
+      "asin": "B0F2T9J4GY",
+      "hasDirectAsin": true,
+      "title": "SANSUI 27 Inch WQHD 2560X1440 Curved Gaming Monitor 170Hz MPRT HDMI2.0, DP1.4,Freesync,Curved 1500R,10 Bit, 4000:1 Contrast Ratio,132% sRGB,HDR(ES-G27C1Q DP Cable Incl.)",
+      "brand": "Otra marca",
+      "isKnownBrand": false,
+      "category": "monitores",
+      "categoryLabel": "Monitores",
+      "platforms": [
+        "pc"
+      ],
+      "price": 139.99,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0F2T9J4GY",
+      "dealUrl": "https://slickdeals.net/f/20592276-sansui-27-inch-wqhd-2560x1440-curved-gaming-monitor-170hz-mprt-hdmi2-0-dp1-4-freesync-curved-1500r-10-bit-4000-1-contrast-ratio-132-srgb-hdr-es-g27c1q-dp-cable-incl-139-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=SANSUI%2027%20Inch%20WQHD%202560X1440%20Curved%20Gaming%20Monitor%20170Hz%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/6/2/0/0/0/9/300x300/23084391.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": false,
+      "prime": false,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Amazon has SANSUI 27 Inch WQHD 2560X1440 Curved Gaming Monitor for $139.99 https://www.amazon.com/dp/B0F2T9J4GY? Amazon has SANSUI 27 Inch WQHD 2560X1440 Curved Gaming Mo",
+      "publishedAt": "2026-12-26T20:36:09.000Z",
       "sources": [
         "Slickdeals"
       ],
