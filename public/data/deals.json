@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-27T00:24:57.013Z",
-  "totalDeals": 220,
+  "updatedAt": "2026-12-27T06:53:43.839Z",
+  "totalDeals": 217,
   "couponDeals": 9,
-  "directAsinDeals": 182,
+  "directAsinDeals": 180,
   "cheapestPrice": 4.99,
   "stats": {
     "minPrice": 4.99,
@@ -10,28 +10,28 @@
     "byCategory": {
       "ratones": 25,
       "teclados": 31,
-      "audifonos": 12,
-      "monitores": 31,
+      "audifonos": 13,
+      "monitores": 30,
       "mandos": 36,
-      "consolas": 41,
+      "consolas": 38,
       "componentes": 10,
       "pc_laptops": 2,
       "streaming": 16,
       "sillas": 16
     },
     "byPlatform": {
-      "pc": 173,
+      "pc": 172,
       "ps": 26,
       "xbox": 18,
-      "switch": 23,
-      "handheld": 3,
+      "switch": 21,
+      "handheld": 2,
       "vr": 0
     },
     "byBrand": {
       "Logitech": 6,
       "Razer": 12,
-      "Logitech G": 26,
-      "Otra marca": 20,
+      "Logitech G": 27,
+      "Otra marca": 19,
       "Corsair": 13,
       "PlayStation": 19,
       "Xbox": 7,
@@ -39,7 +39,7 @@
       "MSI": 4,
       "8BitDo": 13,
       "Redragon": 14,
-      "Nintendo": 14,
+      "Nintendo": 12,
       "HyperX": 4,
       "Glorious": 1,
       "ASUS ROG / TUF": 7,
@@ -48,7 +48,7 @@
       "Elgato": 9,
       "AMD": 2,
       "Gigabyte / AORUS": 1,
-      "Samsung": 11,
+      "Samsung": 10,
       "Alienware / Dell": 2,
       "SteelSeries": 3,
       "SCUF": 1,
@@ -67,7 +67,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 940
+      "ms": 1165
     },
     {
       "id": "sd_keyboard",
@@ -76,7 +76,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 12,
-      "ms": 993
+      "ms": 1132
     },
     {
       "id": "sd_mech_kb",
@@ -85,7 +85,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 3,
-      "ms": 876
+      "ms": 1100
     },
     {
       "id": "sd_headset",
@@ -93,8 +93,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 9,
-      "ms": 1014
+      "itemsKept": 10,
+      "ms": 1179
     },
     {
       "id": "sd_monitor",
@@ -102,8 +102,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 12,
-      "ms": 769
+      "itemsKept": 11,
+      "ms": 907
     },
     {
       "id": "sd_oled",
@@ -112,7 +112,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 905
+      "ms": 1192
     },
     {
       "id": "sd_controller",
@@ -121,7 +121,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 857
+      "ms": 1250
     },
     {
       "id": "sd_ps5",
@@ -130,7 +130,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 790
+      "ms": 1141
     },
     {
       "id": "sd_switch",
@@ -138,8 +138,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 11,
-      "ms": 877
+      "itemsKept": 10,
+      "ms": 1018
     },
     {
       "id": "sd_xbox",
@@ -148,7 +148,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 8,
-      "ms": 1000
+      "ms": 982
     },
     {
       "id": "sd_chair",
@@ -157,7 +157,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 3,
-      "ms": 1114
+      "ms": 947
     },
     {
       "id": "sd_ssd",
@@ -166,7 +166,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 2,
-      "ms": 1096
+      "ms": 1151
     },
     {
       "id": "sd_razer",
@@ -175,7 +175,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 866
+      "ms": 970
     },
     {
       "id": "sd_logitech_g",
@@ -184,7 +184,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 22,
-      "ms": 821
+      "ms": 1048
     },
     {
       "id": "sd_corsair",
@@ -193,7 +193,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 14,
-      "ms": 870
+      "ms": 1055
     },
     {
       "id": "sd_asus_rog",
@@ -202,7 +202,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 8,
-      "ms": 837
+      "ms": 1088
     },
     {
       "id": "sd_steelseries",
@@ -211,7 +211,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 4,
-      "ms": 1139
+      "ms": 935
     },
     {
       "id": "sd_hyperx",
@@ -220,7 +220,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 4,
-      "ms": 679
+      "ms": 1006
     },
     {
       "id": "sd_8bitdo",
@@ -229,7 +229,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 936
+      "ms": 1166
     },
     {
       "id": "sd_turtle_beach",
@@ -238,7 +238,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 19,
-      "ms": 593
+      "ms": 688
     },
     {
       "id": "sd_redragon",
@@ -247,7 +247,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 18,
-      "ms": 711
+      "ms": 768
     },
     {
       "id": "sd_keychron",
@@ -256,7 +256,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 7,
-      "ms": 684
+      "ms": 779
     },
     {
       "id": "sd_elgato",
@@ -265,7 +265,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 991
+      "ms": 1053
     },
     {
       "id": "sd_coupons",
@@ -273,17 +273,17 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 18,
-      "ms": 1317
+      "itemsKept": 15,
+      "ms": 1137
     },
     {
       "id": "dn_videogames",
       "label": "DN Videojuegos Amazon",
       "ok": true,
       "status": 200,
-      "itemsParsed": 22,
-      "itemsKept": 19,
-      "ms": 314
+      "itemsParsed": 21,
+      "itemsKept": 18,
+      "ms": 739
     },
     {
       "id": "dn_monitors",
@@ -292,7 +292,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 12,
-      "ms": 143
+      "ms": 353
     },
     {
       "id": "dn_input",
@@ -301,7 +301,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 12,
-      "ms": 231
+      "ms": 360
     }
   ],
   "deals": [
@@ -927,45 +927,6 @@
       "publishedAt": "2026-12-21T08:49:45.000Z",
       "sources": [
         "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "dealnews-rug136",
-      "asin": null,
-      "hasDirectAsin": false,
-      "title": "The Ice Beyond Deluxe Edition",
-      "brand": "Otra marca",
-      "isKnownBrand": false,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "pc"
-      ],
-      "price": 15.99,
-      "originalPrice": 32,
-      "discountPct": 50,
-      "savingsUsd": 16.01,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/s?k=The%20Ice%20Beyond%20Deluxe%20Edition&s=price-asc-rank",
-      "dealUrl": "https://www.dealnews.com/s313/Amazon/22538303.html?iref=rss-c191",
-      "couponSearchUrl": "https://www.amazon.com/s?k=The%20Ice%20Beyond%20Deluxe%20Edition%20coupon",
-      "image": "https://d.dlnws.com/64599/1794992482-draftworks_img_koe1ava2ifoo7ncmhdj.jpeg?h=250&w=195",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": true,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Fans who missed it at launch can pick up The Ice Beyond Deluxe Edition for $16, exactly half off the $32 list price on Amazon. Buy Now at Amazon Features Deluxe Edition i",
-      "publishedAt": "2026-12-26T00:00:51.000Z",
-      "sources": [
-        "DealNews"
       ],
       "curatorPick": false
     },
@@ -1752,45 +1713,6 @@
       "curatorPick": false
     },
     {
-      "id": "amz-B0BF9L5CK8",
-      "asin": "B0BF9L5CK8",
-      "hasDirectAsin": true,
-      "title": "Persona 5 Royal (Nintendo Switch) - $23.99 @ Amazon",
-      "brand": "Nintendo",
-      "isKnownBrand": true,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "switch"
-      ],
-      "price": 23.99,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0BF9L5CK8",
-      "dealUrl": "https://slickdeals.net/f/20582010-persona-5-royal-nintendo-switch-23-99-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Persona%205%20Royal%20(Nintendo%20Switch)%20-%20%40%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/9/4/6/5/6/8/300x300/23058690.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": true,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Free shipping with Prime https://www.amazon.com/gp/product...mid=&psc=1 Free shipping with Prime https://www.amazon.com/gp/product...mid=& psc=1",
-      "publishedAt": "2026-12-24T05:29:18.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "amz-B00P5AMT7M",
       "asin": "B00P5AMT7M",
       "hasDirectAsin": true,
@@ -2097,45 +2019,6 @@
       "rgb": false,
       "snippet": "Amazon.com [amazon.com] has *Sonic Racing: CrossWorlds Amazon Exclusive Edition - Nintendo Switch 2* on sale for *$24.99*. Nintendo.com [nintendo.com] has *Sonic Racing: ",
       "publishedAt": "2026-12-24T19:47:39.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "amz-B0H5YHFTMY",
-      "asin": "B0H5YHFTMY",
-      "hasDirectAsin": true,
-      "title": "The Grinch Bundle: Saving Christmas and Christmas Adventures (2 in 1 Game Collection) - Nintendo Switch",
-      "brand": "Nintendo",
-      "isKnownBrand": true,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "switch"
-      ],
-      "price": 24.99,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0H5YHFTMY",
-      "dealUrl": "https://slickdeals.net/f/20570877-24-99-the-grinch-bundle-saving-christmas-and-christmas-adventures-2-in-1-game-collection-nintendo-switch-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=The%20Grinch%20Bundle%3A%20Saving%20Christmas%20and%20Christmas%20Adventures%20(2%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/2/9/8/1/5/7/1/1/300x300/23029491.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": false,
-      "prime": true,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Amazon.com has The Grinch Bundle: Saving Christmas and Christmas Adventures (2 in 1 Game Collection) - Nintendo Switch for $24.99. Shipping is free with Prime or on $35+ ",
-      "publishedAt": "2026-12-22T01:18:47.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -3085,6 +2968,45 @@
       "curatorPick": false
     },
     {
+      "id": "amz-B0FRDBF81V",
+      "asin": "B0FRDBF81V",
+      "hasDirectAsin": true,
+      "title": "HORI HORIPAD Turbo Eevee Cottage Core Controller for Nintendo Switch 2",
+      "brand": "Nintendo",
+      "isKnownBrand": true,
+      "category": "mandos",
+      "categoryLabel": "Mandos / Controles",
+      "platforms": [
+        "switch"
+      ],
+      "price": 30.03,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0FRDBF81V",
+      "dealUrl": "https://slickdeals.net/f/20593626-30-03-hori-horipad-turbo-eevee-cottage-core-controller-for-nintendo-switch-2-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=HORI%20HORIPAD%20Turbo%20Eevee%20Cottage%20Core%20Controller%20for%20Nintendo%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/2/9/8/1/5/7/1/1/300x300/23087133.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": false,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Amazon.com has HORI HORIPAD Turbo (Eevee Cottage Core) for Nintendo Switch 2 - Officially Licensed by Nintendo and The Pokemon Company International for $30.03. Shipping ",
+      "publishedAt": "2026-12-27T05:24:00.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "amz-B07ZRK316Q",
       "asin": "B07ZRK316Q",
       "hasDirectAsin": true,
@@ -3470,46 +3392,6 @@
       "rgb": false,
       "snippet": "Amazon [amazon.com] has *MXGP 26: The Official Game *(PlayStation 5) for *$39.99*. *Shipping is free*. amazon.com/dp/B0HHRDVNPN [amazon.com] Please report the deal if exp",
       "publishedAt": "2026-12-25T09:58:28.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "amz-B0DV5LL71D",
-      "asin": "B0DV5LL71D",
-      "hasDirectAsin": true,
-      "title": "CRKD Nitro Deck+ Handheld Pro Controller for Nintendo Switch & OLED Model (Renegade Raider Fortnite Edition)",
-      "brand": "Nintendo",
-      "isKnownBrand": true,
-      "category": "mandos",
-      "categoryLabel": "Mandos / Controles",
-      "platforms": [
-        "switch",
-        "handheld"
-      ],
-      "price": 39.99,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0DV5LL71D",
-      "dealUrl": "https://slickdeals.net/f/20582490-39-99-crkd-nitro-deck-handheld-pro-controller-for-nintendo-switch-oled-model-renegade-raider-fortnite-edition-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=CRKD%20Nitro%20Deck%2B%20Handheld%20Pro%20Controller%20for%20Nintendo%20Switch%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/1/1/7/1/5/2/7/300x300/23059944.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": false,
-      "prime": false,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Amazon [amazon.com] has *CRKD Nitro Deck+ Handheld Pro Controller for Nintendo Switch & OLED Model *(Renegade Raider Fortnite Edition) for *$39.99*. *Shipping is free*. a",
-      "publishedAt": "2026-12-24T08:21:08.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -4840,6 +4722,45 @@
       "rgb": true,
       "snippet": "$59.99 at Amazon, shipped and sold by Amazon. *CORSAIR NIGHTSWORD RGB Tunable FPS/MOBA Gaming Mouse (Black)* * Keepa: matches Amazon's lowest price; 90-day average is $84",
       "publishedAt": "2026-12-07T10:04:08.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "amz-B08KY2WFGP",
+      "asin": "B08KY2WFGP",
+      "hasDirectAsin": true,
+      "title": "Logitech G535 LIGHTSPEED Wireless Gaming Headset (Black)",
+      "brand": "Logitech G",
+      "isKnownBrand": true,
+      "category": "audifonos",
+      "categoryLabel": "Headsets / Audio",
+      "platforms": [
+        "pc"
+      ],
+      "price": 60,
+      "originalPrice": 119.99,
+      "discountPct": 50,
+      "savingsUsd": 59.99,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B08KY2WFGP",
+      "dealUrl": "https://slickdeals.net/f/20593671-logitech-g535-lightspeed-wireless-gaming-headset-black-60-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Logitech%20G535%20LIGHTSPEED%20Wireless%20Gaming%20Headset%20at%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/2/7/3/2/8/0/9/4/300x300/23087109.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": false,
+      "prime": false,
+      "wireless": true,
+      "rgb": false,
+      "snippet": "The Logitech G535 LIGHTSPEED wireless gaming headset in black is $60 at Amazon, down from a $119.99 list price (50% off). It's sold and shipped by Amazon with free delive",
+      "publishedAt": "2026-12-27T05:42:44.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -7029,45 +6950,6 @@
       "rgb": true,
       "snippet": "Amazon has the Keychron P6 Ultra 8K on sale for those looking for a wireless, hot-swappable, full-sized, mechanical keyboard with RGB backlighting, aluminum frame, and/or",
       "publishedAt": "2026-09-07T23:22:05.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "amz-B0FTT5JPSB",
-      "asin": "B0FTT5JPSB",
-      "hasDirectAsin": true,
-      "title": "Samsung 27” Odyssey G5 G53F 1440p 200Hz IPS Gaming Monitor",
-      "brand": "Samsung",
-      "isKnownBrand": true,
-      "category": "monitores",
-      "categoryLabel": "Monitores",
-      "platforms": [
-        "pc"
-      ],
-      "price": 149,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0FTT5JPSB",
-      "dealUrl": "https://slickdeals.net/f/20553501-samsung-27-odyssey-g5-g53f-1440p-200hz-ips-gaming-monitor-149?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Samsung%2027%E2%80%9D%20Odyssey%20G5%20G53F%201440p%20200Hz%20IPS%20Gaming%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/4/2/8/1/6/300x300/23001618.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": false,
-      "prime": false,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Samsung 27” Odyssey G5 G53F QHD Resolution Gaming Monitor, HDR10, 200Hz Refresh Rate, IPS Panel, AMD FreeSync™ Premium, Black Equalizer, Auto Source Switch, LS27FG53DENXZ",
-      "publishedAt": "2026-12-18T11:25:02.000Z",
       "sources": [
         "Slickdeals"
       ],
