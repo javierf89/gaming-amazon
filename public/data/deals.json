@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-26T20:37:46.229Z",
-  "totalDeals": 222,
+  "updatedAt": "2026-12-27T00:24:57.013Z",
+  "totalDeals": 220,
   "couponDeals": 9,
-  "directAsinDeals": 183,
+  "directAsinDeals": 182,
   "cheapestPrice": 4.99,
   "stats": {
     "minPrice": 4.99,
@@ -11,19 +11,19 @@
       "ratones": 25,
       "teclados": 31,
       "audifonos": 12,
-      "monitores": 32,
+      "monitores": 31,
       "mandos": 36,
-      "consolas": 42,
+      "consolas": 41,
       "componentes": 10,
       "pc_laptops": 2,
       "streaming": 16,
       "sillas": 16
     },
     "byPlatform": {
-      "pc": 174,
+      "pc": 173,
       "ps": 26,
       "xbox": 18,
-      "switch": 24,
+      "switch": 23,
       "handheld": 3,
       "vr": 0
     },
@@ -31,7 +31,7 @@
       "Logitech": 6,
       "Razer": 12,
       "Logitech G": 26,
-      "Otra marca": 21,
+      "Otra marca": 20,
       "Corsair": 13,
       "PlayStation": 19,
       "Xbox": 7,
@@ -39,7 +39,7 @@
       "MSI": 4,
       "8BitDo": 13,
       "Redragon": 14,
-      "Nintendo": 15,
+      "Nintendo": 14,
       "HyperX": 4,
       "Glorious": 1,
       "ASUS ROG / TUF": 7,
@@ -67,7 +67,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 1249
+      "ms": 940
     },
     {
       "id": "sd_keyboard",
@@ -76,7 +76,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 12,
-      "ms": 888
+      "ms": 993
     },
     {
       "id": "sd_mech_kb",
@@ -85,7 +85,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 3,
-      "ms": 806
+      "ms": 876
     },
     {
       "id": "sd_headset",
@@ -94,7 +94,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 9,
-      "ms": 951
+      "ms": 1014
     },
     {
       "id": "sd_monitor",
@@ -102,8 +102,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 11,
-      "ms": 1155
+      "itemsKept": 12,
+      "ms": 769
     },
     {
       "id": "sd_oled",
@@ -112,7 +112,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 829
+      "ms": 905
     },
     {
       "id": "sd_controller",
@@ -121,7 +121,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 720
+      "ms": 857
     },
     {
       "id": "sd_ps5",
@@ -130,7 +130,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 741
+      "ms": 790
     },
     {
       "id": "sd_switch",
@@ -138,8 +138,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 12,
-      "ms": 695
+      "itemsKept": 11,
+      "ms": 877
     },
     {
       "id": "sd_xbox",
@@ -148,7 +148,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 8,
-      "ms": 706
+      "ms": 1000
     },
     {
       "id": "sd_chair",
@@ -157,7 +157,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 3,
-      "ms": 698
+      "ms": 1114
     },
     {
       "id": "sd_ssd",
@@ -166,7 +166,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 2,
-      "ms": 848
+      "ms": 1096
     },
     {
       "id": "sd_razer",
@@ -175,7 +175,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 667
+      "ms": 866
     },
     {
       "id": "sd_logitech_g",
@@ -184,7 +184,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 22,
-      "ms": 1036
+      "ms": 821
     },
     {
       "id": "sd_corsair",
@@ -193,7 +193,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 14,
-      "ms": 853
+      "ms": 870
     },
     {
       "id": "sd_asus_rog",
@@ -202,7 +202,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 8,
-      "ms": 992
+      "ms": 837
     },
     {
       "id": "sd_steelseries",
@@ -211,7 +211,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 4,
-      "ms": 681
+      "ms": 1139
     },
     {
       "id": "sd_hyperx",
@@ -220,7 +220,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 4,
-      "ms": 634
+      "ms": 679
     },
     {
       "id": "sd_8bitdo",
@@ -229,7 +229,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 595
+      "ms": 936
     },
     {
       "id": "sd_turtle_beach",
@@ -238,7 +238,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 19,
-      "ms": 567
+      "ms": 593
     },
     {
       "id": "sd_redragon",
@@ -247,7 +247,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 18,
-      "ms": 599
+      "ms": 711
     },
     {
       "id": "sd_keychron",
@@ -256,7 +256,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 7,
-      "ms": 591
+      "ms": 684
     },
     {
       "id": "sd_elgato",
@@ -265,7 +265,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 446
+      "ms": 991
     },
     {
       "id": "sd_coupons",
@@ -274,16 +274,16 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 18,
-      "ms": 765
+      "ms": 1317
     },
     {
       "id": "dn_videogames",
       "label": "DN Videojuegos Amazon",
       "ok": true,
       "status": 200,
-      "itemsParsed": 23,
-      "itemsKept": 20,
-      "ms": 596
+      "itemsParsed": 22,
+      "itemsKept": 19,
+      "ms": 314
     },
     {
       "id": "dn_monitors",
@@ -292,7 +292,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 12,
-      "ms": 467
+      "ms": 143
     },
     {
       "id": "dn_input",
@@ -301,7 +301,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 12,
-      "ms": 450
+      "ms": 231
     }
   ],
   "deals": [
@@ -730,6 +730,45 @@
       "rgb": false,
       "snippet": "Amazon [amazon.com] has *Turtle Beach PlayTrek Hard Shell Slim Carrying Case for Nintendo Switch 2 w/ 12 Game Card Holder (Charcoal Black)* on sale for *$13.99*. Shipping",
       "publishedAt": "2026-11-29T08:05:08.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "amz-B0G3THX7H7",
+      "asin": "B0G3THX7H7",
+      "hasDirectAsin": true,
+      "title": "Hallmark Keepsake Sony Christmas Ornament (PlayStation Console) -",
+      "brand": "PlayStation",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "ps"
+      ],
+      "price": 14.49,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0G3THX7H7",
+      "dealUrl": "https://slickdeals.net/f/20591229-hallmark-keepsake-sony-christmas-ornament-playstation-console-14-49?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Hallmark%20Keepsake%20Sony%20Christmas%20Ornament%20(PlayStation%20Console)%20-%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/1/3/0/6/8/2/0/7/300x300/23082243.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Free shipping for Prime members or $35+ *Press the power button on the Magic Light and Sound ornament to see it illuminate and hear video game sounds. Plays the iconic st",
+      "publishedAt": "2026-12-26T14:21:49.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -1278,45 +1317,6 @@
       "rgb": false,
       "snippet": "Amazon [amazon.com] has *Bluey's Quest for The Gold Pen* (Nintendo Switch) for *$19.93*. *Shipping is free* with Prime or on $35+ Amazon [ amazon.com ] has Bluey's Quest ",
       "publishedAt": "2026-12-24T13:12:23.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "amz-B0GWB28TPR",
-      "asin": "B0GWB28TPR",
-      "hasDirectAsin": true,
-      "title": "Bluey's Happy Snaps: Deluxe Edition Amazon Exclusive (Nintendo Switch 2) - $19.99 @ Amazon",
-      "brand": "Nintendo",
-      "isKnownBrand": true,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "switch"
-      ],
-      "price": 19.99,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0GWB28TPR",
-      "dealUrl": "https://slickdeals.net/f/20581986-bluey-s-happy-snaps-deluxe-edition-amazon-exclusive-nintendo-switch-2-19-99-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Bluey's%20Happy%20Snaps%3A%20Deluxe%20Edition%20Exclusive%20(Nintendo%20Switch%202)%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/9/4/6/5/6/8/300x300/23058591.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": true,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Free shipping with Prime https://www.amazon.com/gp/product...smid=&th=1 Free shipping with Prime https://www.amazon.com/gp/product...smid= &th=1",
-      "publishedAt": "2026-12-24T05:24:43.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -2021,45 +2021,6 @@
       "publishedAt": "2026-12-19T16:27:58.000Z",
       "sources": [
         "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "dealnews-1njt42u",
-      "asin": null,
-      "hasDirectAsin": false,
-      "title": "Screamer PlayStation 5",
-      "brand": "PlayStation",
-      "isKnownBrand": true,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "ps"
-      ],
-      "price": 24.97,
-      "originalPrice": 40,
-      "discountPct": 38,
-      "savingsUsd": 15.03,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/s?k=Screamer%20PlayStation%205&s=price-asc-rank",
-      "dealUrl": "https://www.dealnews.com/s313/Amazon/22538136.html?iref=rss-c191",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Screamer%20PlayStation%205%20coupon",
-      "image": "https://d.dlnws.com/64599/1798231569-draftworks_img_44p19il58t317lfmggn.jpeg?h=250&w=217",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": true,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Racing fans who enjoy arcade-style speed over sim-heavy driving will get the most out of Screamer on PS5, and at $25, it's $15 (about 38%) off the $40 list price. Buy Now",
-      "publishedAt": "2026-12-25T20:46:19.000Z",
-      "sources": [
-        "DealNews"
       ],
       "curatorPick": false
     },
@@ -8518,45 +8479,6 @@
       "publishedAt": "2026-11-27T12:25:18.000Z",
       "sources": [
         "DealNews"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "amz-B0GT4Q3LCV",
-      "asin": "B0GT4Q3LCV",
-      "hasDirectAsin": true,
-      "title": "Hisense 75\" U6 Pro Series Mini‑LED ULED 4K UHD HDR Gaming AI Smart Fire TV (75U6SF Pro, 2026 New) – Hi-QLED, Native 144Hz, Motion Rate 480, Dolby Vision IQ · Atmos, HDR10+",
-      "brand": "Otra marca",
-      "isKnownBrand": false,
-      "category": "monitores",
-      "categoryLabel": "Monitores",
-      "platforms": [
-        "pc"
-      ],
-      "price": 749.99,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0GT4Q3LCV",
-      "dealUrl": "https://slickdeals.net/f/20568333-hisense-75-u6-pro-series-mini-led-uled-4k-uhd-hdr-gaming-ai-smart-fire-tv-75u6sf-pro-2026-new-hi-qled-native-144hz-motion-rate-480-dolby-vision-iq-atmos-hdr10-749-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Hisense%2075%22%20U6%20Pro%20Series%20Mini%E2%80%91LED%20ULED%204K%20UHD%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/7/9/3/8/8/9/1/300x300/23022885.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": false,
-      "prime": false,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "https://www.amazon.com/dp/B0GT4Q3LCV https://www.amazon.com/dp/B0GT4Q3LCV",
-      "publishedAt": "2026-12-21T16:39:03.000Z",
-      "sources": [
-        "Slickdeals"
       ],
       "curatorPick": false
     },
