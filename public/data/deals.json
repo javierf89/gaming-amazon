@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-27T06:53:43.839Z",
-  "totalDeals": 217,
-  "couponDeals": 9,
+  "updatedAt": "2026-12-27T14:16:33.872Z",
+  "totalDeals": 216,
+  "couponDeals": 10,
   "directAsinDeals": 180,
   "cheapestPrice": 4.99,
   "stats": {
@@ -11,20 +11,20 @@
       "ratones": 25,
       "teclados": 31,
       "audifonos": 13,
-      "monitores": 30,
-      "mandos": 36,
-      "consolas": 38,
+      "monitores": 29,
+      "mandos": 35,
+      "consolas": 39,
       "componentes": 10,
       "pc_laptops": 2,
       "streaming": 16,
       "sillas": 16
     },
     "byPlatform": {
-      "pc": 172,
-      "ps": 26,
+      "pc": 171,
+      "ps": 27,
       "xbox": 18,
-      "switch": 21,
-      "handheld": 2,
+      "switch": 20,
+      "handheld": 1,
       "vr": 0
     },
     "byBrand": {
@@ -33,13 +33,13 @@
       "Logitech G": 27,
       "Otra marca": 19,
       "Corsair": 13,
-      "PlayStation": 19,
+      "PlayStation": 20,
       "Xbox": 7,
       "Turtle Beach": 18,
+      "Nintendo": 11,
       "MSI": 4,
       "8BitDo": 13,
       "Redragon": 14,
-      "Nintendo": 12,
       "HyperX": 4,
       "Glorious": 1,
       "ASUS ROG / TUF": 7,
@@ -48,7 +48,7 @@
       "Elgato": 9,
       "AMD": 2,
       "Gigabyte / AORUS": 1,
-      "Samsung": 10,
+      "Samsung": 9,
       "Alienware / Dell": 2,
       "SteelSeries": 3,
       "SCUF": 1,
@@ -57,7 +57,7 @@
       "LG UltraGear": 3
     },
     "couponCodeCount": 4,
-    "couponClipCount": 5
+    "couponClipCount": 6
   },
   "sources": [
     {
@@ -67,7 +67,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 1165
+      "ms": 934
     },
     {
       "id": "sd_keyboard",
@@ -76,7 +76,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 12,
-      "ms": 1132
+      "ms": 904
     },
     {
       "id": "sd_mech_kb",
@@ -85,7 +85,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 3,
-      "ms": 1100
+      "ms": 1127
     },
     {
       "id": "sd_headset",
@@ -94,7 +94,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 1179
+      "ms": 1063
     },
     {
       "id": "sd_monitor",
@@ -102,8 +102,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 11,
-      "ms": 907
+      "itemsKept": 12,
+      "ms": 883
     },
     {
       "id": "sd_oled",
@@ -111,8 +111,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 11,
-      "ms": 1192
+      "itemsKept": 12,
+      "ms": 1028
     },
     {
       "id": "sd_controller",
@@ -121,7 +121,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 1250
+      "ms": 1013
     },
     {
       "id": "sd_ps5",
@@ -130,7 +130,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 1141
+      "ms": 973
     },
     {
       "id": "sd_switch",
@@ -138,8 +138,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 10,
-      "ms": 1018
+      "itemsKept": 9,
+      "ms": 779
     },
     {
       "id": "sd_xbox",
@@ -148,7 +148,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 8,
-      "ms": 982
+      "ms": 792
     },
     {
       "id": "sd_chair",
@@ -157,7 +157,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 3,
-      "ms": 947
+      "ms": 678
     },
     {
       "id": "sd_ssd",
@@ -166,7 +166,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 2,
-      "ms": 1151
+      "ms": 909
     },
     {
       "id": "sd_razer",
@@ -175,7 +175,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 970
+      "ms": 778
     },
     {
       "id": "sd_logitech_g",
@@ -184,7 +184,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 22,
-      "ms": 1048
+      "ms": 646
     },
     {
       "id": "sd_corsair",
@@ -193,7 +193,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 14,
-      "ms": 1055
+      "ms": 805
     },
     {
       "id": "sd_asus_rog",
@@ -202,7 +202,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 8,
-      "ms": 1088
+      "ms": 930
     },
     {
       "id": "sd_steelseries",
@@ -211,7 +211,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 4,
-      "ms": 935
+      "ms": 717
     },
     {
       "id": "sd_hyperx",
@@ -220,7 +220,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 4,
-      "ms": 1006
+      "ms": 679
     },
     {
       "id": "sd_8bitdo",
@@ -229,7 +229,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 1166
+      "ms": 812
     },
     {
       "id": "sd_turtle_beach",
@@ -238,7 +238,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 19,
-      "ms": 688
+      "ms": 641
     },
     {
       "id": "sd_redragon",
@@ -247,7 +247,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 18,
-      "ms": 768
+      "ms": 597
     },
     {
       "id": "sd_keychron",
@@ -256,7 +256,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 7,
-      "ms": 779
+      "ms": 877
     },
     {
       "id": "sd_elgato",
@@ -265,7 +265,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 1053
+      "ms": 609
     },
     {
       "id": "sd_coupons",
@@ -273,17 +273,17 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 15,
-      "ms": 1137
+      "itemsKept": 16,
+      "ms": 874
     },
     {
       "id": "dn_videogames",
       "label": "DN Videojuegos Amazon",
       "ok": true,
       "status": 200,
-      "itemsParsed": 21,
-      "itemsKept": 18,
-      "ms": 739
+      "itemsParsed": 22,
+      "itemsKept": 19,
+      "ms": 592
     },
     {
       "id": "dn_monitors",
@@ -291,8 +291,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 20,
-      "itemsKept": 12,
-      "ms": 353
+      "itemsKept": 11,
+      "ms": 347
     },
     {
       "id": "dn_input",
@@ -301,7 +301,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 12,
-      "ms": 360
+      "ms": 543
     }
   ],
   "deals": [
@@ -775,6 +775,45 @@
       "curatorPick": false
     },
     {
+      "id": "amz-B0GKHLQTWC",
+      "asin": "B0GKHLQTWC",
+      "hasDirectAsin": true,
+      "title": "Ubisoft The Rogue Prince of Persia (Standard Edition, Nintendo Switch)",
+      "brand": "Nintendo",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "switch"
+      ],
+      "price": 14.95,
+      "originalPrice": 21.91,
+      "discountPct": 32,
+      "savingsUsd": 6.96,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0GKHLQTWC",
+      "dealUrl": "https://slickdeals.net/f/20594589-ubisoft-the-rogue-prince-of-persia-standard-edition-nintendo-switch-14-95-w-coupon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Ubisoft%20The%20Rogue%20Prince%20of%20Persia%20(Standard%20Edition%2C%20Nintendo%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/23089680.thumb",
+      "coupon": {
+        "hasCoupon": true,
+        "type": "clip",
+        "code": null,
+        "label": "Cupón $6.96 OFF",
+        "instructions": "Activa la casilla del cupón en la página del producto en Amazon."
+      },
+      "freeShipping": false,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Amazon [amazon.com] has *Ubisoft The Rogue Prince of Persia (Standard Edition, Nintendo Switch)* on sale for $21.91 - $6.96 off when you 'clip' the coupon [amazon.com] on",
+      "publishedAt": "2026-12-27T11:10:17.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "amz-B0FS963QY8",
       "asin": "B0FS963QY8",
       "hasDirectAsin": true,
@@ -808,6 +847,45 @@
       "rgb": false,
       "snippet": "Amazon - Free shipping with Prime https://www.amazon.com/gp/product...smid=&th=1 Walmart - Free store pick up. Free shipping on orders $35+ or with Walmart+... Amazon - F",
       "publishedAt": "2026-12-24T19:28:21.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "amz-B0B9ZFWMK1",
+      "asin": "B0B9ZFWMK1",
+      "hasDirectAsin": true,
+      "title": "Sonic Frontiers (PS5)",
+      "brand": "PlayStation",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "ps"
+      ],
+      "price": 14.99,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0B9ZFWMK1",
+      "dealUrl": "https://slickdeals.net/f/20594214-sonic-frontiers-ps5-14-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Sonic%20Frontiers%20(PS5)%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/1/1/4/9/0/0/1/2/300x300/23088096.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Amazon [amazon.com] has *Sonic Frontiers (PS5)* on sale for *$14.99*. Shipping is free w/ Prime or on orders $35+. Amazon [ amazon.com ] has Sonic Frontiers (PS5) on sale",
+      "publishedAt": "2026-12-27T08:19:06.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -2103,45 +2181,6 @@
       "curatorPick": false
     },
     {
-      "id": "amz-B0H4LRBZF4",
-      "asin": "B0H4LRBZF4",
-      "hasDirectAsin": true,
-      "title": "AMAZON - Godzilla: Destroy All Monsters Melee Remastered (PS5)",
-      "brand": "PlayStation",
-      "isKnownBrand": true,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "ps"
-      ],
-      "price": 25,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0H4LRBZF4",
-      "dealUrl": "https://slickdeals.net/f/20583219-amazon-godzilla-destroy-all-monsters-melee-remastered-ps5-25?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=-%20Godzilla%3A%20Destroy%20All%20Monsters%20Melee%20Remastered%20(PS5)%20coupon",
-      "image": null,
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": false,
-      "prime": false,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "https://www.amazon.com/dp/B0H4LRBZF4?lv= https://www.amazon.com/dp/B0H4LRBZF4?lv=",
-      "publishedAt": "2026-12-24T13:02:03.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "dealnews-2uddcr",
       "asin": null,
       "hasDirectAsin": false,
@@ -2179,6 +2218,46 @@
         "DealNews"
       ],
       "curatorPick": true
+    },
+    {
+      "id": "amz-B0H63KL3LR",
+      "asin": "B0H63KL3LR",
+      "hasDirectAsin": true,
+      "title": "Grime II Definitive Edition for Xbox Series X",
+      "brand": "Xbox",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "xbox"
+      ],
+      "price": 26.99,
+      "originalPrice": 40,
+      "discountPct": 33,
+      "savingsUsd": 13.01,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0H63KL3LR",
+      "dealUrl": "https://slickdeals.net/f/20594835-grime-ii-definitive-edition-xbox-series-x-26-99-free-s-h-w-prime-or-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Grime%20II%3A%20Definitive%20Edition%20-%20Xbox%20Series%20X%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/2/9/8/1/5/7/1/1/300x300/23090085.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Amazon.com has Grime II: Definitive Edition - Xbox Series X for $26.99. Shipping is free with Prime or on $35+ orders. https://www.amazon.com/dp/B0H63KL3LR Amazon.com has",
+      "publishedAt": "2026-12-27T13:06:21.000Z",
+      "sources": [
+        "Slickdeals",
+        "DealNews"
+      ],
+      "curatorPick": false
     },
     {
       "id": "dealnews-u26b79",
@@ -3046,45 +3125,6 @@
       "curatorPick": false
     },
     {
-      "id": "amz-B0F2NZ8LKV",
-      "asin": "B0F2NZ8LKV",
-      "hasDirectAsin": true,
-      "title": "Dragon Quest I & II HD-2D Remake (Nintendo Switch)",
-      "brand": "Nintendo",
-      "isKnownBrand": true,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "switch"
-      ],
-      "price": 33.21,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0F2NZ8LKV",
-      "dealUrl": "https://slickdeals.net/f/20583171-dragon-quest-i-ii-hd-2d-remake-nintendo-switch-33-21-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Dragon%20Quest%20I%20%26%20II%20HD-2D%20Remake%20(Nintendo%20Switch)%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/1/4/1/3/2/6/0/300x300/23062278.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": true,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Amazon [amazon.com] has *Dragon Quest I & II HD-2D Remake *(Nintendo Switch) for *$33.21* *now $34.94*.* Shipping is free* with Prime or on $35+ Amazon [ amazon.com ] has",
-      "publishedAt": "2026-12-24T12:51:24.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "amz-B0HK3WT2HF",
       "asin": "B0HK3WT2HF",
       "hasDirectAsin": true,
@@ -3118,6 +3158,45 @@
       "rgb": false,
       "snippet": "Free shipping with Prime Stealth Black https://www.amazon.com/gp/product...smid=&th=1 Frost White https://www.amazon.com/gp/product...img_1?th=1 Avocado Green... Free shi",
       "publishedAt": "2026-12-19T18:07:38.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "amz-B0H9SYK5Q7",
+      "asin": "B0H9SYK5Q7",
+      "hasDirectAsin": true,
+      "title": "EA Sports FC 27 Standard Edition (PS5)",
+      "brand": "PlayStation",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "ps"
+      ],
+      "price": 34.97,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0H9SYK5Q7",
+      "dealUrl": "https://slickdeals.net/f/20594289-ea-sports-fc-27-standard-edition-ps5-34-97-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=EA%20Sports%20FC%2027%20Standard%20Edition%20(PS5)%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/1/1/4/9/0/0/1/2/300x300/23088855.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Amazon [amazon.com] has *EA Sports FC 27 Standard Edition (PS5)* on sale for *$34.97*. Shipping is free w/ Prime or on orders $35+. Amazon [ amazon.com ] has EA Sports FC",
+      "publishedAt": "2026-12-27T09:01:17.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -3940,46 +4019,6 @@
       "rgb": false,
       "snippet": "Amazon has Acer Dynamic Microphone, AI Noise Reduction, USB-C/XLR Gaming Mic for PC for $44.99 https://www.amazon.com/dp/B0HNT6GCXS? Amazon has Acer Dynamic Microphone, A",
       "publishedAt": "2026-12-25T18:24:10.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "amz-B0D8YGPT3G",
-      "asin": "B0D8YGPT3G",
-      "hasDirectAsin": true,
-      "title": "CRKD Nitro Deck+ Handheld Pro Controller for Nintendo Switch (Black or White)",
-      "brand": "Nintendo",
-      "isKnownBrand": true,
-      "category": "mandos",
-      "categoryLabel": "Mandos / Controles",
-      "platforms": [
-        "switch",
-        "handheld"
-      ],
-      "price": 44.99,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0D8YGPT3G",
-      "dealUrl": "https://slickdeals.net/f/20583246-44-99-crkd-nitro-deck-handheld-pro-controller-for-nintendo-switch-black-or-white-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=CRKD%20Nitro%20Deck%2B%20Handheld%20Pro%20Controller%20for%20Nintendo%20Switch%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/1/1/7/1/5/2/7/300x300/23062494.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": false,
-      "prime": false,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Amazon [amazon.com] has *CRKD Nitro Deck+ Handheld Pro Controller for Nintendo Switch *(Black or White) for *$44.99*. *Shipping is free*. * Clear Black Edition [amazon.co",
-      "publishedAt": "2026-12-24T13:07:01.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -5896,45 +5935,6 @@
       "rgb": false,
       "snippet": "Amazon [amazon.com] has *Star Wars Galactic Racer: Collector's Edition - Xbox Series X* for *$99.99*. *Shipping is free*. amazon.com/dp/B0GZ5MMFBK [amazon.com] Please rep",
       "publishedAt": "2026-12-24T08:30:59.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "amz-B0FN6T3WFD",
-      "asin": "B0FN6T3WFD",
-      "hasDirectAsin": true,
-      "title": "007 First Light - Legacy Edition (Xbox Series X) - $99.99 @ Amazon",
-      "brand": "Xbox",
-      "isKnownBrand": true,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "xbox"
-      ],
-      "price": 99.99,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0FN6T3WFD",
-      "dealUrl": "https://slickdeals.net/f/20582265-007-first-light-legacy-edition-xbox-series-x-99-99-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=007%20First%20Light%20-%20Legacy%20Edition%20(Xbox%20Series%20X)%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/4/8/2/3/7/7/300x300/23068368.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": true,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Free shipping with Prime https://www.amazon.com/gp/product...mid=&psc=1 Free shipping with Prime https://www.amazon.com/gp/product...mid=& psc=1",
-      "publishedAt": "2026-12-24T06:48:01.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -8053,45 +8053,6 @@
       "curatorPick": false
     },
     {
-      "id": "dealnews-1e60owk",
-      "asin": null,
-      "hasDirectAsin": false,
-      "title": "Samsung ViewFinity S65UA 34\" Ultrawide 1440p HDR Curved Gaming Monitor",
-      "brand": "Samsung",
-      "isKnownBrand": true,
-      "category": "monitores",
-      "categoryLabel": "Monitores",
-      "platforms": [
-        "pc"
-      ],
-      "price": 330,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/s?k=Samsung%20ViewFinity%20S65UA%2034%22%20Ultrawide%201440p%20HDR%20Curved%20Gaming&s=price-asc-rank",
-      "dealUrl": "https://www.dealnews.com/products/Samsung/Samsung-View-Finity-S65-UA-34-Ultrawide-1440-p-HDR-Curved-Gaming-Monitor/496620.html?iref=rss-c75",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Samsung%20ViewFinity%20S65UA%2034%22%20Ultrawide%201440p%20HDR%20Curved%20Gaming%20coupon",
-      "image": "https://d.dlnws.com/64599/1764885095-samsung.jpg?h=157&w=250",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": false,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "This Samsung Viewfinity S65UA ultrawide monitor is $210 off at Amazon, and the $330 price is $58 below its 90-day average of $388 on Amazon. The 21:9 curved screen has a ",
-      "publishedAt": "2026-11-25T13:46:35.000Z",
-      "sources": [
-        "DealNews"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "amz-B0FD8NP2DC",
       "asin": "B0FD8NP2DC",
       "hasDirectAsin": true,
@@ -8259,15 +8220,15 @@
       "platforms": [
         "pc"
       ],
-      "price": 560,
+      "price": 559.99,
       "originalPrice": null,
       "discountPct": null,
       "savingsUsd": 0,
       "currency": "USD",
       "amazonUrl": "https://www.amazon.com/dp/B0F6724X5N",
-      "dealUrl": "https://slickdeals.net/f/20551278-560-amz-34-alienware-aw3425dw-240hz-3440x1440-ultrawide-qd-oled-curved-gaming-monitor?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=AMZ%2034%22%20Alienware%20AW3425DW%20240Hz%203440x1440%20Ultrawide%20QD-OLED%20Curved%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/1/2/8/0/9/4/300x300/22980993.thumb",
+      "dealUrl": "https://slickdeals.net/f/20594172-alienware-34-aw3425dw-3440x1440-240hz-qd-oled-curved-gaming-monitor-559-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Alienware%2034%22%20AW3425DW%203440x1440%20240Hz%20QD-OLED%20Curved%20Gaming%20Monitor%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/23088417.thumb",
       "coupon": {
         "hasCoupon": false,
         "type": "none",
@@ -8276,13 +8237,52 @@
         "instructions": null
       },
       "freeShipping": false,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Amazon [amazon.com] has *Alienware 34\" AW3425DW 3440x1440 240Hz QD-OLED Curved Gaming Monitor* for *$559.99*. *Shipping is free* w/ Prime or on $35+ orders. That's about ",
+      "publishedAt": "2026-12-27T08:04:26.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "dealnews-1ep2hbb",
+      "asin": null,
+      "hasDirectAsin": false,
+      "title": "Samsung Odyssey G7 G70SH 27\" 4K 165Hz QD-OLED Gaming Monitor",
+      "brand": "Samsung",
+      "isKnownBrand": true,
+      "category": "monitores",
+      "categoryLabel": "Monitores",
+      "platforms": [
+        "pc"
+      ],
+      "price": 649.99,
+      "originalPrice": 1000,
+      "discountPct": 35,
+      "savingsUsd": 350.01,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/s?k=Samsung%20Odyssey%20G7%20G70SH%2027%22%204K%20165Hz%20QD-OLED%20Gaming&s=price-asc-rank",
+      "dealUrl": "https://www.dealnews.com/Samsung-Odyssey-G7-G70-SH-27-4-K-165-Hz-QD-OLED-Gaming-Monitor-for-650-free-shipping/22437234.html?iref=rss-c75",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Samsung%20Odyssey%20G7%20G70SH%2027%22%204K%20165Hz%20QD-OLED%20Gaming%20coupon",
+      "image": "https://d.dlnws.com/64599/1795782312-81pqyxjvzel.jpg?h=250&w=250",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
       "prime": false,
       "wireless": false,
       "rgb": false,
-      "snippet": "https://www.amazon.com/dp/B0F6724X5N?lv=sh https://www.amazon.com/dp/B0F6724X5N?lv=s h",
-      "publishedAt": "2026-12-18T00:27:53.000Z",
+      "snippet": "Update: The price has dropped to $649.99 since this was originally published. This Samsung 27\" Odyssey OLED G7 gaming monitor is $650, down from $1,000. That's the all-ti",
+      "publishedAt": "2026-11-27T12:25:18.000Z",
       "sources": [
-        "Slickdeals"
+        "DealNews"
       ],
       "curatorPick": false
     },
@@ -8320,45 +8320,6 @@
       "rgb": false,
       "snippet": "This Samsung Odyssey G9 49\" curved gaming monitor is $650, down from $1,000. That's the all-time low at Amazon. It has a 32:9 ultrawide VA screen with a 144Hz refresh rat",
       "publishedAt": "2026-11-30T10:18:44.000Z",
-      "sources": [
-        "DealNews"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "dealnews-1y79eju",
-      "asin": null,
-      "hasDirectAsin": false,
-      "title": "Samsung Odyssey G7 G70SH 27\" 4K 165Hz QD-OLED Gaming Monitor",
-      "brand": "Samsung",
-      "isKnownBrand": true,
-      "category": "monitores",
-      "categoryLabel": "Monitores",
-      "platforms": [
-        "pc"
-      ],
-      "price": 679.99,
-      "originalPrice": 1000,
-      "discountPct": 32,
-      "savingsUsd": 320.01,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/s?k=Samsung%20Odyssey%20G7%20G70SH%2027%22%204K%20165Hz%20QD-OLED%20Gaming&s=price-asc-rank",
-      "dealUrl": "https://www.dealnews.com/Samsung-Odyssey-G7-G70-SH-27-4-K-165-Hz-QD-OLED-Gaming-Monitor-for-680-free-shipping/22437234.html?iref=rss-c75",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Samsung%20Odyssey%20G7%20G70SH%2027%22%204K%20165Hz%20QD-OLED%20Gaming%20coupon",
-      "image": "https://d.dlnws.com/64599/1795782312-81pqyxjvzel.jpg?h=250&w=250",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": false,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Update: The price has changed to $679.99 since this was originally published. This Samsung 27\" Odyssey OLED G7 gaming monitor is $650, down from $1,000. That's the all-ti",
-      "publishedAt": "2026-11-27T12:25:18.000Z",
       "sources": [
         "DealNews"
       ],
