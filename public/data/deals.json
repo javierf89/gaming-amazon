@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-27T14:16:33.872Z",
+  "updatedAt": "2026-12-27T19:27:43.560Z",
   "totalDeals": 216,
-  "couponDeals": 10,
-  "directAsinDeals": 180,
+  "couponDeals": 9,
+  "directAsinDeals": 179,
   "cheapestPrice": 4.99,
   "stats": {
     "minPrice": 4.99,
@@ -11,32 +11,32 @@
       "ratones": 25,
       "teclados": 31,
       "audifonos": 13,
-      "monitores": 29,
-      "mandos": 35,
-      "consolas": 39,
+      "monitores": 30,
+      "mandos": 36,
+      "consolas": 36,
       "componentes": 10,
       "pc_laptops": 2,
       "streaming": 16,
-      "sillas": 16
+      "sillas": 17
     },
     "byPlatform": {
-      "pc": 171,
-      "ps": 27,
-      "xbox": 18,
-      "switch": 20,
+      "pc": 173,
+      "ps": 26,
+      "xbox": 17,
+      "switch": 21,
       "handheld": 1,
       "vr": 0
     },
     "byBrand": {
-      "Logitech": 6,
+      "Logitech": 7,
       "Razer": 12,
       "Logitech G": 27,
-      "Otra marca": 19,
+      "Otra marca": 18,
       "Corsair": 13,
-      "PlayStation": 20,
-      "Xbox": 7,
+      "PlayStation": 19,
+      "Xbox": 6,
       "Turtle Beach": 18,
-      "Nintendo": 11,
+      "Nintendo": 12,
       "MSI": 4,
       "8BitDo": 13,
       "Redragon": 14,
@@ -48,7 +48,7 @@
       "Elgato": 9,
       "AMD": 2,
       "Gigabyte / AORUS": 1,
-      "Samsung": 9,
+      "Samsung": 10,
       "Alienware / Dell": 2,
       "SteelSeries": 3,
       "SCUF": 1,
@@ -57,7 +57,7 @@
       "LG UltraGear": 3
     },
     "couponCodeCount": 4,
-    "couponClipCount": 6
+    "couponClipCount": 5
   },
   "sources": [
     {
@@ -67,7 +67,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 934
+      "ms": 1044
     },
     {
       "id": "sd_keyboard",
@@ -76,7 +76,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 12,
-      "ms": 904
+      "ms": 1466
     },
     {
       "id": "sd_mech_kb",
@@ -85,7 +85,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 3,
-      "ms": 1127
+      "ms": 933
     },
     {
       "id": "sd_headset",
@@ -94,7 +94,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 1063
+      "ms": 1238
     },
     {
       "id": "sd_monitor",
@@ -103,7 +103,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 12,
-      "ms": 883
+      "ms": 985
     },
     {
       "id": "sd_oled",
@@ -112,7 +112,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 12,
-      "ms": 1028
+      "ms": 1096
     },
     {
       "id": "sd_controller",
@@ -120,8 +120,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 10,
-      "ms": 1013
+      "itemsKept": 11,
+      "ms": 970
     },
     {
       "id": "sd_ps5",
@@ -130,7 +130,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 973
+      "ms": 978
     },
     {
       "id": "sd_switch",
@@ -139,7 +139,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 9,
-      "ms": 779
+      "ms": 854
     },
     {
       "id": "sd_xbox",
@@ -147,8 +147,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 8,
-      "ms": 792
+      "itemsKept": 7,
+      "ms": 830
     },
     {
       "id": "sd_chair",
@@ -157,7 +157,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 3,
-      "ms": 678
+      "ms": 772
     },
     {
       "id": "sd_ssd",
@@ -166,7 +166,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 2,
-      "ms": 909
+      "ms": 1106
     },
     {
       "id": "sd_razer",
@@ -175,7 +175,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 778
+      "ms": 757
     },
     {
       "id": "sd_logitech_g",
@@ -184,7 +184,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 22,
-      "ms": 646
+      "ms": 761
     },
     {
       "id": "sd_corsair",
@@ -193,7 +193,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 14,
-      "ms": 805
+      "ms": 746
     },
     {
       "id": "sd_asus_rog",
@@ -202,7 +202,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 8,
-      "ms": 930
+      "ms": 791
     },
     {
       "id": "sd_steelseries",
@@ -211,7 +211,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 4,
-      "ms": 717
+      "ms": 770
     },
     {
       "id": "sd_hyperx",
@@ -220,7 +220,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 4,
-      "ms": 679
+      "ms": 654
     },
     {
       "id": "sd_8bitdo",
@@ -229,7 +229,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 812
+      "ms": 793
     },
     {
       "id": "sd_turtle_beach",
@@ -238,7 +238,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 19,
-      "ms": 641
+      "ms": 662
     },
     {
       "id": "sd_redragon",
@@ -247,7 +247,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 18,
-      "ms": 597
+      "ms": 555
     },
     {
       "id": "sd_keychron",
@@ -256,7 +256,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 7,
-      "ms": 877
+      "ms": 570
     },
     {
       "id": "sd_elgato",
@@ -265,7 +265,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 609
+      "ms": 579
     },
     {
       "id": "sd_coupons",
@@ -273,8 +273,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 16,
-      "ms": 874
+      "itemsKept": 17,
+      "ms": 1053
     },
     {
       "id": "dn_videogames",
@@ -283,7 +283,7 @@
       "status": 200,
       "itemsParsed": 22,
       "itemsKept": 19,
-      "ms": 592
+      "ms": 827
     },
     {
       "id": "dn_monitors",
@@ -291,8 +291,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 20,
-      "itemsKept": 11,
-      "ms": 347
+      "itemsKept": 12,
+      "ms": 342
     },
     {
       "id": "dn_input",
@@ -301,7 +301,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 12,
-      "ms": 543
+      "ms": 567
     }
   ],
   "deals": [
@@ -380,6 +380,45 @@
       "publishedAt": "2026-12-25T11:20:47.000Z",
       "sources": [
         "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "dealnews-1la3d8c",
+      "asin": null,
+      "hasDirectAsin": false,
+      "title": "Logitech Studio Series Anti-Slip Mouse Pad",
+      "brand": "Logitech",
+      "isKnownBrand": true,
+      "category": "sillas",
+      "categoryLabel": "Sillas y Setup",
+      "platforms": [
+        "pc"
+      ],
+      "price": 7.99,
+      "originalPrice": 9.99,
+      "discountPct": 20,
+      "savingsUsd": 2,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/s?k=Logitech%20Studio%20Series%20Anti-Slip%20Mouse%20Pad&s=price-asc-rank",
+      "dealUrl": "https://www.dealnews.com/products/Logitech/Logitech-Studio-Series-Anti-Slip-Mouse-Pad/576936.html?iref=rss-c70",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Logitech%20Studio%20Series%20Anti-Slip%20Mouse%20Pad%20coupon",
+      "image": "https://d.dlnws.com/64599/1798383373-81wqsjtppyl.jpg?h=250&w=250",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "This Logitech Studio Series mouse pad is 20% off the regular price at Amazon. The current price is $1 below its 90-day average. The cloth surface is spill-repellent, and ",
+      "publishedAt": "2026-12-27T14:56:25.000Z",
+      "sources": [
+        "DealNews"
       ],
       "curatorPick": false
     },
@@ -730,45 +769,6 @@
       "rgb": false,
       "snippet": "Amazon [amazon.com] has *Turtle Beach PlayTrek Hard Shell Slim Carrying Case for Nintendo Switch 2 w/ 12 Game Card Holder (Charcoal Black)* on sale for *$13.99*. Shipping",
       "publishedAt": "2026-11-29T08:05:08.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "amz-B0G3THX7H7",
-      "asin": "B0G3THX7H7",
-      "hasDirectAsin": true,
-      "title": "Hallmark Keepsake Sony Christmas Ornament (PlayStation Console) -",
-      "brand": "PlayStation",
-      "isKnownBrand": true,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "ps"
-      ],
-      "price": 14.49,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0G3THX7H7",
-      "dealUrl": "https://slickdeals.net/f/20591229-hallmark-keepsake-sony-christmas-ornament-playstation-console-14-49?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Hallmark%20Keepsake%20Sony%20Christmas%20Ornament%20(PlayStation%20Console)%20-%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/1/3/0/6/8/2/0/7/300x300/23082243.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": true,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Free shipping for Prime members or $35+ *Press the power button on the Magic Light and Sound ornament to see it illuminate and hear video game sounds. Plays the iconic st",
-      "publishedAt": "2026-12-26T14:21:49.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -1323,45 +1323,6 @@
       "curatorPick": false
     },
     {
-      "id": "amz-B0FX5ZKFXJ",
-      "asin": "B0FX5ZKFXJ",
-      "hasDirectAsin": true,
-      "title": "Bluey's Quest for The Gold Pen (Nintendo Switch)",
-      "brand": "Nintendo",
-      "isKnownBrand": true,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "switch"
-      ],
-      "price": 19.93,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0FX5ZKFXJ",
-      "dealUrl": "https://slickdeals.net/f/20583258-bluey-s-quest-for-the-gold-pen-nintendo-switch-19-93-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Bluey's%20Quest%20for%20The%20Gold%20Pen%20(Nintendo%20Switch)%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/1/4/1/3/2/6/0/300x300/23062551.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": true,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Amazon [amazon.com] has *Bluey's Quest for The Gold Pen* (Nintendo Switch) for *$19.93*. *Shipping is free* with Prime or on $35+ Amazon [ amazon.com ] has Bluey's Quest ",
-      "publishedAt": "2026-12-24T13:12:23.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "amz-B0D49P65L2",
       "asin": "B0D49P65L2",
       "hasDirectAsin": true,
@@ -1440,6 +1401,46 @@
       "curatorPick": false
     },
     {
+      "id": "amz-B0CMC3C3Z9",
+      "asin": "B0CMC3C3Z9",
+      "hasDirectAsin": true,
+      "title": "Silent Hill 2 for PS5",
+      "brand": "PlayStation",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "ps"
+      ],
+      "price": 20,
+      "originalPrice": 30,
+      "discountPct": 33,
+      "savingsUsd": 10,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0CMC3C3Z9",
+      "dealUrl": "https://slickdeals.net/f/20587311-silent-hill-2-ps5-20-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Silent%20Hill%202%20(PS5)%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/1/4/1/3/2/6/0/300x300/23072685.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Amazon [amazon.com] has *Silent Hill 2* (PS5) for *$19.93*. *Shipping is free* with Prime or on $35+ Amazon [ amazon.com ] has Silent Hill 2 (PS5) for $19.93 . Shipping i",
+      "publishedAt": "2026-12-27T14:11:41.000Z",
+      "sources": [
+        "Slickdeals",
+        "DealNews"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "dealnews-srui9s",
       "asin": null,
       "hasDirectAsin": false,
@@ -1475,45 +1476,6 @@
       "publishedAt": "2026-12-25T22:22:34.000Z",
       "sources": [
         "DealNews"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "amz-B0CMC3C3Z9",
-      "asin": "B0CMC3C3Z9",
-      "hasDirectAsin": true,
-      "title": "Silent Hill 2 (PS5)",
-      "brand": "PlayStation",
-      "isKnownBrand": true,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "ps"
-      ],
-      "price": 20,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0CMC3C3Z9",
-      "dealUrl": "https://slickdeals.net/f/20587311-silent-hill-2-ps5-20-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Silent%20Hill%202%20(PS5)%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/1/4/1/3/2/6/0/300x300/23072685.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": true,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Amazon [amazon.com] has *Silent Hill 2* (PS5) for *$19.93*. *Shipping is free* with Prime or on $35+ Amazon [ amazon.com ] has Silent Hill 2 (PS5) for $19.93 . Shipping i",
-      "publishedAt": "2026-12-25T13:29:39.000Z",
-      "sources": [
-        "Slickdeals"
       ],
       "curatorPick": false
     },
@@ -2025,6 +1987,45 @@
       "curatorPick": false
     },
     {
+      "id": "dealnews-flejrf",
+      "asin": null,
+      "hasDirectAsin": false,
+      "title": "Game Traveler Nintendo Switch and OLED Deluxe Travel Case",
+      "brand": "Nintendo",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "switch"
+      ],
+      "price": 24.99,
+      "originalPrice": 35,
+      "discountPct": 29,
+      "savingsUsd": 10.01,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/s?k=Game%20Traveler%20Nintendo%20Switch%20and%20OLED%20Deluxe%20Travel%20Case&s=price-asc-rank",
+      "dealUrl": "https://www.dealnews.com/s313/Amazon/22542659.html?iref=rss-c191",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Game%20Traveler%20Nintendo%20Switch%20and%20OLED%20Deluxe%20Travel%20Case%20coupon",
+      "image": "https://d.dlnws.com/64599/1798394463-draftworks_img_obnp1r0infb63agonaa.jpeg?h=250&w=250",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "This case suits anyone who tosses their Switch in a backpack and wants the screen and joy-cons protected from scratches during daily commutes or trips, with slots built i",
+      "publishedAt": "2026-12-27T18:01:14.000Z",
+      "sources": [
+        "DealNews"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "amz-B0F9B79WBR",
       "asin": "B0F9B79WBR",
       "hasDirectAsin": true,
@@ -2097,6 +2098,45 @@
       "rgb": false,
       "snippet": "Amazon.com [amazon.com] has *Sonic Racing: CrossWorlds Amazon Exclusive Edition - Nintendo Switch 2* on sale for *$24.99*. Nintendo.com [nintendo.com] has *Sonic Racing: ",
       "publishedAt": "2026-12-24T19:47:39.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "amz-B0H5YHFTMY",
+      "asin": "B0H5YHFTMY",
+      "hasDirectAsin": true,
+      "title": "The Grinch Bundle: Saving Christmas and Christmas Adventures (2 in 1 Game Collection) - Nintendo Switch",
+      "brand": "Nintendo",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "switch"
+      ],
+      "price": 24.99,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0H5YHFTMY",
+      "dealUrl": "https://slickdeals.net/f/20570877-24-99-the-grinch-bundle-saving-christmas-and-christmas-adventures-2-in-1-game-collection-nintendo-switch-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=The%20Grinch%20Bundle%3A%20Saving%20Christmas%20and%20Christmas%20Adventures%20(2%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/2/9/8/1/5/7/1/1/300x300/23029491.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": false,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Amazon.com has The Grinch Bundle: Saving Christmas and Christmas Adventures (2 in 1 Game Collection) - Nintendo Switch for $24.99. Shipping is free with Prime or on $35+ ",
+      "publishedAt": "2026-12-22T01:18:47.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -2528,6 +2568,45 @@
       "rgb": false,
       "snippet": "Lenovo Product Marketplace, Inc. via Amazon [amazon.com] has *wegear GK470 75% Tri-Mode Wireless Mechanical Gaming Keyboard w/ Knob & Hot-Swap Linear Switches (Pink)* on ",
       "publishedAt": "2026-12-14T17:41:20.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "amz-B0HHG6DYHY",
+      "asin": "B0HHG6DYHY",
+      "hasDirectAsin": true,
+      "title": "Metaphor: ReFantazio Launch Edition (Nintendo Switch 2) - $29.99 @ Amazon",
+      "brand": "Nintendo",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "switch"
+      ],
+      "price": 29.99,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0HHG6DYHY",
+      "dealUrl": "https://slickdeals.net/f/20595561-metaphor-refantazio-launch-edition-nintendo-switch-2-29-99-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Metaphor%3A%20ReFantazio%20Launch%20Edition%20(Nintendo%20Switch%202)%20-%20%40%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/9/4/6/5/6/8/300x300/23091258.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Free shipping with Prime https://www.amazon.com/gp/product...mid=&psc=1 Steelbook Edition is also on sale for $39.99 https://www.amazon.com/gp/product...mid=&psc=1 Free s",
+      "publishedAt": "2026-12-27T16:51:44.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -3281,45 +3360,6 @@
       "curatorPick": false
     },
     {
-      "id": "dealnews-ldb2zk",
-      "asin": null,
-      "hasDirectAsin": false,
-      "title": "LeapFrog LeapMove Active Learning Video Game System",
-      "brand": "Otra marca",
-      "isKnownBrand": false,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "pc"
-      ],
-      "price": 37,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/s?k=LeapFrog%20LeapMove%20Active%20Learning%20Video%20Game%20System&s=price-asc-rank",
-      "dealUrl": "https://www.dealnews.com/products/Leap-Frog/Leap-Frog-Leap-Move-Active-Learning-Video-Game-System/552432.html?iref=rss-c191",
-      "couponSearchUrl": "https://www.amazon.com/s?k=LeapFrog%20LeapMove%20Active%20Learning%20Video%20Game%20System%20coupon",
-      "image": "https://d.dlnws.com/64599/1794388836-product-trimmed.jpg?h=211&w=250",
-      "coupon": {
-        "hasCoupon": true,
-        "type": "clip",
-        "code": null,
-        "label": "Cupón en página",
-        "instructions": "Activa la casilla del cupón en la página del producto en Amazon."
-      },
-      "freeShipping": true,
-      "prime": false,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "After clipping the on-page coupon, this LeapFrog LeapMove active learning game system costs $37 at Amazon, down from a regular price of $70. Target charges $60 for this L",
-      "publishedAt": "2026-11-11T09:20:42.000Z",
-      "sources": [
-        "DealNews"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "amz-B0CBWJ9SKX",
       "asin": "B0CBWJ9SKX",
       "hasDirectAsin": true,
@@ -3829,45 +3869,6 @@
       "curatorPick": false
     },
     {
-      "id": "dealnews-p1fyhp",
-      "asin": null,
-      "hasDirectAsin": false,
-      "title": "Rusty Rabbit for Nintendo Switch",
-      "brand": "Nintendo",
-      "isKnownBrand": true,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "switch"
-      ],
-      "price": 42.13,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/s?k=Rusty%20Rabbit%20for%20Nintendo%20Switch&s=price-asc-rank",
-      "dealUrl": "https://www.dealnews.com/s313/Amazon/22540161.html?iref=rss-c191",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Rusty%20Rabbit%20for%20Nintendo%20Switch%20coupon",
-      "image": "https://d.dlnws.com/64599/1798301764-draftworks_img_trvj199rodd59nblnoc.jpeg?h=250&w=156",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": false,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Rusty Rabbit puts you in control of a mechanical rabbit digging through underground ruins, a good pick for fans of exploration-based platformers with a bit of mech custom",
-      "publishedAt": "2026-12-26T16:16:14.000Z",
-      "sources": [
-        "DealNews"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "amz-B0DR8S2DQY",
       "asin": "B0DR8S2DQY",
       "hasDirectAsin": true,
@@ -4298,45 +4299,6 @@
       "curatorPick": false
     },
     {
-      "id": "amz-B0FBJ1D4J1",
-      "asin": "B0FBJ1D4J1",
-      "hasDirectAsin": true,
-      "title": "007 First Light - Specialist Edition - Xbox Series X",
-      "brand": "Xbox",
-      "isKnownBrand": true,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "xbox"
-      ],
-      "price": 49.99,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0FBJ1D4J1",
-      "dealUrl": "https://slickdeals.net/f/20582529-49-99-007-first-light-specialist-edition-xbox-series-x-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=007%20First%20Light%20-%20Specialist%20Edition%20-%20Xbox%20Series%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/1/1/7/1/5/2/7/300x300/23060133.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": false,
-      "prime": false,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Amazon [amazon.com] has *007 First Light - Specialist Edition - Xbox Series X* for *$49.99*. *Shipping is free*. amazon.com/dp/B0FBJ1D4J1 [amazon.com] Please report the d",
-      "publishedAt": "2026-12-24T08:31:28.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "amz-B0GTWR2NKJ",
       "asin": "B0GTWR2NKJ",
       "hasDirectAsin": true,
@@ -4403,15 +4365,14 @@
         "label": null,
         "instructions": null
       },
-      "freeShipping": true,
+      "freeShipping": false,
       "prime": false,
       "wireless": true,
       "rgb": true,
       "snippet": "Logitech G703 LIGHTSPEED Wireless Gaming Mouse, Hero 25K Sensor - Black | Lightweight gaming mouse, PowerPlay compatible, Lightsync RGB, 95G + 10G optional, 100-25,600 DP",
       "publishedAt": "2026-12-17T23:55:03.000Z",
       "sources": [
-        "Slickdeals",
-        "DealNews"
+        "Slickdeals"
       ],
       "curatorPick": false
     },
@@ -5902,45 +5863,6 @@
       "curatorPick": false
     },
     {
-      "id": "amz-B0GZ5MMFBK",
-      "asin": "B0GZ5MMFBK",
-      "hasDirectAsin": true,
-      "title": "[NEW, Prime] $99.99 | Star Wars Galactic Racer: Collector's Edition - Xbox Series X",
-      "brand": "Xbox",
-      "isKnownBrand": true,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "xbox"
-      ],
-      "price": 99.99,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0GZ5MMFBK",
-      "dealUrl": "https://slickdeals.net/f/20582526-new-prime-99-99-star-wars-galactic-racer-collector-s-edition-xbox-series-x-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=%5BNEW%2C%20Prime%5D%20Star%20Wars%20Galactic%20Racer%3A%20Collector's%20Edition%20-%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/1/1/7/1/5/2/7/300x300/23060121.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": false,
-      "prime": true,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Amazon [amazon.com] has *Star Wars Galactic Racer: Collector's Edition - Xbox Series X* for *$99.99*. *Shipping is free*. amazon.com/dp/B0GZ5MMFBK [amazon.com] Please rep",
-      "publishedAt": "2026-12-24T08:30:59.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "amz-B0GF9L2P4J",
       "asin": "B0GF9L2P4J",
       "hasDirectAsin": true,
@@ -6833,6 +6755,46 @@
       "rgb": false,
       "snippet": "INNOCN 27\" QHD 2560 x 1440P 144Hz USB C Monitor, 1ms Display, White -CB27Q1 | HDR400, IPS, Ultra-Slim, Vertical, Mountable, for Working, Lite Gaming, White Gaming Monitor",
       "publishedAt": "2026-12-23T17:06:32.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "amz-B0H8S9W73N",
+      "asin": "B0H8S9W73N",
+      "hasDirectAsin": true,
+      "title": "Nacon Revolution X Unlimited Wireless Controller for Xbox/PC (XBOX WHITE, Anniversary)",
+      "brand": "Xbox",
+      "isKnownBrand": true,
+      "category": "mandos",
+      "categoryLabel": "Mandos / Controles",
+      "platforms": [
+        "xbox",
+        "pc"
+      ],
+      "price": 139.99,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0H8S9W73N",
+      "dealUrl": "https://slickdeals.net/f/20595021-nacon-revolution-x-unlimited-wireless-controller-for-xbox-pc-xbox-white-anniversary-139-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Nacon%20Revolution%20X%20Unlimited%20Wireless%20Controller%20for%20Xbox%2FPC%20(XBOX%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/23090532.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": false,
+      "prime": true,
+      "wireless": true,
+      "rgb": false,
+      "snippet": "Amazon [amazon.com] has *Nacon Revolution X Unlimited Wireless Controller for Xbox/PC (XBOX WHITE, Anniversary)* for *$139.99*. *Shipping is free* w/ Prime or on $35+ ord",
+      "publishedAt": "2026-12-27T14:21:29.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -8439,6 +8401,45 @@
       "publishedAt": "2026-12-16T14:27:49.000Z",
       "sources": [
         "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "dealnews-12bkebs",
+      "asin": null,
+      "hasDirectAsin": false,
+      "title": "Samsung Odyssey OLED G9 G91SD 49\" Dual QHD Curved Gaming Monitor",
+      "brand": "Samsung",
+      "isKnownBrand": true,
+      "category": "monitores",
+      "categoryLabel": "Monitores",
+      "platforms": [
+        "pc"
+      ],
+      "price": 800,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/s?k=Samsung%20Odyssey%20OLED%20G9%20G91SD%2049%22%20Dual%20QHD%20Curved&s=price-asc-rank",
+      "dealUrl": "https://www.dealnews.com/products/Samsung/Samsung-Odyssey-OLED-G9-G91-SD-49-Dual-QHD-Curved-Gaming-Monitor/576942.html?iref=rss-c75",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Samsung%20Odyssey%20OLED%20G9%20G91SD%2049%22%20Dual%20QHD%20Curved%20coupon",
+      "image": "https://d.dlnws.com/64599/1798384445-product-trimmed.jpg?h=139&w=250",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": false,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Samsung's 49\" Odyssey OLED G9 gaming monitor is $500 off at Amazon. That puts it $122 below its 90-day average price. The curved QD-OLED screen has a 5120 x 1440 resoluti",
+      "publishedAt": "2026-12-27T15:14:10.000Z",
+      "sources": [
+        "DealNews"
       ],
       "curatorPick": false
     },
