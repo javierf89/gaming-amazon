@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-27T19:27:43.560Z",
-  "totalDeals": 216,
-  "couponDeals": 9,
-  "directAsinDeals": 179,
+  "updatedAt": "2026-12-27T23:31:19.493Z",
+  "totalDeals": 214,
+  "couponDeals": 8,
+  "directAsinDeals": 177,
   "cheapestPrice": 4.99,
   "stats": {
     "minPrice": 4.99,
@@ -12,33 +12,33 @@
       "teclados": 31,
       "audifonos": 13,
       "monitores": 30,
-      "mandos": 36,
-      "consolas": 36,
-      "componentes": 10,
+      "mandos": 34,
+      "consolas": 37,
+      "componentes": 9,
       "pc_laptops": 2,
       "streaming": 16,
       "sillas": 17
     },
     "byPlatform": {
-      "pc": 173,
-      "ps": 26,
-      "xbox": 17,
-      "switch": 21,
+      "pc": 170,
+      "ps": 25,
+      "xbox": 16,
+      "switch": 22,
       "handheld": 1,
       "vr": 0
     },
     "byBrand": {
       "Logitech": 7,
       "Razer": 12,
-      "Logitech G": 27,
+      "Logitech G": 26,
       "Otra marca": 18,
-      "Corsair": 13,
+      "Corsair": 12,
       "PlayStation": 19,
       "Xbox": 6,
       "Turtle Beach": 18,
-      "Nintendo": 12,
+      "Nintendo": 13,
       "MSI": 4,
-      "8BitDo": 13,
+      "8BitDo": 12,
       "Redragon": 14,
       "HyperX": 4,
       "Glorious": 1,
@@ -47,17 +47,17 @@
       "Acer": 1,
       "Elgato": 9,
       "AMD": 2,
-      "Gigabyte / AORUS": 1,
       "Samsung": 10,
       "Alienware / Dell": 2,
       "SteelSeries": 3,
       "SCUF": 1,
       "Goplus": 1,
       "RESPAWN": 1,
+      "AOC": 1,
       "LG UltraGear": 3
     },
     "couponCodeCount": 4,
-    "couponClipCount": 5
+    "couponClipCount": 4
   },
   "sources": [
     {
@@ -66,8 +66,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 13,
-      "ms": 1044
+      "itemsKept": 15,
+      "ms": 1490
     },
     {
       "id": "sd_keyboard",
@@ -76,7 +76,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 12,
-      "ms": 1466
+      "ms": 1205
     },
     {
       "id": "sd_mech_kb",
@@ -85,7 +85,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 3,
-      "ms": 933
+      "ms": 915
     },
     {
       "id": "sd_headset",
@@ -94,7 +94,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 1238
+      "ms": 1176
     },
     {
       "id": "sd_monitor",
@@ -103,7 +103,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 12,
-      "ms": 985
+      "ms": 1208
     },
     {
       "id": "sd_oled",
@@ -112,7 +112,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 12,
-      "ms": 1096
+      "ms": 1178
     },
     {
       "id": "sd_controller",
@@ -121,7 +121,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 970
+      "ms": 1216
     },
     {
       "id": "sd_ps5",
@@ -130,7 +130,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 978
+      "ms": 1352
     },
     {
       "id": "sd_switch",
@@ -138,8 +138,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 9,
-      "ms": 854
+      "itemsKept": 10,
+      "ms": 838
     },
     {
       "id": "sd_xbox",
@@ -148,7 +148,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 7,
-      "ms": 830
+      "ms": 740
     },
     {
       "id": "sd_chair",
@@ -157,7 +157,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 3,
-      "ms": 772
+      "ms": 865
     },
     {
       "id": "sd_ssd",
@@ -166,7 +166,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 2,
-      "ms": 1106
+      "ms": 1142
     },
     {
       "id": "sd_razer",
@@ -175,7 +175,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 757
+      "ms": 730
     },
     {
       "id": "sd_logitech_g",
@@ -184,7 +184,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 22,
-      "ms": 761
+      "ms": 965
     },
     {
       "id": "sd_corsair",
@@ -192,8 +192,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 14,
-      "ms": 746
+      "itemsKept": 13,
+      "ms": 1003
     },
     {
       "id": "sd_asus_rog",
@@ -202,7 +202,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 8,
-      "ms": 791
+      "ms": 1012
     },
     {
       "id": "sd_steelseries",
@@ -211,7 +211,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 4,
-      "ms": 770
+      "ms": 849
     },
     {
       "id": "sd_hyperx",
@@ -220,7 +220,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 4,
-      "ms": 654
+      "ms": 784
     },
     {
       "id": "sd_8bitdo",
@@ -229,7 +229,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 793
+      "ms": 1078
     },
     {
       "id": "sd_turtle_beach",
@@ -237,8 +237,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 19,
-      "ms": 662
+      "itemsKept": 20,
+      "ms": 652
     },
     {
       "id": "sd_redragon",
@@ -247,7 +247,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 18,
-      "ms": 555
+      "ms": 667
     },
     {
       "id": "sd_keychron",
@@ -256,7 +256,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 7,
-      "ms": 570
+      "ms": 699
     },
     {
       "id": "sd_elgato",
@@ -265,7 +265,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 579
+      "ms": 771
     },
     {
       "id": "sd_coupons",
@@ -274,7 +274,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 17,
-      "ms": 1053
+      "ms": 1093
     },
     {
       "id": "dn_videogames",
@@ -283,7 +283,7 @@
       "status": 200,
       "itemsParsed": 22,
       "itemsKept": 19,
-      "ms": 827
+      "ms": 528
     },
     {
       "id": "dn_monitors",
@@ -292,7 +292,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 12,
-      "ms": 342
+      "ms": 483
     },
     {
       "id": "dn_input",
@@ -301,7 +301,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 12,
-      "ms": 567
+      "ms": 191
     }
   ],
   "deals": [
@@ -1323,6 +1323,45 @@
       "curatorPick": false
     },
     {
+      "id": "amz-B0F65YTY6B",
+      "asin": "B0F65YTY6B",
+      "hasDirectAsin": true,
+      "title": "$19.99 AMAZON Puyo Puyo Tetris 2S - Nintendo Switch 2",
+      "brand": "Nintendo",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "switch"
+      ],
+      "price": 19.99,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0F65YTY6B",
+      "dealUrl": "https://slickdeals.net/f/20596140-19-99-amazon-puyo-puyo-tetris-2s-nintendo-switch-2?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Puyo%20Puyo%20Tetris%202S%20-%20Nintendo%20Switch%202%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/1/2/8/0/9/4/300x300/23092650.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": false,
+      "prime": false,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "https://www.amazon.com/dp/B0F65YTY6B?lv https://www.amazon.com/dp/B0F65YTY6B?lv",
+      "publishedAt": "2026-12-27T20:36:04.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "amz-B0D49P65L2",
       "asin": "B0D49P65L2",
       "hasDirectAsin": true,
@@ -1513,45 +1552,6 @@
       "rgb": false,
       "snippet": "Amazon [amazon.com] has *Yakuza Kiwami 3 & Dark Ties* (PS5) for *$19.99*. *Shipping is free* with Prime or on $35+ Amazon [ amazon.com ] has Yakuza Kiwami 3 & Dark Ties (",
       "publishedAt": "2026-12-25T13:16:31.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "amz-B0FR6937TP",
-      "asin": "B0FR6937TP",
-      "hasDirectAsin": true,
-      "title": "Final Fantasy VII Remake Intergrade (Nintendo Switch 2, Game-Key Card)",
-      "brand": "Nintendo",
-      "isKnownBrand": true,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "switch"
-      ],
-      "price": 20,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0FR6937TP",
-      "dealUrl": "https://slickdeals.net/f/20583267-final-fantasy-vii-remake-intergrade-nintendo-switch-2-game-key-card-20-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Final%20Fantasy%20VII%20Remake%20Intergrade%20(Nintendo%20Switch%202%2C%20Game-Key%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/1/4/1/3/2/6/0/300x300/23062599.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": true,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Amazon [amazon.com] has *Final Fantasy VII Remake Intergrade *(Nintendo Switch 2, Game-Key Card) for *$19.93*. *Shipping is free* with Prime or on $35+ Amazon [ amazon.co",
-      "publishedAt": "2026-12-24T13:13:35.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -2104,45 +2104,6 @@
       "curatorPick": false
     },
     {
-      "id": "amz-B0H5YHFTMY",
-      "asin": "B0H5YHFTMY",
-      "hasDirectAsin": true,
-      "title": "The Grinch Bundle: Saving Christmas and Christmas Adventures (2 in 1 Game Collection) - Nintendo Switch",
-      "brand": "Nintendo",
-      "isKnownBrand": true,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "switch"
-      ],
-      "price": 24.99,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0H5YHFTMY",
-      "dealUrl": "https://slickdeals.net/f/20570877-24-99-the-grinch-bundle-saving-christmas-and-christmas-adventures-2-in-1-game-collection-nintendo-switch-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=The%20Grinch%20Bundle%3A%20Saving%20Christmas%20and%20Christmas%20Adventures%20(2%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/2/9/8/1/5/7/1/1/300x300/23029491.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": false,
-      "prime": true,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Amazon.com has The Grinch Bundle: Saving Christmas and Christmas Adventures (2 in 1 Game Collection) - Nintendo Switch for $24.99. Shipping is free with Prime or on $35+ ",
-      "publishedAt": "2026-12-22T01:18:47.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "amz-B0G2Y147FD",
       "asin": "B0G2Y147FD",
       "hasDirectAsin": true,
@@ -2219,45 +2180,6 @@
         "Slickdeals"
       ],
       "curatorPick": false
-    },
-    {
-      "id": "dealnews-2uddcr",
-      "asin": null,
-      "hasDirectAsin": false,
-      "title": "Cronos: The New Dawn for PS5 for $26 + free w/ Prime",
-      "brand": "PlayStation",
-      "isKnownBrand": true,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "ps"
-      ],
-      "price": 26.35,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/s?k=Cronos%3A%20The%20New%20Dawn%20for%20PS5%20%2B%20free&s=price-asc-rank",
-      "dealUrl": "https://www.dealnews.com/Cronos-The-New-Dawn-for-PS5-for-26-free-w-Prime/22424588.html?iref=rss-c191",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Cronos%3A%20The%20New%20Dawn%20for%20PS5%20%2B%20free%20coupon",
-      "image": "https://d.dlnws.com/64599/1795438432-71q8mf-duvl.jpg?h=250&w=195",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": false,
-      "prime": true,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Update: The price has dropped to $26.35 since this was originally published. At Amazon, get Cronos: The New Dawn for PS5 for $27. That's a buck under our mention from thr",
-      "publishedAt": "2026-11-23T12:53:59.000Z",
-      "sources": [
-        "DealNews"
-      ],
-      "curatorPick": true
     },
     {
       "id": "amz-B0H63KL3LR",
@@ -2568,6 +2490,45 @@
       "rgb": false,
       "snippet": "Lenovo Product Marketplace, Inc. via Amazon [amazon.com] has *wegear GK470 75% Tri-Mode Wireless Mechanical Gaming Keyboard w/ Knob & Hot-Swap Linear Switches (Pink)* on ",
       "publishedAt": "2026-12-14T17:41:20.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "amz-B0FKNKZBSS",
+      "asin": "B0FKNKZBSS",
+      "hasDirectAsin": true,
+      "title": "OCTOPATH TRAVELER 0 (Nintendo Switch 2)",
+      "brand": "Nintendo",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "switch"
+      ],
+      "price": 29.99,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0FKNKZBSS",
+      "dealUrl": "https://slickdeals.net/f/20596521-29-99-octopath-traveler-0-nintendo-switch-2-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=OCTOPATH%20TRAVELER%200%20(Nintendo%20Switch%202)%20at%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/1/1/7/1/5/2/7/300x300/23093544.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": false,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Amazon [amazon.com] has *OCTOPATH TRAVELER 0 *(Nintendo Switch 2) for *$29.99*. *Shipping is free* with Prime or on $35+ orders. * Nintendo Switch 2 [amazon.com] * PlaySt",
+      "publishedAt": "2026-12-27T22:37:10.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -2923,6 +2884,45 @@
       "publishedAt": "2026-10-15T18:07:54.000Z",
       "sources": [
         "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "dealnews-13zyyj0",
+      "asin": null,
+      "hasDirectAsin": false,
+      "title": "NBA 2K27 for PlayStation 5",
+      "brand": "PlayStation",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "ps"
+      ],
+      "price": 30,
+      "originalPrice": 70,
+      "discountPct": 57,
+      "savingsUsd": 40,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/s?k=NBA%202K27%20for%20PlayStation%205&s=price-asc-rank",
+      "dealUrl": "https://www.dealnews.com/NBA-2-K27-for-Play-Station-5-for-30-free-shipping-w-Prime/22542830.html?iref=rss-c191",
+      "couponSearchUrl": "https://www.amazon.com/s?k=NBA%202K27%20for%20PlayStation%205%20coupon",
+      "image": "https://d.dlnws.com/64599/1798408680-81uapuma8rl.jpg?h=250&w=216",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "At Amazon, NBA 2K27 for PlayStation 5 drops to $30, down from $70. That price is $15 below the 90-day average. The game includes the MyCAREER story mode and the MyTEAM co",
+      "publishedAt": "2026-12-27T21:58:07.000Z",
+      "sources": [
+        "DealNews"
       ],
       "curatorPick": false
     },
@@ -3869,6 +3869,45 @@
       "curatorPick": false
     },
     {
+      "id": "dealnews-13zplue",
+      "asin": null,
+      "hasDirectAsin": false,
+      "title": "Xbox Wireless Gaming Controller",
+      "brand": "Xbox",
+      "isKnownBrand": true,
+      "category": "mandos",
+      "categoryLabel": "Mandos / Controles",
+      "platforms": [
+        "xbox"
+      ],
+      "price": 42,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/s?k=Xbox%20Wireless%20Gaming%20Controller&s=price-asc-rank",
+      "dealUrl": "https://www.dealnews.com/Xbox-Wireless-Gaming-Controller-for-42-free-shipping/22542840.html?iref=rss-c191",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Xbox%20Wireless%20Gaming%20Controller%20coupon",
+      "image": "https://d.dlnws.com/64599/1798408996-61rxcokkrjl.jpg?h=250&w=250",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": false,
+      "wireless": true,
+      "rgb": false,
+      "snippet": "This Xbox Wireless Gaming Controller is $23 off at Amazon. At $42, that matches the lowest price Amazon has charged in the past year. It connects over Bluetooth or USB-C ",
+      "publishedAt": "2026-12-27T22:03:20.000Z",
+      "sources": [
+        "DealNews"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "amz-B0DR8S2DQY",
       "asin": "B0DR8S2DQY",
       "hasDirectAsin": true,
@@ -4260,26 +4299,26 @@
       "curatorPick": false
     },
     {
-      "id": "dealnews-asl4xq",
-      "asin": null,
-      "hasDirectAsin": false,
-      "title": "Xbox Wireless Controller",
-      "brand": "Xbox",
+      "id": "amz-B0D1CRTJ8J",
+      "asin": "B0D1CRTJ8J",
+      "hasDirectAsin": true,
+      "title": "Turtle Beach Burst II Air Wireless Gaming Mouse (47g, 26k DPI, Optical Switches)",
+      "brand": "Turtle Beach",
       "isKnownBrand": true,
-      "category": "mandos",
-      "categoryLabel": "Mandos / Controles",
+      "category": "ratones",
+      "categoryLabel": "Mouses / Ratones",
       "platforms": [
-        "xbox"
+        "pc"
       ],
-      "price": 49,
+      "price": 49.99,
       "originalPrice": null,
       "discountPct": null,
       "savingsUsd": 0,
       "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/s?k=Xbox%20Wireless%20Controller&s=price-asc-rank",
-      "dealUrl": "https://www.dealnews.com/Xbox-Wireless-Controller-for-49-free-shipping/22431529.html?iref=rss-c191",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Xbox%20Wireless%20Controller%20coupon",
-      "image": "https://d.dlnws.com/64599/1795636776-61rissdfvel.jpg?h=250&w=250",
+      "amazonUrl": "https://www.amazon.com/dp/B0D1CRTJ8J",
+      "dealUrl": "https://slickdeals.net/f/20596020-turtle-beach-burst-ii-air-wireless-gaming-mouse-black-49-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Turtle%20Beach%20Burst%20II%20Air%20Wireless%20Gaming%20Mouse%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/23092299.thumb",
       "coupon": {
         "hasCoupon": false,
         "type": "none",
@@ -4288,13 +4327,13 @@
         "instructions": null
       },
       "freeShipping": true,
-      "prime": false,
+      "prime": true,
       "wireless": true,
       "rgb": false,
-      "snippet": "This Xbox Wireless Controller in Shock Blue is $21 off at Amazon and the lowest price we could find. The $49 price is also below its 90-day Amazon average of $56. Shippin",
-      "publishedAt": "2026-11-25T19:59:42.000Z",
+      "snippet": "Amazon [amazon.com] has *Turtle Beach Burst II Air Wireless Gaming Mouse (Black)* for *$49.99*. *Shipping is free* w/ Prime or on $35+ orders. That's about the same price",
+      "publishedAt": "2026-12-27T20:12:40.000Z",
       "sources": [
-        "DealNews"
+        "Slickdeals"
       ],
       "curatorPick": false
     },
@@ -4371,45 +4410,6 @@
       "rgb": true,
       "snippet": "Logitech G703 LIGHTSPEED Wireless Gaming Mouse, Hero 25K Sensor - Black | Lightweight gaming mouse, PowerPlay compatible, Lightsync RGB, 95G + 10G optional, 100-25,600 DP",
       "publishedAt": "2026-12-17T23:55:03.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "amz-B0D1CRTJ8J",
-      "asin": "B0D1CRTJ8J",
-      "hasDirectAsin": true,
-      "title": "Turtle Beach Burst II Air Wireless Gaming Mouse (47g, 26k DPI, Optical Switches)",
-      "brand": "Turtle Beach",
-      "isKnownBrand": true,
-      "category": "ratones",
-      "categoryLabel": "Mouses / Ratones",
-      "platforms": [
-        "pc"
-      ],
-      "price": 49.99,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0D1CRTJ8J",
-      "dealUrl": "https://slickdeals.net/f/20443233-turtle-beach-burst-ii-air-wireless-gaming-mouse-47g-26k-dpi-optical-switches-49-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Turtle%20Beach%20Burst%20II%20Air%20Wireless%20Gaming%20Mouse%20(47g%2C%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/1/5/5/7/3/6/2/300x300/22699875.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": false,
-      "wireless": true,
-      "rgb": false,
-      "snippet": "Amazon [amazon.com] has *Turtle Beach Burst II Air Wireless Gaming Mouse (47g, 26k DPI, Optical Switches)* for *$49.99*. *Shipping is free*. Amazon [ amazon.com ] has Tur",
-      "publishedAt": "2026-11-30T13:34:54.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -4724,6 +4724,45 @@
       "publishedAt": "2026-12-07T10:04:08.000Z",
       "sources": [
         "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "dealnews-dtgxrg",
+      "asin": null,
+      "hasDirectAsin": false,
+      "title": "The Legend of Zelda: Ocarina of Time for Nintendo Switch 2",
+      "brand": "Nintendo",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "switch"
+      ],
+      "price": 60,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/s?k=The%20Legend%20of%20Zelda%3A%20Ocarina%20of%20Time%20for%20Nintendo&s=price-asc-rank",
+      "dealUrl": "https://www.dealnews.com/The-Legend-of-Zelda-Ocarina-of-Time-for-Nintendo-Switch-2-for-60-free-shipping/22542832.html?iref=rss-c191",
+      "couponSearchUrl": "https://www.amazon.com/s?k=The%20Legend%20of%20Zelda%3A%20Ocarina%20of%20Time%20for%20Nintendo%20coupon",
+      "image": "https://d.dlnws.com/64599/1798408797-91-ftpg_jvl.jpg?h=250&w=250",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": false,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "The Legend of Zelda: Ocarina of Time for Nintendo Switch 2 is $10 off at Amazon. That price is $5 below its 90-day average. This version adds voiced cutscenes, expanded d",
+      "publishedAt": "2026-12-27T22:00:03.000Z",
+      "sources": [
+        "DealNews"
       ],
       "curatorPick": false
     },
@@ -5393,45 +5432,6 @@
       "curatorPick": false
     },
     {
-      "id": "amz-B0GQGTWYJM",
-      "asin": "B0GQGTWYJM",
-      "hasDirectAsin": true,
-      "title": "GIGABYTE 24.5\" FHD 1080p IPS 240Hz Gaming Monitor (GS25F2A)",
-      "brand": "Gigabyte / AORUS",
-      "isKnownBrand": true,
-      "category": "monitores",
-      "categoryLabel": "Monitores",
-      "platforms": [
-        "pc"
-      ],
-      "price": 89.99,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0GQGTWYJM",
-      "dealUrl": "https://slickdeals.net/f/20561304-gigabyte-24-5-fhd-1080p-ips-240hz-gaming-monitor-gs25f2a-89-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=GIGABYTE%2024.5%22%20FHD%201080p%20IPS%20240Hz%20Gaming%20Monitor%20(GS25F2A)%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/3/5/8/2/5/6/8/8/300x300/23005719.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": false,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Amazon [amazon.com] has *GIGABYTE 24.5\" FHD 1080p IPS 240Hz Gaming Monitor (GS25F2A)* on sale for *$89.99*. *Shipping is free*. *Specs:* Resolution: FHD (1920 x 1080) Ref",
-      "publishedAt": "2026-12-19T22:34:12.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "amz-B0CVRGCGWJ",
       "asin": "B0CVRGCGWJ",
       "hasDirectAsin": true,
@@ -5666,46 +5666,6 @@
       "curatorPick": false
     },
     {
-      "id": "dealnews-5dk4ww",
-      "asin": null,
-      "hasDirectAsin": false,
-      "title": "8BitDo Ultimate 3 Wireless Controller for Xbox & PC",
-      "brand": "8BitDo",
-      "isKnownBrand": true,
-      "category": "mandos",
-      "categoryLabel": "Mandos / Controles",
-      "platforms": [
-        "xbox",
-        "pc"
-      ],
-      "price": 90,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/s?k=8BitDo%20Ultimate%203%20Wireless%20Controller%20for%20Xbox%20%26%20PC&s=price-asc-rank",
-      "dealUrl": "https://www.dealnews.com/8-Bit-Do-Ultimate-3-Wireless-Controller-for-Xbox-PC-for-90-free-shipping-w-Prime/22415339.html?iref=rss-c191",
-      "couponSearchUrl": "https://www.amazon.com/s?k=8BitDo%20Ultimate%203%20Wireless%20Controller%20for%20Xbox%20%26%20PC%20coupon",
-      "image": "https://d.dlnws.com/64599/1795190736-product-trimmed.jpg?h=202&w=250",
-      "coupon": {
-        "hasCoupon": true,
-        "type": "clip",
-        "code": null,
-        "label": "Cupón $10 OFF",
-        "instructions": "Activa la casilla del cupón en la página del producto en Amazon."
-      },
-      "freeShipping": true,
-      "prime": true,
-      "wireless": true,
-      "rgb": false,
-      "snippet": "Clip the $10 off coupon to get this new release at an all-time price low. Buy Now at Amazon Features Officially licensed for Xbox Series X|S, Xbox One, Windows PC, and mo",
-      "publishedAt": "2026-11-20T16:05:42.000Z",
-      "sources": [
-        "DealNews"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "amz-B0GXCK345X",
       "asin": "B0GXCK345X",
       "hasDirectAsin": true,
@@ -5896,45 +5856,6 @@
       "rgb": false,
       "snippet": "Amazon [amazon.com] has *Corsair Frame 4000D Wood RS Modular Mid-Tower ATX PC Case *(White/Oak) for *$99.99*. *Shipping is free*. *** *Deal history:* *Popular Deal* at *$",
       "publishedAt": "2026-12-02T12:03:23.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "amz-B0FLFDGTH7",
-      "asin": "B0FLFDGTH7",
-      "hasDirectAsin": true,
-      "title": "CORSAIR RM850e ATX 3.1 PCIe 5.1 Ready Fully Modular 850W Power Supply",
-      "brand": "Corsair",
-      "isKnownBrand": true,
-      "category": "componentes",
-      "categoryLabel": "Componentes y SSD",
-      "platforms": [
-        "pc"
-      ],
-      "price": 99.99,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0FLFDGTH7",
-      "dealUrl": "https://slickdeals.net/f/20421195-99-99-corsair-rm850e-atx-3-1-pcie-5-1-ready-fully-modular-850w-power-supply-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=CORSAIR%20RM850e%20ATX%203.1%20PCIe%205.1%20Ready%20Fully%20Modular%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/4/2/8/1/6/300x300/22754040.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": false,
-      "prime": false,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Amazon [amazon.com] has *CORSAIR RM850e ATX 3.1 PCIe 5.1 Ready Fully Modular 850W Power Supply* for *$99.99*. *Shipping is free*. amazon.com/dp/B0FLFDGTH7 [amazon.com] Pl",
-      "publishedAt": "2026-11-27T20:49:17.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -6584,8 +6505,8 @@
       "currency": "USD",
       "amazonUrl": "https://www.amazon.com/dp/B0G12HGHGM",
       "dealUrl": "https://slickdeals.net/f/20546946-129-99-logitech-g-pro-x2-superstrike-wireless-gaming-mouse-black-white-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Logitech%20G%20PRO%20X2%20SUPERSTRIKE%20Wireless%20Gaming%20Mouse%20-%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/2/9/8/1/5/7/1/1/300x300/22969533.thumb",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Logitech%20G%20PRO%20X2%20SUPERSTRIKE%20Wireless%20Gaming%20Mouse%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/2/9/0/9/7/3/8/5/300x300/23092929.thumb",
       "coupon": {
         "hasCoupon": false,
         "type": "none",
@@ -6597,8 +6518,8 @@
       "prime": false,
       "wireless": true,
       "rgb": false,
-      "snippet": "Amazon.com has Logitech G PRO X2 SUPERSTRIKE Wireless Gaming Mouse - Black/White | Customizable Rapid Trigger Magnetic Analog Switches, Adjustable Click Haptics, 61g Ligh",
-      "publishedAt": "2026-12-17T07:38:10.000Z",
+      "snippet": "Logitech G PRO X2 SUPERSTRIKE Wireless Gaming Mouse - Black/White | Customizable Rapid Trigger Magnetic Analog Switches, Adjustable Click Haptics, 61g Lightweight, USB-C,",
+      "publishedAt": "2026-12-27T21:14:09.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -7818,6 +7739,45 @@
       "curatorPick": false
     },
     {
+      "id": "amz-B0HJB2YV81",
+      "asin": "B0HJB2YV81",
+      "hasDirectAsin": true,
+      "title": "27\" AOC GU27B36 4K UHD IPS Dual Mode 160Hz/320Hz Gaming Monitor",
+      "brand": "AOC",
+      "isKnownBrand": true,
+      "category": "monitores",
+      "categoryLabel": "Monitores",
+      "platforms": [
+        "pc"
+      ],
+      "price": 229.99,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0HJB2YV81",
+      "dealUrl": "https://slickdeals.net/f/20596089-27-aoc-gu27b36-4k-uhd-ips-dual-mode-160hz-320hz-gaming-monitor-229-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=27%22%20AOC%20GU27B36%204K%20UHD%20IPS%20Dual%20Mode%20160Hz%2F320Hz%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/2/1/6/8/2/2/0/300x300/23092542.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": false,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Amazon [amazon.com] has *27\" AOC GU27B36 4K UHD IPS Dual Mode 160Hz/320Hz Gaming Monitor* on sale for *$229.99*. *Shipping is free*. Amazon [ amazon.com ] has 27\" AOC GU2",
+      "publishedAt": "2026-12-27T20:25:16.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "amz-B07PFB72NL",
       "asin": "B07PFB72NL",
       "hasDirectAsin": true,
@@ -8672,46 +8632,6 @@
       "rgb": false,
       "snippet": "LG 39GX950B-B 39-inch Ultragear evo 5K2K OLED 165Hz Curved Gaming Monitor Dual-Mode (WUHD 165Hz/WFHD 330Hz), 0.03ms, NVIDIA G-Sync & FreeSync Premium Pro, DisplayHDR True",
       "publishedAt": "2026-12-14T13:25:41.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "amz-B0DHT6XNV7",
-      "asin": "B0DHT6XNV7",
-      "hasDirectAsin": true,
-      "title": "Logitech G Pro Racing Wheel + Pro Racing Pedal Bundle - PS5/PS4/PC",
-      "brand": "Logitech G",
-      "isKnownBrand": true,
-      "category": "mandos",
-      "categoryLabel": "Mandos / Controles",
-      "platforms": [
-        "ps",
-        "pc"
-      ],
-      "price": 1019.98,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0DHT6XNV7",
-      "dealUrl": "https://slickdeals.net/f/20428026-logitech-g-pro-racing-wheel-pro-racing-pedal-bundle-ps5-ps4-pc-1019-98-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Logitech%20G%20Pro%20Racing%20Wheel%20%2B%20Pro%20Racing%20Pedal%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/1/7/2/2/9/6/4/300x300/22664535.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": false,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Amazon [amazon.com] has *Logitech G Pro Racing Wheel + Pro Racing Pedal Bundle - PS5/PS4/PC* on sale for *$1019.98*. *Shipping is free.* Amazon [ amazon.com ] has Logitec",
-      "publishedAt": "2026-11-28T15:32:36.000Z",
       "sources": [
         "Slickdeals"
       ],
