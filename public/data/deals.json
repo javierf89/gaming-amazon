@@ -1,29 +1,29 @@
 {
-  "updatedAt": "2026-12-28T05:03:51.487Z",
-  "totalDeals": 215,
-  "couponDeals": 8,
-  "directAsinDeals": 178,
+  "updatedAt": "2026-12-28T15:44:44.129Z",
+  "totalDeals": 220,
+  "couponDeals": 7,
+  "directAsinDeals": 184,
   "cheapestPrice": 4.99,
   "stats": {
     "minPrice": 4.99,
-    "maxPrice": 1991.99,
+    "maxPrice": 999,
     "byCategory": {
       "ratones": 26,
       "teclados": 31,
-      "audifonos": 13,
-      "monitores": 30,
-      "mandos": 34,
-      "consolas": 36,
-      "componentes": 9,
-      "pc_laptops": 2,
-      "streaming": 17,
+      "audifonos": 14,
+      "monitores": 33,
+      "mandos": 37,
+      "consolas": 37,
+      "componentes": 8,
+      "pc_laptops": 1,
+      "streaming": 16,
       "sillas": 17
     },
     "byPlatform": {
-      "pc": 172,
-      "ps": 24,
-      "xbox": 15,
-      "switch": 23,
+      "pc": 175,
+      "ps": 25,
+      "xbox": 17,
+      "switch": 24,
       "handheld": 1,
       "vr": 0
     },
@@ -32,32 +32,34 @@
       "Redragon": 15,
       "Razer": 12,
       "Logitech G": 26,
-      "Otra marca": 18,
+      "Otra marca": 15,
       "Corsair": 12,
-      "PlayStation": 17,
-      "Xbox": 6,
+      "PlayStation": 18,
+      "Nintendo": 15,
       "Turtle Beach": 18,
-      "Nintendo": 14,
       "MSI": 4,
+      "Xbox": 7,
+      "GameSir": 1,
       "8BitDo": 12,
       "HyperX": 5,
       "Glorious": 1,
       "ASUS ROG / TUF": 7,
       "Keychron": 7,
-      "Acer": 1,
+      "Acer": 2,
       "Elgato": 9,
-      "AMD": 2,
-      "Samsung": 10,
+      "AMD": 1,
+      "Gigabyte / AORUS": 1,
+      "Samsung": 11,
       "Alienware / Dell": 2,
-      "SteelSeries": 3,
+      "SteelSeries": 4,
       "SCUF": 1,
       "Goplus": 1,
       "RESPAWN": 1,
       "AOC": 1,
-      "LG UltraGear": 3
+      "LG UltraGear": 4
     },
-    "couponCodeCount": 4,
-    "couponClipCount": 4
+    "couponCodeCount": 2,
+    "couponClipCount": 5
   },
   "sources": [
     {
@@ -67,7 +69,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 979
+      "ms": 1045
     },
     {
       "id": "sd_keyboard",
@@ -76,7 +78,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 12,
-      "ms": 824
+      "ms": 1020
     },
     {
       "id": "sd_mech_kb",
@@ -85,7 +87,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 3,
-      "ms": 946
+      "ms": 1174
     },
     {
       "id": "sd_headset",
@@ -93,8 +95,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 10,
-      "ms": 970
+      "itemsKept": 11,
+      "ms": 1103
     },
     {
       "id": "sd_monitor",
@@ -102,8 +104,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 12,
-      "ms": 994
+      "itemsKept": 14,
+      "ms": 1046
     },
     {
       "id": "sd_oled",
@@ -111,8 +113,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 12,
-      "ms": 935
+      "itemsKept": 13,
+      "ms": 1087
     },
     {
       "id": "sd_controller",
@@ -120,8 +122,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 11,
-      "ms": 907
+      "itemsKept": 12,
+      "ms": 1026
     },
     {
       "id": "sd_ps5",
@@ -130,7 +132,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 12,
-      "ms": 884
+      "ms": 1001
     },
     {
       "id": "sd_switch",
@@ -138,8 +140,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 11,
-      "ms": 765
+      "itemsKept": 13,
+      "ms": 882
     },
     {
       "id": "sd_xbox",
@@ -147,8 +149,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 6,
-      "ms": 974
+      "itemsKept": 7,
+      "ms": 945
     },
     {
       "id": "sd_chair",
@@ -157,7 +159,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 3,
-      "ms": 661
+      "ms": 992
     },
     {
       "id": "sd_ssd",
@@ -165,8 +167,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 2,
-      "ms": 1167
+      "itemsKept": 0,
+      "ms": 1151
     },
     {
       "id": "sd_razer",
@@ -175,7 +177,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 791
+      "ms": 942
     },
     {
       "id": "sd_logitech_g",
@@ -184,7 +186,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 22,
-      "ms": 738
+      "ms": 863
     },
     {
       "id": "sd_corsair",
@@ -193,7 +195,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 1042
+      "ms": 1030
     },
     {
       "id": "sd_asus_rog",
@@ -202,7 +204,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 8,
-      "ms": 932
+      "ms": 902
     },
     {
       "id": "sd_steelseries",
@@ -210,8 +212,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 3,
-      "ms": 816
+      "itemsKept": 4,
+      "ms": 794
     },
     {
       "id": "sd_hyperx",
@@ -220,7 +222,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 5,
-      "ms": 740
+      "ms": 815
     },
     {
       "id": "sd_8bitdo",
@@ -229,7 +231,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 873
+      "ms": 911
     },
     {
       "id": "sd_turtle_beach",
@@ -237,8 +239,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 20,
-      "ms": 626
+      "itemsKept": 21,
+      "ms": 1110
     },
     {
       "id": "sd_redragon",
@@ -247,7 +249,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 18,
-      "ms": 556
+      "ms": 920
     },
     {
       "id": "sd_keychron",
@@ -256,7 +258,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 7,
-      "ms": 498
+      "ms": 734
     },
     {
       "id": "sd_elgato",
@@ -265,7 +267,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 530
+      "ms": 786
     },
     {
       "id": "sd_coupons",
@@ -273,17 +275,17 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 17,
-      "ms": 880
+      "itemsKept": 19,
+      "ms": 979
     },
     {
       "id": "dn_videogames",
       "label": "DN Videojuegos Amazon",
       "ok": true,
       "status": 200,
-      "itemsParsed": 22,
-      "itemsKept": 19,
-      "ms": 789
+      "itemsParsed": 21,
+      "itemsKept": 18,
+      "ms": 708
     },
     {
       "id": "dn_monitors",
@@ -292,7 +294,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 12,
-      "ms": 429
+      "ms": 335
     },
     {
       "id": "dn_input",
@@ -300,8 +302,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 20,
-      "itemsKept": 12,
-      "ms": 369
+      "itemsKept": 13,
+      "ms": 355
     }
   ],
   "deals": [
@@ -618,45 +620,6 @@
       "curatorPick": false
     },
     {
-      "id": "amz-B0D22DKLZK",
-      "asin": "B0D22DKLZK",
-      "hasDirectAsin": true,
-      "title": "Star Wars Outlaws (Xbox Series X)",
-      "brand": "Xbox",
-      "isKnownBrand": true,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "xbox"
-      ],
-      "price": 13.35,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0D22DKLZK",
-      "dealUrl": "https://slickdeals.net/f/20585793-star-wars-outlaws-xbox-series-x-13-35-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Star%20Wars%20Outlaws%20(Xbox%20Series%20X)%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/1/3/2/7/8/1/1/300x300/23083710.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": true,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "PROGAMES USA via Amazon [amazon.com] has *Star Wars Outlaws (Xbox Series X)* on sale for *$13.35*. Shipping is free w/ Prime or on orders $35+. PROGAMES USA via Amazon [ ",
-      "publishedAt": "2026-12-25T02:01:00.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "amz-B0DKW2H52M",
       "asin": "B0DKW2H52M",
       "hasDirectAsin": true,
@@ -736,39 +699,39 @@
       "curatorPick": false
     },
     {
-      "id": "amz-B0D53K7HK9",
-      "asin": "B0D53K7HK9",
+      "id": "amz-B0GKHLQTWC",
+      "asin": "B0GKHLQTWC",
       "hasDirectAsin": true,
-      "title": "UGREEN 10Gbps USB 3.2 Gen 2 M.2 NVMe SSD Enclosure",
-      "brand": "Otra marca",
-      "isKnownBrand": false,
-      "category": "componentes",
-      "categoryLabel": "Componentes y SSD",
+      "title": "Ubisoft The Rogue Prince of Persia (Standard Edition, Nintendo Switch)",
+      "brand": "Nintendo",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
       "platforms": [
-        "pc"
+        "switch"
       ],
-      "price": 13.99,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
+      "price": 13.97,
+      "originalPrice": 21.91,
+      "discountPct": 36,
+      "savingsUsd": 7.94,
       "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0D53K7HK9",
-      "dealUrl": "https://slickdeals.net/f/20581947-ugreen-10gbps-usb-3-2-gen-2-m-2-nvme-ssd-enclosure-13-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=UGREEN%2010Gbps%20USB%203.2%20Gen%202%20M.2%20NVMe%20SSD%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/3/5/8/2/5/6/8/8/300x300/23058417.thumb",
+      "amazonUrl": "https://www.amazon.com/dp/B0GKHLQTWC",
+      "dealUrl": "https://slickdeals.net/f/20598177-ac-13-97-the-rogue-prince-of-persia-nintendo-switch-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=%5BAC%5D%20The%20Rogue%20Prince%20of%20Persia%20(Nintendo%20Switch)%20at%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/1/1/7/1/5/2/7/300x300/23097870.thumb",
       "coupon": {
-        "hasCoupon": false,
-        "type": "none",
+        "hasCoupon": true,
+        "type": "clip",
         "code": null,
-        "label": null,
-        "instructions": null
+        "label": "Cupón en página",
+        "instructions": "Activa la casilla del cupón en la página del producto en Amazon."
       },
-      "freeShipping": true,
+      "freeShipping": false,
       "prime": true,
       "wireless": false,
       "rgb": false,
-      "snippet": "UGREEN GROUP LIMITED via Amazon [amazon.com] has *UGREEN 10Gbps USB 3.2 Gen 2 M.2 NVMe SSD Enclosure* on sale w/ code BTVLL9JC for *$13.99*. Shipping is free w/ Prime or ",
-      "publishedAt": "2026-12-24T05:13:40.000Z",
+      "snippet": "Amazon [amazon.com] has *The Rogue Prince of Persia *(Nintendo Switch) for $22.31 - $8.34 when you 'clip' the coupon on product page = *$13.97*. *Shipping is free* with P",
+      "publishedAt": "2026-12-28T08:53:20.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -808,84 +771,6 @@
       "rgb": false,
       "snippet": "Amazon [amazon.com] has *Turtle Beach PlayTrek Hard Shell Slim Carrying Case for Nintendo Switch 2 w/ 12 Game Card Holder (Charcoal Black)* on sale for *$13.99*. Shipping",
       "publishedAt": "2026-11-29T08:05:08.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "amz-B0GKHLQTWC",
-      "asin": "B0GKHLQTWC",
-      "hasDirectAsin": true,
-      "title": "Ubisoft The Rogue Prince of Persia (Standard Edition, Nintendo Switch)",
-      "brand": "Nintendo",
-      "isKnownBrand": true,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "switch"
-      ],
-      "price": 14.95,
-      "originalPrice": 21.91,
-      "discountPct": 32,
-      "savingsUsd": 6.96,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0GKHLQTWC",
-      "dealUrl": "https://slickdeals.net/f/20594589-ubisoft-the-rogue-prince-of-persia-standard-edition-nintendo-switch-14-95-w-coupon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Ubisoft%20The%20Rogue%20Prince%20of%20Persia%20(Standard%20Edition%2C%20Nintendo%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/23089680.thumb",
-      "coupon": {
-        "hasCoupon": true,
-        "type": "clip",
-        "code": null,
-        "label": "Cupón $6.96 OFF",
-        "instructions": "Activa la casilla del cupón en la página del producto en Amazon."
-      },
-      "freeShipping": false,
-      "prime": true,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Amazon [amazon.com] has *Ubisoft The Rogue Prince of Persia (Standard Edition, Nintendo Switch)* on sale for $21.91 - $6.96 off when you 'clip' the coupon [amazon.com] on",
-      "publishedAt": "2026-12-27T11:10:17.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "amz-B0FS963QY8",
-      "asin": "B0FS963QY8",
-      "hasDirectAsin": true,
-      "title": "Avatar: Frontiers of Pandora - From the Ashes Edition (PS5) -",
-      "brand": "PlayStation",
-      "isKnownBrand": true,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "ps"
-      ],
-      "price": 14.97,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0FS963QY8",
-      "dealUrl": "https://slickdeals.net/f/20584662-avatar-frontiers-of-pandora-from-the-ashes-edition-ps5-14-97?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Avatar%3A%20Frontiers%20of%20Pandora%20-%20From%20the%20Ashes%20Edition%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/9/4/6/5/6/8/300x300/23066550.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": true,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Amazon - Free shipping with Prime https://www.amazon.com/gp/product...smid=&th=1 Walmart - Free store pick up. Free shipping on orders $35+ or with Walmart+... Amazon - F",
-      "publishedAt": "2026-12-24T19:28:21.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -1042,6 +927,84 @@
       "rgb": false,
       "snippet": "Micro Center via Amazon [amazon.com] has *MSI Force GC30V2 White Wireless Gaming Controller* for *$15.00*. *Shipping is free* w/ Prime or on $35+ orders. That's about the",
       "publishedAt": "2026-12-21T08:49:45.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "amz-B0BHM5FTPW",
+      "asin": "B0BHM5FTPW",
+      "hasDirectAsin": true,
+      "title": "[AC] $15.98 | Loop8: Summer of Gods Celestial Edition (Xbox One)",
+      "brand": "Xbox",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "xbox"
+      ],
+      "price": 15.98,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0BHM5FTPW",
+      "dealUrl": "https://slickdeals.net/f/20598714-ac-15-98-loop8-summer-of-gods-celestial-edition-xbox-one-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=%5BAC%5D%20Loop8%3A%20Summer%20of%20Gods%20Celestial%20Edition%20(Xbox%20One)%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/1/1/7/1/5/2/7/300x300/23099316.thumb",
+      "coupon": {
+        "hasCoupon": true,
+        "type": "clip",
+        "code": null,
+        "label": "Cupón en página",
+        "instructions": "Activa la casilla del cupón en la página del producto en Amazon."
+      },
+      "freeShipping": false,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Amazon [amazon.com] has *Loop8: Summer of Gods Celestial Edition *(Xbox One) for $29.05 - $13.07 when you 'clip' the coupon on product page = *$15.98*. *Shipping is free*",
+      "publishedAt": "2026-12-28T12:41:27.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "amz-B0F489G115",
+      "asin": "B0F489G115",
+      "hasDirectAsin": true,
+      "title": "GameSir Tegenaria Lite Wired Game Controller For Switch, Android, iOS, PC (White)",
+      "brand": "GameSir",
+      "isKnownBrand": true,
+      "category": "mandos",
+      "categoryLabel": "Mandos / Controles",
+      "platforms": [
+        "pc"
+      ],
+      "price": 15.99,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0F489G115",
+      "dealUrl": "https://slickdeals.net/f/20598195-15-99-gamesir-tegenaria-lite-wired-game-controller-for-switch-android-ios-pc-white-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=GameSir%20Tegenaria%20Lite%20Wired%20Game%20Controller%20For%20Switch%2C%20Android%2C%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/1/1/7/1/5/2/7/300x300/23097945.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": false,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "GameSir Official Store US via Amazon [amazon.com] has *GameSir Tegenaria Lite Wired Game Controller For Switch, Android, iOS, PC *(White) for *$15.99*. *Shipping is free*",
+      "publishedAt": "2026-12-28T08:55:42.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -1558,45 +1521,6 @@
       "curatorPick": false
     },
     {
-      "id": "dealnews-srui9s",
-      "asin": null,
-      "hasDirectAsin": false,
-      "title": "Just Dance Decades of Hits Limited Edition for Nintendo Switch",
-      "brand": "Nintendo",
-      "isKnownBrand": true,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "switch"
-      ],
-      "price": 20,
-      "originalPrice": 40,
-      "discountPct": 50,
-      "savingsUsd": 20,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/s?k=Just%20Dance%20Decades%20of%20Hits%20Limited%20Edition%20for%20Nintendo&s=price-asc-rank",
-      "dealUrl": "https://www.dealnews.com/products/Ubisoft/Just-Dance-Decades-of-Hits-Limited-Edition-for-Nintendo-Switch/524411.html?iref=rss-c191",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Just%20Dance%20Decades%20of%20Hits%20Limited%20Edition%20for%20Nintendo%20coupon",
-      "image": "https://d.dlnws.com/64599/1798237348-product-trimmed.jpg?h=250&w=160",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": true,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Amazon has this Just Dance 2027: Decades of Hits Limited Edition for Nintendo Switch at 50% off. At $20, it sits $14 below its 90-day average price. The game is a downloa",
-      "publishedAt": "2026-12-25T22:22:34.000Z",
-      "sources": [
-        "DealNews"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "amz-B0FSGGYHFL",
       "asin": "B0FSGGYHFL",
       "hasDirectAsin": true,
@@ -1671,6 +1595,45 @@
       "publishedAt": "2026-12-18T15:12:07.000Z",
       "sources": [
         "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "dealnews-srui9s",
+      "asin": null,
+      "hasDirectAsin": false,
+      "title": "Just Dance Decades of Hits Limited Edition for Nintendo Switch",
+      "brand": "Nintendo",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "switch"
+      ],
+      "price": 20,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/s?k=Just%20Dance%20Decades%20of%20Hits%20Limited%20Edition%20for%20Nintendo&s=price-asc-rank",
+      "dealUrl": "https://www.dealnews.com/products/Ubisoft/Just-Dance-Decades-of-Hits-Limited-Edition-for-Nintendo-Switch/524411.html?iref=rss-c191",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Just%20Dance%20Decades%20of%20Hits%20Limited%20Edition%20for%20Nintendo%20coupon",
+      "image": "https://d.dlnws.com/64599/1796724400-81fxluexpbl.jpg?h=250&w=154",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "At Amazon, get Just Dance Decades of Hits Limited Edition for Nintendo Switch for $20. It's the best price we could find by $3. Shipping is free for Prime members. Buy No",
+      "publishedAt": "2026-12-08T10:06:46.000Z",
+      "sources": [
+        "DealNews"
       ],
       "curatorPick": false
     },
@@ -1792,45 +1755,6 @@
       "curatorPick": false
     },
     {
-      "id": "slickdeals-1k485e",
-      "asin": null,
-      "hasDirectAsin": false,
-      "title": "Prime: PUPGSIS T12 4-Channel USB Gaming Audio Mixer with XLR Input & 48V Phantom Power",
-      "brand": "Otra marca",
-      "isKnownBrand": false,
-      "category": "streaming",
-      "categoryLabel": "Streaming y Captura",
-      "platforms": [
-        "pc"
-      ],
-      "price": 23.99,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/s?k=Prime%3A%20PUPGSIS%20T12%204-Channel%20USB%20Gaming%20Audio%20Mixer%20with&s=price-asc-rank",
-      "dealUrl": "https://slickdeals.net/f/20583681-prime-pupgsis-t12-4-channel-usb-gaming-audio-mixer-with-xlr-input-48v-phantom-power-23-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Prime%3A%20PUPGSIS%20T12%204-Channel%20USB%20Gaming%20Audio%20Mixer%20with%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/9/8/6/1/7/8/300x300/23064042.thumb",
-      "coupon": {
-        "hasCoupon": true,
-        "type": "code",
-        "code": "V5MEDR9H",
-        "label": "Código promocional",
-        "instructions": "Copia el código V5MEDR9H y pégalo al finalizar la compra en Amazon."
-      },
-      "freeShipping": true,
-      "prime": true,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Prime: *PUPGSIS T12 4-Channel USB Gaming Audio Mixer* with XLR Input & 48V Phantom Power $23.99 + Free Shipping *PUPGSIS *via Amazon has the PUPGSIS T12 4-Channel USB Gam",
-      "publishedAt": "2026-12-24T15:21:22.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "amz-B00P5AMT7M",
       "asin": "B00P5AMT7M",
       "hasDirectAsin": true,
@@ -1942,6 +1866,45 @@
       "rgb": false,
       "snippet": "Redragon Official via Amazon [amazon.com] has for *Prime Members*: *Redragon K671 Wired Red Switch Mechanical Gaming Keyboard w/ PBT Keycaps* on sale for *$23.99*. *Shipp",
       "publishedAt": "2026-10-07T17:50:35.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "amz-B0F65ZBSXY",
+      "asin": "B0F65ZBSXY",
+      "hasDirectAsin": true,
+      "title": "Yakuza 0: Director’s Cut (Nintendo Switch 2 Game-Key Card)",
+      "brand": "Nintendo",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "switch"
+      ],
+      "price": 24.03,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0F65ZBSXY",
+      "dealUrl": "https://slickdeals.net/f/20599029-yakuza-0-director-s-cut-nintendo-switch-2-game-key-card-24-03-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Yakuza%200%3A%20Director%E2%80%99s%20Cut%20(Nintendo%20Switch%202%20Game-Key%20Card)%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/1/4/1/3/2/6/0/300x300/23100066.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Amazon [amazon.com] has *Yakuza 0: Director's Cut *(Nintendo Switch 2 Game-Key Card) for *$24.03*. *Shipping is free* with Prime or on $35+ Amazon [ amazon.com ] has Yaku",
+      "publishedAt": "2026-12-28T14:15:15.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -2263,7 +2226,7 @@
       "id": "amz-B0H63KL3LR",
       "asin": "B0H63KL3LR",
       "hasDirectAsin": true,
-      "title": "Grime II Definitive Edition for Xbox Series X",
+      "title": "Grime II: Definitive Edition - Xbox Series X",
       "brand": "Xbox",
       "isKnownBrand": true,
       "category": "consolas",
@@ -2272,9 +2235,9 @@
         "xbox"
       ],
       "price": 26.99,
-      "originalPrice": 40,
-      "discountPct": 33,
-      "savingsUsd": 13.01,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
       "currency": "USD",
       "amazonUrl": "https://www.amazon.com/dp/B0H63KL3LR",
       "dealUrl": "https://slickdeals.net/f/20594835-grime-ii-definitive-edition-xbox-series-x-26-99-free-s-h-w-prime-or-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -2294,8 +2257,7 @@
       "snippet": "Amazon.com has Grime II: Definitive Edition - Xbox Series X for $26.99. Shipping is free with Prime or on $35+ orders. https://www.amazon.com/dp/B0H63KL3LR Amazon.com has",
       "publishedAt": "2026-12-27T13:06:21.000Z",
       "sources": [
-        "Slickdeals",
-        "DealNews"
+        "Slickdeals"
       ],
       "curatorPick": false
     },
@@ -2960,6 +2922,45 @@
       "rgb": true,
       "snippet": "Amazon has select mechanical keyboards on sale with promotional discount codes. Shipping is free with Prime or on orders $35+ Coupon expires 10/30 JWULCTY7 https://www.am",
       "publishedAt": "2026-10-15T18:07:54.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "amz-B0FKPD1TF9",
+      "asin": "B0FKPD1TF9",
+      "hasDirectAsin": true,
+      "title": "Octopath Traveler 0 (PS5)",
+      "brand": "PlayStation",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "ps"
+      ],
+      "price": 30,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0FKPD1TF9",
+      "dealUrl": "https://slickdeals.net/f/20598942-octopath-traveler-0-ps5-30-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Octopath%20Traveler%200%20(PS5)%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/1/4/1/3/2/6/0/300x300/23099811.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Amazon [amazon.com] has *Octopath Traveler 0 *(PS5) for *$29.99*.* Shipping is free* with Prime or on $35+ Amazon [ amazon.com ] has Octopath Traveler 0 (PS5) for $29.99 ",
+      "publishedAt": "2026-12-28T13:50:30.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -3867,6 +3868,45 @@
       "curatorPick": false
     },
     {
+      "id": "amz-B0F1HTGDTL",
+      "asin": "B0F1HTGDTL",
+      "hasDirectAsin": true,
+      "title": "$42 XBOX Wireless Gaming Controller - Robot White",
+      "brand": "Xbox",
+      "isKnownBrand": true,
+      "category": "mandos",
+      "categoryLabel": "Mandos / Controles",
+      "platforms": [
+        "xbox"
+      ],
+      "price": 42,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0F1HTGDTL",
+      "dealUrl": "https://slickdeals.net/f/20598543-42-xbox-wireless-gaming-controller-robot-white?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=XBOX%20Wireless%20Gaming%20Controller%20-%20Robot%20White%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/2/1/9/3/4/6/6/300x300/23099043.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": false,
+      "prime": false,
+      "wireless": true,
+      "rgb": false,
+      "snippet": "https://www.amazon.com/Xbox-Wirel...r=8-1&th=1 https://www.amazon.com/Xbox-Wirel...r=8-1&th=1",
+      "publishedAt": "2026-12-28T11:18:42.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "dealnews-13zplue",
       "asin": null,
       "hasDirectAsin": false,
@@ -4402,14 +4442,15 @@
         "label": null,
         "instructions": null
       },
-      "freeShipping": false,
+      "freeShipping": true,
       "prime": false,
       "wireless": true,
       "rgb": true,
       "snippet": "Logitech G703 LIGHTSPEED Wireless Gaming Mouse, Hero 25K Sensor - Black | Lightweight gaming mouse, PowerPlay compatible, Lightsync RGB, 95G + 10G optional, 100-25,600 DP",
       "publishedAt": "2026-12-17T23:55:03.000Z",
       "sources": [
-        "Slickdeals"
+        "Slickdeals",
+        "DealNews"
       ],
       "curatorPick": false
     },
@@ -5471,6 +5512,45 @@
       "curatorPick": false
     },
     {
+      "id": "amz-B0GTZTV7TP",
+      "asin": "B0GTZTV7TP",
+      "hasDirectAsin": true,
+      "title": "GIGABYTE G25F2A 24.5\" FHD IPS Gaming Monitor, 240Hz, 1ms GTG, FreeSync Premium, Height & Tilt Adjustable",
+      "brand": "Gigabyte / AORUS",
+      "isKnownBrand": true,
+      "category": "monitores",
+      "categoryLabel": "Monitores",
+      "platforms": [
+        "pc"
+      ],
+      "price": 86.9,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0GTZTV7TP",
+      "dealUrl": "https://slickdeals.net/f/20598423-86-90-gigabyte-g25f2a-24-5-fhd-ips-gaming-monitor-240hz-1ms-gtg-freesync-premium-height-tilt-adjustable-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=GIGABYTE%20G25F2A%2024.5%22%20FHD%20IPS%20Gaming%20Monitor%2C%20240Hz%2C%201ms%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/2/9/8/1/5/7/1/1/300x300/23098707.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": false,
+      "prime": false,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Amazon.com has GIGABYTE G25F2A 24.5\" SuperSpeed IPS FHD Gaming Monitor | Black, FHD 1920x1080, 240Hz, 1ms GTG, HDMI, DP, AMD Freesync Premium, Height and Tilt Adjustable ",
+      "publishedAt": "2026-12-28T10:06:33.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "amz-B0CVRGCGWJ",
       "asin": "B0CVRGCGWJ",
       "hasDirectAsin": true,
@@ -6409,6 +6489,46 @@
       "curatorPick": false
     },
     {
+      "id": "amz-B09ZW52XSQ",
+      "asin": "B09ZW52XSQ",
+      "hasDirectAsin": true,
+      "title": "SteelSeries Arctis Nova Pro X Wired Gaming Headset w/ GameDAC Gen 2 (Xbox/PC)",
+      "brand": "SteelSeries",
+      "isKnownBrand": true,
+      "category": "audifonos",
+      "categoryLabel": "Headsets / Audio",
+      "platforms": [
+        "xbox",
+        "pc"
+      ],
+      "price": 124.99,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B09ZW52XSQ",
+      "dealUrl": "https://slickdeals.net/f/20597946-steelseries-arctis-nova-pro-x-wired-gaming-headset-w-gamedac-gen-2-xbox-pc-124-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=SteelSeries%20Arctis%20Nova%20Pro%20X%20Wired%20Gaming%20Headset%20w%2F%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/23097177.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": false,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Amazon [amazon.com] has *SteelSeries Arctis Nova Pro X Wired Gaming Headset w/ GameDAC Gen 2 (Xbox/PC)* for *$124.99*. *Shipping is free* w/ Prime or on $35+ orders. That",
+      "publishedAt": "2026-12-28T08:19:37.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "amz-B0DB1XBRBK",
       "asin": "B0DB1XBRBK",
       "hasDirectAsin": true,
@@ -6678,45 +6798,6 @@
       "publishedAt": "2026-12-16T18:29:28.000Z",
       "sources": [
         "DealNews"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "amz-B0HCVCBPJM",
-      "asin": "B0HCVCBPJM",
-      "hasDirectAsin": true,
-      "title": "INNOCN 27\" QHD 2560 x 1440P 144Hz USB C Monitor, 1ms Display, White -CB27Q1",
-      "brand": "Otra marca",
-      "isKnownBrand": false,
-      "category": "monitores",
-      "categoryLabel": "Monitores",
-      "platforms": [
-        "pc"
-      ],
-      "price": 139.98,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0HCVCBPJM",
-      "dealUrl": "https://slickdeals.net/f/20579367-innocn-27-qhd-2560-x-1440p-144hz-usb-c-monitor-1ms-display-white-cb27q1-139-98?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=INNOCN%2027%22%20QHD%202560%20x%201440P%20144Hz%20USB%20C%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/1/5/3/4/7/0/300x300/23051172.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": false,
-      "prime": false,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "INNOCN 27\" QHD 2560 x 1440P 144Hz USB C Monitor, 1ms Display, White -CB27Q1 | HDR400, IPS, Ultra-Slim, Vertical, Mountable, for Working, Lite Gaming, White Gaming Monitor",
-      "publishedAt": "2026-12-23T17:06:32.000Z",
-      "sources": [
-        "Slickdeals"
       ],
       "curatorPick": false
     },
@@ -7387,6 +7468,45 @@
       "curatorPick": false
     },
     {
+      "id": "amz-B0HG3PYNFY",
+      "asin": "B0HG3PYNFY",
+      "hasDirectAsin": true,
+      "title": "[NEW] $189.99 | Samsung 32\" Odyssey G5 (G55H) QHD 180Hz Curved Gaming Monitor",
+      "brand": "Samsung",
+      "isKnownBrand": true,
+      "category": "monitores",
+      "categoryLabel": "Monitores",
+      "platforms": [
+        "pc"
+      ],
+      "price": 189.99,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0HG3PYNFY",
+      "dealUrl": "https://slickdeals.net/f/20598000-new-189-99-samsung-32-odyssey-g5-g55h-qhd-180hz-curved-gaming-monitor-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=%5BNEW%5D%20Samsung%2032%22%20Odyssey%20G5%20(G55H)%20QHD%20180Hz%20Curved%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/1/1/7/1/5/2/7/300x300/23097336.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": false,
+      "prime": false,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Amazon [amazon.com] has *Samsung 32\" Odyssey G5 *(G55H) QHD 180Hz Curved Gaming Monitor for *$189.99*. *Shipping is free*. amazon.com/dp/B0HG3PYNFY [amazon.com] Please re",
+      "publishedAt": "2026-12-28T08:26:14.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "dealnews-1ve8mdo",
       "asin": null,
       "hasDirectAsin": false,
@@ -7857,6 +7977,85 @@
       "curatorPick": false
     },
     {
+      "id": "amz-B0B3VRDML3",
+      "asin": "B0B3VRDML3",
+      "hasDirectAsin": true,
+      "title": "Victrix Pro FS Fight Stick Arcade Controller for PlayStation, PS5, PS4, PC | Esports, Tournament-Grade, 9 Sanwa Denshi Buttons",
+      "brand": "PlayStation",
+      "isKnownBrand": true,
+      "category": "mandos",
+      "categoryLabel": "Mandos / Controles",
+      "platforms": [
+        "ps",
+        "pc"
+      ],
+      "price": 299.99,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0B3VRDML3",
+      "dealUrl": "https://slickdeals.net/f/20598066-victrix-pro-fs-fight-stick-arcade-controller-for-playstation-ps5-ps4-pc-esports-tournament-grade-9-sanwa-denshi-buttons-299-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Victrix%20Pro%20FS%20Fight%20Stick%20Arcade%20Controller%20for%20PlayStation%2C%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/1/1/1/4/0/3/1/6/300x300/23097504.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": false,
+      "prime": false,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Victrix Pro FS Fight Stick Arcade Controller for PlayStation, PS5, PS4, PC [amazon.com] $299.99 Esports, Tournament-Grade, 9 Sanwa Denshi Buttons, Aluminum Body, Detachab",
+      "publishedAt": "2026-12-28T08:35:18.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "amz-B0HS1FY3HN",
+      "asin": "B0HS1FY3HN",
+      "hasDirectAsin": true,
+      "title": "LG 32G650B-B 32-inch Ultragear QHD IPS 300Hz 1ms USB Type-C Gaming Monitor | (2560 x 1440), DisplayHDR 400",
+      "brand": "LG UltraGear",
+      "isKnownBrand": true,
+      "category": "monitores",
+      "categoryLabel": "Monitores",
+      "platforms": [
+        "pc"
+      ],
+      "price": 299.99,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0HS1FY3HN",
+      "dealUrl": "https://slickdeals.net/f/20598048-lg-32g650b-b-32-inch-ultragear-qhd-ips-300hz-1ms-usb-type-c-gaming-monitor-2560-x-1440-displayhdr-400-299-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=LG%2032G650B-B%2032-inch%20Ultragear%20QHD%20IPS%20300Hz%201ms%20USB%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/1/1/1/4/0/3/1/6/300x300/23097468.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": false,
+      "prime": false,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "LG 32G650B-B 32-inch Ultragear QHD IPS 300Hz 1ms USB Type-C Gaming Monitor [amazon.com] $299.99 (2560 x 1440), DisplayHDR 400, NVIDIA G-Sync, AMD FreeSync Premium, DCI-P3",
+      "publishedAt": "2026-12-28T08:33:32.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "amz-B0CPQ7RF6Z",
       "asin": "B0CPQ7RF6Z",
       "hasDirectAsin": true,
@@ -7874,9 +8073,9 @@
       "savingsUsd": 0,
       "currency": "USD",
       "amazonUrl": "https://www.amazon.com/dp/B0CPQ7RF6Z",
-      "dealUrl": "https://slickdeals.net/f/20450256-turtle-beach-velocityone-flightdeck-universal-hotas-simulation-system-pc-299-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "dealUrl": "https://slickdeals.net/f/20597991-turtle-beach-velocityone-flightdeck-universal-hotas-simulation-system-pc-windows-10-11-pcs-joystick-throttle-for-air-space-combat-simulation-299-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
       "couponSearchUrl": "https://www.amazon.com/s?k=Turtle%20Beach%20VelocityOne%20Flightdeck%20Universal%20HOTAS%20Simulation%20System%20-%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/1/1/1/4/0/3/1/6/300x300/22718331.thumb",
+      "image": "https://static.slickdealscdn.com/attachment/1/1/1/4/0/3/1/6/300x300/23097252.thumb",
       "coupon": {
         "hasCoupon": false,
         "type": "none",
@@ -7888,8 +8087,8 @@
       "prime": false,
       "wireless": false,
       "rgb": false,
-      "snippet": "Turtle Beach VelocityOne Flightdeck Universal HOTAS Simulation System - PC Windows 10 & 11 PCs, Joystick & Throttle for Air & Space Combat Simulation, Touch Display, 139 ",
-      "publishedAt": "2026-12-01T00:50:12.000Z",
+      "snippet": "Turtle Beach VelocityOne Flightdeck Universal HOTAS Simulation System - PC [amazon.com] $299.99 Windows 10 & 11 PCs, Joystick & Throttle for Air & Space Combat Simulation",
+      "publishedAt": "2026-12-28T08:25:17.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -8014,6 +8213,45 @@
       "curatorPick": false
     },
     {
+      "id": "amz-B0GK2R59QW",
+      "asin": "B0GK2R59QW",
+      "hasDirectAsin": true,
+      "title": "Acer Predator 27in QHD 2560x1440 IPS 360Hz Gaming Monitor XB273U F5bmiiprx | 0.5ms, NVIDIA G-Sync, 2xHDMI 2.1, DisplayPort, USB Hub, Ergo Stand, Speaker,",
+      "brand": "Acer",
+      "isKnownBrand": true,
+      "category": "monitores",
+      "categoryLabel": "Monitores",
+      "platforms": [
+        "pc"
+      ],
+      "price": 324,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0GK2R59QW",
+      "dealUrl": "https://slickdeals.net/f/20597877-acer-predator-27in-qhd-2560x1440-ips-360hz-gaming-monitor-xb273u-f5bmiiprx-0-5ms-nvidia-g-sync-2xhdmi-2-1-displayport-usb-hub-ergo-stand-speaker-for-324?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Acer%20Predator%2027in%20QHD%202560x1440%20IPS%20360Hz%20Gaming%20Monitor%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/9/2/3/2/7/8/3/300x300/23097036.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": false,
+      "prime": false,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "sold by amazon https://www.amazon.com/dp/B0GK2R59QW sold by amazon https://www.amazon.com/dp/B0GK2R59QW",
+      "publishedAt": "2026-12-28T08:05:48.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "amz-B0FD8NP2DC",
       "asin": "B0FD8NP2DC",
       "hasDirectAsin": true,
@@ -8086,45 +8324,6 @@
       "rgb": false,
       "snippet": "Amazon [amazon.com] has *Logitech G RS50 Direct Drive Racing Wheel & RS Pedal SE (Hall Effect) Bundle* on sale for *$499.98*. *Shipping is free*. *Compiled From Merchant'",
       "publishedAt": "2026-12-14T04:06:57.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "amz-B0GWFXV9KD",
-      "asin": "B0GWFXV9KD",
-      "hasDirectAsin": true,
-      "title": "Samsung 27\" Odyssey G8 (G80HF) Gaming Monitor - 5K Resolution, Fast IPS | 180Hz, Dual Mode QHD 360Hz, 218 PPI",
-      "brand": "Samsung",
-      "isKnownBrand": true,
-      "category": "monitores",
-      "categoryLabel": "Monitores",
-      "platforms": [
-        "pc"
-      ],
-      "price": 529.99,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0GWFXV9KD",
-      "dealUrl": "https://slickdeals.net/f/20561484-samsung-27-odyssey-g8-g80hf-gaming-monitor-5k-resolution-fast-ips-180hz-dual-mode-qhd-360hz-218-ppi-529-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Samsung%2027%22%20Odyssey%20G8%20(G80HF)%20Gaming%20Monitor%20-%205K%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/1/1/1/4/0/3/1/6/300x300/23006295.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": false,
-      "prime": false,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Samsung 27\" Odyssey G8 (G80HF) Gaming Monitor - 5K Resolution, Fast IPS [amazon.com] $529.99 180Hz, Dual Mode QHD 360Hz, 218 PPI, DP 2.1, HDR10+ Gaming, 1ms, GSync Compat",
-      "publishedAt": "2026-12-19T23:34:31.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -8443,6 +8642,45 @@
       "curatorPick": false
     },
     {
+      "id": "amz-B0CDQMQQS2",
+      "asin": "B0CDQMQQS2",
+      "hasDirectAsin": true,
+      "title": "49\" Samsung Odyssey G93SC DQHD QD-OLED 240Hz Ultrawide Curved Monitor",
+      "brand": "Samsung",
+      "isKnownBrand": true,
+      "category": "monitores",
+      "categoryLabel": "Monitores",
+      "platforms": [
+        "pc"
+      ],
+      "price": 854.99,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0CDQMQQS2",
+      "dealUrl": "https://slickdeals.net/f/20598003-854-99-49-samsung-odyssey-g93sc-dqhd-qd-oled-240hz-ultrawide-curved-monitor-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=49%22%20Samsung%20Odyssey%20G93SC%20DQHD%20QD-OLED%20240Hz%20Ultrawide%20Curved%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/1/1/7/1/5/2/7/300x300/23097348.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": false,
+      "prime": false,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Amazon [amazon.com] has *49\" Samsung Odyssey G93SC DQHD QD-OLED 240Hz Ultrawide Curved Monitor* for *$854.99*. *Shipping is free*. *** Previous *🔥Frontpage Deal* at *$85",
+      "publishedAt": "2026-12-28T08:26:37.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "dealnews-1isw230",
       "asin": null,
       "hasDirectAsin": false,
@@ -8671,45 +8909,6 @@
       "rgb": false,
       "snippet": "LG 39GX950B-B 39-inch Ultragear evo 5K2K OLED 165Hz Curved Gaming Monitor Dual-Mode (WUHD 165Hz/WFHD 330Hz), 0.03ms, NVIDIA G-Sync & FreeSync Premium Pro, DisplayHDR True",
       "publishedAt": "2026-12-14T13:25:41.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "amz-B0H9R6V66F",
-      "asin": "B0H9R6V66F",
-      "hasDirectAsin": true,
-      "title": "NIMO Mini PC Ryzen AI Max+ 388 Mini PC, 64GB RAM, 1TB SSD, Radeon 8060S",
-      "brand": "AMD",
-      "isKnownBrand": true,
-      "category": "pc_laptops",
-      "categoryLabel": "Laptops y PCs",
-      "platforms": [
-        "pc"
-      ],
-      "price": 1991.99,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0H9R6V66F",
-      "dealUrl": "https://slickdeals.net/f/20579058-nimo-mini-pc-ryzen-ai-max-388-mini-pc-64gb-ram-1tb-ssd-radeon-8060s-1991-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=NIMO%20Mini%20PC%20Ryzen%20AI%20Max%2B%20388%20Mini%20PC%2C%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/3/3/7/7/0/1/3/7/300x300/23050467.thumb",
-      "coupon": {
-        "hasCoupon": true,
-        "type": "code",
-        "code": "2RJZMZH9",
-        "label": "Código promocional",
-        "instructions": "Copia el código 2RJZMZH9 y pégalo al finalizar la compra en Amazon."
-      },
-      "freeShipping": true,
-      "prime": false,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Tech-Express via Amazon [amazon.com] has the *NIMO mini PC with an AMD Ryzen AI Max+ 388 processor, Radeon 8060S graphics, 64GB LPDDR5X memory and a 1TB SSD* for $1,991.9",
-      "publishedAt": "2026-12-23T15:56:43.000Z",
       "sources": [
         "Slickdeals"
       ],
