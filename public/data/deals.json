@@ -1,46 +1,46 @@
 {
-  "updatedAt": "2026-12-27T23:31:19.493Z",
-  "totalDeals": 214,
+  "updatedAt": "2026-12-28T05:03:51.487Z",
+  "totalDeals": 215,
   "couponDeals": 8,
-  "directAsinDeals": 177,
+  "directAsinDeals": 178,
   "cheapestPrice": 4.99,
   "stats": {
     "minPrice": 4.99,
     "maxPrice": 1991.99,
     "byCategory": {
-      "ratones": 25,
+      "ratones": 26,
       "teclados": 31,
       "audifonos": 13,
       "monitores": 30,
       "mandos": 34,
-      "consolas": 37,
+      "consolas": 36,
       "componentes": 9,
       "pc_laptops": 2,
-      "streaming": 16,
+      "streaming": 17,
       "sillas": 17
     },
     "byPlatform": {
-      "pc": 170,
-      "ps": 25,
-      "xbox": 16,
-      "switch": 22,
+      "pc": 172,
+      "ps": 24,
+      "xbox": 15,
+      "switch": 23,
       "handheld": 1,
       "vr": 0
     },
     "byBrand": {
       "Logitech": 7,
+      "Redragon": 15,
       "Razer": 12,
       "Logitech G": 26,
       "Otra marca": 18,
       "Corsair": 12,
-      "PlayStation": 19,
+      "PlayStation": 17,
       "Xbox": 6,
       "Turtle Beach": 18,
-      "Nintendo": 13,
+      "Nintendo": 14,
       "MSI": 4,
       "8BitDo": 12,
-      "Redragon": 14,
-      "HyperX": 4,
+      "HyperX": 5,
       "Glorious": 1,
       "ASUS ROG / TUF": 7,
       "Keychron": 7,
@@ -67,7 +67,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 1490
+      "ms": 979
     },
     {
       "id": "sd_keyboard",
@@ -76,7 +76,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 12,
-      "ms": 1205
+      "ms": 824
     },
     {
       "id": "sd_mech_kb",
@@ -85,7 +85,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 3,
-      "ms": 915
+      "ms": 946
     },
     {
       "id": "sd_headset",
@@ -94,7 +94,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 1176
+      "ms": 970
     },
     {
       "id": "sd_monitor",
@@ -103,7 +103,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 12,
-      "ms": 1208
+      "ms": 994
     },
     {
       "id": "sd_oled",
@@ -112,7 +112,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 12,
-      "ms": 1178
+      "ms": 935
     },
     {
       "id": "sd_controller",
@@ -121,7 +121,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 1216
+      "ms": 907
     },
     {
       "id": "sd_ps5",
@@ -129,8 +129,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 11,
-      "ms": 1352
+      "itemsKept": 12,
+      "ms": 884
     },
     {
       "id": "sd_switch",
@@ -138,8 +138,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 10,
-      "ms": 838
+      "itemsKept": 11,
+      "ms": 765
     },
     {
       "id": "sd_xbox",
@@ -147,8 +147,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 7,
-      "ms": 740
+      "itemsKept": 6,
+      "ms": 974
     },
     {
       "id": "sd_chair",
@@ -157,7 +157,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 3,
-      "ms": 865
+      "ms": 661
     },
     {
       "id": "sd_ssd",
@@ -166,7 +166,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 2,
-      "ms": 1142
+      "ms": 1167
     },
     {
       "id": "sd_razer",
@@ -175,7 +175,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 730
+      "ms": 791
     },
     {
       "id": "sd_logitech_g",
@@ -184,7 +184,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 22,
-      "ms": 965
+      "ms": 738
     },
     {
       "id": "sd_corsair",
@@ -193,7 +193,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 1003
+      "ms": 1042
     },
     {
       "id": "sd_asus_rog",
@@ -202,7 +202,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 8,
-      "ms": 1012
+      "ms": 932
     },
     {
       "id": "sd_steelseries",
@@ -210,8 +210,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 4,
-      "ms": 849
+      "itemsKept": 3,
+      "ms": 816
     },
     {
       "id": "sd_hyperx",
@@ -219,8 +219,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 4,
-      "ms": 784
+      "itemsKept": 5,
+      "ms": 740
     },
     {
       "id": "sd_8bitdo",
@@ -229,7 +229,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 1078
+      "ms": 873
     },
     {
       "id": "sd_turtle_beach",
@@ -238,7 +238,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 20,
-      "ms": 652
+      "ms": 626
     },
     {
       "id": "sd_redragon",
@@ -247,7 +247,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 18,
-      "ms": 667
+      "ms": 556
     },
     {
       "id": "sd_keychron",
@@ -256,7 +256,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 7,
-      "ms": 699
+      "ms": 498
     },
     {
       "id": "sd_elgato",
@@ -265,7 +265,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 771
+      "ms": 530
     },
     {
       "id": "sd_coupons",
@@ -274,7 +274,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 17,
-      "ms": 1093
+      "ms": 880
     },
     {
       "id": "dn_videogames",
@@ -283,7 +283,7 @@
       "status": 200,
       "itemsParsed": 22,
       "itemsKept": 19,
-      "ms": 528
+      "ms": 789
     },
     {
       "id": "dn_monitors",
@@ -292,7 +292,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 12,
-      "ms": 483
+      "ms": 429
     },
     {
       "id": "dn_input",
@@ -301,7 +301,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 12,
-      "ms": 191
+      "ms": 369
     }
   ],
   "deals": [
@@ -339,6 +339,45 @@
       "rgb": false,
       "snippet": "Amazon.com has Logitech G240 Cloth Gaming Mouse Pad, Non-Slip Mouse Mat - Black | Mousepad is optimized for gaming sensors with moderate surface friction, consistent surf",
       "publishedAt": "2026-12-18T10:06:31.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "amz-B0GR4FPHT7",
+      "asin": "B0GR4FPHT7",
+      "hasDirectAsin": true,
+      "title": "Redragon Dual-Mode Ambidextrous Wireless Silent Mouse (M656, Black)",
+      "brand": "Redragon",
+      "isKnownBrand": true,
+      "category": "ratones",
+      "categoryLabel": "Mouses / Ratones",
+      "platforms": [
+        "pc"
+      ],
+      "price": 6.99,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0GR4FPHT7",
+      "dealUrl": "https://slickdeals.net/f/20596647-redragon-dual-mode-ambidextrous-wireless-silent-mouse-m656-black-6-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Redragon%20Dual-Mode%20Ambidextrous%20Wireless%20Silent%20Mouse%20(M656%2C%20Black)%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/3/1/5/9/4/1/5/9/300x300/23093808.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": true,
+      "wireless": true,
+      "rgb": false,
+      "snippet": "Redragon official via Amazon [amazon.com] has *Redragon Dual-Mode Ambidextrous Wireless Silent Mouse (M656, Black)* on sale for *$6.99*. Shipping is free w/ Prime or on o",
+      "publishedAt": "2026-12-27T23:42:30.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -1317,6 +1356,45 @@
       "rgb": false,
       "snippet": "Amazon [amazon.com] has *Turtle Beach Recon 50 Wired Gaming Headset w/ Removable Mic (Various)* on sale for *$19.88*. Shipping is free w/ Prime or on orders $35+. *Don't ",
       "publishedAt": "2026-12-03T19:31:04.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "amz-B0G3B4JP19",
+      "asin": "B0G3B4JP19",
+      "hasDirectAsin": true,
+      "title": "Star Wars: Dark Forces Remaster (Nintendo Switch) - $19.99 @ Amazon",
+      "brand": "Nintendo",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "switch"
+      ],
+      "price": 19.99,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0G3B4JP19",
+      "dealUrl": "https://slickdeals.net/f/20597151-star-wars-dark-forces-remaster-nintendo-switch-19-99-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Star%20Wars%3A%20Dark%20Forces%20Remaster%20(Nintendo%20Switch)%20-%20%40%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/9/4/6/5/6/8/300x300/23095248.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Free shipping with Prime https://www.amazon.com/gp/product...mid=&psc=1 Free shipping with Prime https://www.amazon.com/gp/product...mid=& psc=1",
+      "publishedAt": "2026-12-28T02:46:26.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -2927,86 +3005,6 @@
       "curatorPick": false
     },
     {
-      "id": "amz-B0H4RN2RKN",
-      "asin": "B0H4RN2RKN",
-      "hasDirectAsin": true,
-      "title": "$30 AMZ or Best Buy Valor Mortis - PlayStation 5 or XBOX X",
-      "brand": "PlayStation",
-      "isKnownBrand": true,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "ps",
-        "xbox"
-      ],
-      "price": 30,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0H4RN2RKN",
-      "dealUrl": "https://slickdeals.net/f/20583231-30-amz-or-best-buy-valor-mortis-playstation-5-or-xbox-x?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=AMZ%20or%20Best%20Buy%20Valor%20Mortis%20-%20PlayStation%205%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/1/2/8/0/9/4/300x300/23062467.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": false,
-      "prime": false,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "https://www.amazon.com/dp/B0H4RN2RKN?lv=sh or at Best Buy https://www.bestbuy.com/product/v...K8?irclick https://www.amazon.com/dp/B0H4RN2RKN?lv=s h or at Best Buy https:",
-      "publishedAt": "2026-12-24T13:03:57.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "amz-B0H78C37LG",
-      "asin": "B0H78C37LG",
-      "hasDirectAsin": true,
-      "title": "$30 AMAZON Clive Barker's Hellraiser: Revival (PS5 or Xbox X) or Target (XBOX X)",
-      "brand": "PlayStation",
-      "isKnownBrand": true,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "ps",
-        "xbox"
-      ],
-      "price": 30,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0H78C37LG",
-      "dealUrl": "https://slickdeals.net/f/20583210-30-amazon-clive-barker-s-hellraiser-revival-ps5-or-xbox-x-or-target-xbox-x?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Clive%20Barker's%20Hellraiser%3A%20Revival%20(PS5%20or%20Xbox%20X)%20or%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/1/2/8/0/9/4/300x300/23062437.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": false,
-      "prime": false,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "https://www.amazon.com/dp/B0H78C37LG?lv=sh Target below https://www.target.com/p/clive-ba...871?clkid= https://www.amazon.com/dp/B0H78C37LG?lv=s h Target below https://ww",
-      "publishedAt": "2026-12-24T13:00:38.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "amz-B0G5QKBV37",
       "asin": "B0G5QKBV37",
       "hasDirectAsin": true,
@@ -3715,7 +3713,7 @@
       "id": "amz-B0H2DCB3V8",
       "asin": "B0H2DCB3V8",
       "hasDirectAsin": true,
-      "title": "Redragon K777 75% Wireless Gasket Mechanical Gaming Keyboard with Knob - 20% off - 43.99",
+      "title": "Redragon K777 75% Wireless Gasket Mechanical Gaming Keyboard with Knob -",
       "brand": "Redragon",
       "isKnownBrand": true,
       "category": "teclados",
@@ -3724,9 +3722,9 @@
         "pc"
       ],
       "price": 39.99,
-      "originalPrice": 54.99,
-      "discountPct": 27,
-      "savingsUsd": 15,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
       "currency": "USD",
       "amazonUrl": "https://www.amazon.com/dp/B0H2DCB3V8",
       "dealUrl": "https://slickdeals.net/f/20164116-redragon-k777-75-wireless-gasket-mechanical-gaming-keyboard-with-knob-39-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -4566,6 +4564,47 @@
       "rgb": false,
       "snippet": "*Amazon is running a limited-time promotion: *Get a FREE Call of Duty Digital Code when you purchase select Logitech G gaming peripherals [amazon.com]. Shipping is free. ",
       "publishedAt": "2026-12-06T23:00:48.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "amz-B0C3BV19Q3",
+      "asin": "B0C3BV19Q3",
+      "hasDirectAsin": true,
+      "title": "HyperX Cloud III Wired Gaming Headset for PC, PS5, PS4, Xbox Series X | S | USB-C + USB-A + 3.5mm Connectivity | Memory Foam | Durable Frame | Ultra-Clear 10mm Mic",
+      "brand": "HyperX",
+      "isKnownBrand": true,
+      "category": "streaming",
+      "categoryLabel": "Streaming y Captura",
+      "platforms": [
+        "ps",
+        "xbox",
+        "pc"
+      ],
+      "price": 57.99,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0C3BV19Q3",
+      "dealUrl": "https://slickdeals.net/f/20597235-hyperx-cloud-iii-wired-gaming-headset-for-pc-ps5-ps4-xbox-series-x-s-usb-c-usb-a-3-5mm-connectivity-memory-foam-durable-frame-ultra-clear-10mm-mic-57-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=HyperX%20Cloud%20III%20Wired%20Gaming%20Headset%20for%20PC%2C%20PS5%2C%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/6/2/0/0/0/9/300x300/23095557.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": false,
+      "prime": false,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Amazon has HyperX Cloud III Wired Gaming Headset for PC, PS5, PS4, Xbox Series X | S for $57.99 https://www.amazon.com/dp/B0C3BV19Q3? Amazon has HyperX Cloud III Wired Ga",
+      "publishedAt": "2026-12-28T03:19:56.000Z",
       "sources": [
         "Slickdeals"
       ],
