@@ -1,29 +1,29 @@
 {
-  "updatedAt": "2026-12-29T07:55:21.475Z",
-  "totalDeals": 220,
-  "couponDeals": 6,
-  "directAsinDeals": 185,
+  "updatedAt": "2026-12-29T16:16:34.599Z",
+  "totalDeals": 227,
+  "couponDeals": 9,
+  "directAsinDeals": 192,
   "cheapestPrice": 4.99,
   "stats": {
     "minPrice": 4.99,
     "maxPrice": 999,
     "byCategory": {
       "ratones": 25,
-      "teclados": 32,
+      "teclados": 33,
       "audifonos": 16,
-      "monitores": 31,
-      "mandos": 38,
-      "consolas": 37,
+      "monitores": 32,
+      "mandos": 37,
+      "consolas": 43,
       "componentes": 9,
       "pc_laptops": 1,
       "streaming": 15,
       "sillas": 16
     },
     "byPlatform": {
-      "pc": 175,
-      "ps": 24,
-      "xbox": 17,
-      "switch": 26,
+      "pc": 176,
+      "ps": 26,
+      "xbox": 18,
+      "switch": 28,
       "handheld": 1,
       "vr": 0
     },
@@ -31,24 +31,24 @@
       "Logitech": 7,
       "Redragon": 16,
       "Razer": 12,
-      "Otra marca": 16,
-      "Nintendo": 17,
+      "Otra marca": 17,
+      "Nintendo": 19,
       "Logitech G": 26,
       "Corsair": 13,
       "Turtle Beach": 18,
-      "PlayStation": 17,
+      "PlayStation": 19,
       "MSI": 3,
-      "Xbox": 6,
+      "Xbox": 8,
       "GameSir": 1,
       "8BitDo": 12,
       "HyperX": 4,
       "Glorious": 1,
-      "ASUS ROG / TUF": 7,
+      "ASUS ROG / TUF": 6,
       "Keychron": 7,
       "Elgato": 9,
       "AMD": 1,
       "Gigabyte / AORUS": 1,
-      "Samsung": 9,
+      "Samsung": 10,
       "Alienware / Dell": 2,
       "SteelSeries": 4,
       "SCUF": 1,
@@ -59,7 +59,7 @@
       "Acer": 2
     },
     "couponCodeCount": 2,
-    "couponClipCount": 4
+    "couponClipCount": 7
   },
   "sources": [
     {
@@ -69,7 +69,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 807
+      "ms": 1061
     },
     {
       "id": "sd_keyboard",
@@ -77,8 +77,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 12,
-      "ms": 782
+      "itemsKept": 13,
+      "ms": 974
     },
     {
       "id": "sd_mech_kb",
@@ -86,8 +86,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 5,
-      "ms": 773
+      "itemsKept": 7,
+      "ms": 1029
     },
     {
       "id": "sd_headset",
@@ -96,7 +96,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 849
+      "ms": 974
     },
     {
       "id": "sd_monitor",
@@ -105,7 +105,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 851
+      "ms": 1058
     },
     {
       "id": "sd_oled",
@@ -114,7 +114,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 924
+      "ms": 1121
     },
     {
       "id": "sd_controller",
@@ -123,7 +123,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 12,
-      "ms": 878
+      "ms": 1239
     },
     {
       "id": "sd_ps5",
@@ -131,8 +131,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 12,
-      "ms": 779
+      "itemsKept": 13,
+      "ms": 1143
     },
     {
       "id": "sd_switch",
@@ -141,7 +141,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 744
+      "ms": 939
     },
     {
       "id": "sd_xbox",
@@ -149,8 +149,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 8,
-      "ms": 691
+      "itemsKept": 10,
+      "ms": 916
     },
     {
       "id": "sd_chair",
@@ -159,7 +159,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 3,
-      "ms": 617
+      "ms": 807
     },
     {
       "id": "sd_ssd",
@@ -168,7 +168,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 1,
-      "ms": 833
+      "ms": 942
     },
     {
       "id": "sd_razer",
@@ -177,7 +177,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 640
+      "ms": 862
     },
     {
       "id": "sd_logitech_g",
@@ -186,7 +186,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 22,
-      "ms": 609
+      "ms": 783
     },
     {
       "id": "sd_corsair",
@@ -194,8 +194,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 14,
-      "ms": 619
+      "itemsKept": 15,
+      "ms": 867
     },
     {
       "id": "sd_asus_rog",
@@ -203,8 +203,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 8,
-      "ms": 687
+      "itemsKept": 7,
+      "ms": 844
     },
     {
       "id": "sd_steelseries",
@@ -213,7 +213,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 5,
-      "ms": 597
+      "ms": 855
     },
     {
       "id": "sd_hyperx",
@@ -222,7 +222,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 5,
-      "ms": 581
+      "ms": 825
     },
     {
       "id": "sd_8bitdo",
@@ -231,7 +231,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 709
+      "ms": 862
     },
     {
       "id": "sd_turtle_beach",
@@ -240,7 +240,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 21,
-      "ms": 584
+      "ms": 711
     },
     {
       "id": "sd_redragon",
@@ -249,7 +249,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 19,
-      "ms": 467
+      "ms": 671
     },
     {
       "id": "sd_keychron",
@@ -258,7 +258,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 7,
-      "ms": 470
+      "ms": 694
     },
     {
       "id": "sd_elgato",
@@ -267,7 +267,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 509
+      "ms": 628
     },
     {
       "id": "sd_coupons",
@@ -276,16 +276,16 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 18,
-      "ms": 812
+      "ms": 1054
     },
     {
       "id": "dn_videogames",
       "label": "DN Videojuegos Amazon",
       "ok": true,
       "status": 200,
-      "itemsParsed": 22,
+      "itemsParsed": 21,
       "itemsKept": 18,
-      "ms": 689
+      "ms": 881
     },
     {
       "id": "dn_monitors",
@@ -294,16 +294,16 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 10,
-      "ms": 829
+      "ms": 434
     },
     {
       "id": "dn_input",
       "label": "DN Periféricos Amazon",
       "ok": true,
       "status": 200,
-      "itemsParsed": 22,
+      "itemsParsed": 21,
       "itemsKept": 13,
-      "ms": 697
+      "ms": 307
     }
   ],
   "deals": [
@@ -581,45 +581,6 @@
       "curatorPick": false
     },
     {
-      "id": "dealnews-1q5gedh",
-      "asin": null,
-      "hasDirectAsin": false,
-      "title": "Heystop Hard Shell Water-Resistant Carrying Case for Nintendo Switch 2",
-      "brand": "Nintendo",
-      "isKnownBrand": true,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "switch"
-      ],
-      "price": 12,
-      "originalPrice": 17,
-      "discountPct": 29,
-      "savingsUsd": 5,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/s?k=Heystop%20Hard%20Shell%20Water-Resistant%20Carrying%20Case%20for%20Nintendo%20Switch&s=price-asc-rank",
-      "dealUrl": "https://www.dealnews.com/Heystop-Hard-Shell-Water-Resistant-Carrying-Case-for-Nintendo-Switch-2-for-12-free-shipping-w-Prime/22545583.html?iref=rss-c191",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Heystop%20Hard%20Shell%20Water-Resistant%20Carrying%20Case%20for%20Nintendo%20Switch%20coupon",
-      "image": "https://d.dlnws.com/64599/1798477048-81iphin8fbl.jpg?h=250&w=250",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": true,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "At Amazon, this HEYSTOP Switch 2 case drops to $12, down from $17. That price is $5 below the 90-day average price tracked by Keepa. The hard shell case has 12 game card ",
-      "publishedAt": "2026-12-28T16:57:34.000Z",
-      "sources": [
-        "DealNews"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "amz-B01798VS4C",
       "asin": "B01798VS4C",
       "hasDirectAsin": true,
@@ -699,45 +660,6 @@
       "curatorPick": false
     },
     {
-      "id": "amz-B0GKHLQTWC",
-      "asin": "B0GKHLQTWC",
-      "hasDirectAsin": true,
-      "title": "Ubisoft The Rogue Prince of Persia (Standard Edition, Nintendo Switch)",
-      "brand": "Nintendo",
-      "isKnownBrand": true,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "switch"
-      ],
-      "price": 13.97,
-      "originalPrice": 21.91,
-      "discountPct": 36,
-      "savingsUsd": 7.94,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0GKHLQTWC",
-      "dealUrl": "https://slickdeals.net/f/20598177-ac-13-97-the-rogue-prince-of-persia-nintendo-switch-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=%5BAC%5D%20The%20Rogue%20Prince%20of%20Persia%20(Nintendo%20Switch)%20at%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/1/1/7/1/5/2/7/300x300/23097870.thumb",
-      "coupon": {
-        "hasCoupon": true,
-        "type": "clip",
-        "code": null,
-        "label": "Cupón en página",
-        "instructions": "Activa la casilla del cupón en la página del producto en Amazon."
-      },
-      "freeShipping": false,
-      "prime": true,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Amazon [amazon.com] has *The Rogue Prince of Persia *(Nintendo Switch) for $22.31 - $8.34 when you 'clip' the coupon on product page = *$13.97*. *Shipping is free* with P",
-      "publishedAt": "2026-12-28T08:53:20.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "amz-B0FS1W5G48",
       "asin": "B0FS1W5G48",
       "hasDirectAsin": true,
@@ -771,6 +693,45 @@
       "rgb": false,
       "snippet": "Amazon [amazon.com] has *Turtle Beach PlayTrek Hard Shell Slim Carrying Case for Nintendo Switch 2 w/ 12 Game Card Holder (Charcoal Black)* on sale for *$13.99*. Shipping",
       "publishedAt": "2026-11-29T08:05:08.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "amz-B0GKHLQTWC",
+      "asin": "B0GKHLQTWC",
+      "hasDirectAsin": true,
+      "title": "Ubisoft The Rogue Prince of Persia (Standard Edition, Nintendo Switch)",
+      "brand": "Nintendo",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "switch"
+      ],
+      "price": 14.95,
+      "originalPrice": 21.91,
+      "discountPct": 32,
+      "savingsUsd": 6.96,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0GKHLQTWC",
+      "dealUrl": "https://slickdeals.net/f/20594589-ubisoft-the-rogue-prince-of-persia-standard-edition-nintendo-switch-14-95-w-coupon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Ubisoft%20The%20Rogue%20Prince%20of%20Persia%20(Standard%20Edition%2C%20Nintendo%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/23089680.thumb",
+      "coupon": {
+        "hasCoupon": true,
+        "type": "clip",
+        "code": null,
+        "label": "Cupón $6.96 OFF",
+        "instructions": "Activa la casilla del cupón en la página del producto en Amazon."
+      },
+      "freeShipping": false,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Amazon [amazon.com] has *Ubisoft The Rogue Prince of Persia (Standard Edition, Nintendo Switch)* on sale for $21.91 - $6.96 off when you 'clip' the coupon [amazon.com] on",
+      "publishedAt": "2026-12-27T11:10:17.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -894,6 +855,45 @@
       "curatorPick": false
     },
     {
+      "id": "amz-B0BZFCRLDW",
+      "asin": "B0BZFCRLDW",
+      "hasDirectAsin": true,
+      "title": "Sonic Origins Plus (PS5)",
+      "brand": "PlayStation",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "ps"
+      ],
+      "price": 15,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0BZFCRLDW",
+      "dealUrl": "https://slickdeals.net/f/20603268-sonic-origins-plus-ps5-15-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Sonic%20Origins%20Plus%20(PS5)%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/1/4/1/3/2/6/0/300x300/23111439.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Amazon [amazon.com] has *Sonic Origins Plus *(PS5) for *$15*. *Shipping is free* with Prime or on $35+ Amazon [ amazon.com ] has Sonic Origins Plus (PS5) for $15 . Shippi",
+      "publishedAt": "2026-12-29T13:14:54.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "dealnews-3kbiom",
       "asin": null,
       "hasDirectAsin": false,
@@ -1005,6 +1005,45 @@
       "rgb": false,
       "snippet": "Micro Center via Amazon [amazon.com] has *MSI Force GC30V2 White Wireless Gaming Controller* for *$15.00*. *Shipping is free* w/ Prime or on $35+ orders. That's about the",
       "publishedAt": "2026-12-21T08:49:45.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "amz-B0BQK9QGF7",
+      "asin": "B0BQK9QGF7",
+      "hasDirectAsin": true,
+      "title": "[Select Accounts] STORY OF SEASONS: A Wonderful Life (PS5, XSX) - $15.16 @ Amazon",
+      "brand": "PlayStation",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "ps"
+      ],
+      "price": 15.16,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0BQK9QGF7",
+      "dealUrl": "https://slickdeals.net/f/20603892-select-accounts-story-of-seasons-a-wonderful-life-ps5-xsx-15-16-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=%5BSelect%20Accounts%5D%20STORY%20OF%20SEASONS%3A%20A%20Wonderful%20Life%20(PS5%2C%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/9/4/6/5/6/8/300x300/23113305.thumb",
+      "coupon": {
+        "hasCoupon": true,
+        "type": "clip",
+        "code": null,
+        "label": "Cupón en página",
+        "instructions": "Activa la casilla del cupón en la página del producto en Amazon."
+      },
+      "freeShipping": false,
+      "prime": false,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Amazon [amazon.com] has STORY OF SEASONS: A Wonderful Life on sale for PlayStation 5 for $15.16 when you clip the coupon on the product page. Amazon [amazon.com] has STOR",
+      "publishedAt": "2026-12-29T15:29:05.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -1168,6 +1207,45 @@
       "curatorPick": false
     },
     {
+      "id": "amz-B0CGFC3VBL",
+      "asin": "B0CGFC3VBL",
+      "hasDirectAsin": true,
+      "title": "Tekken 8 (Xbox Series X)",
+      "brand": "Xbox",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "xbox"
+      ],
+      "price": 17,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0CGFC3VBL",
+      "dealUrl": "https://slickdeals.net/f/20603274-tekken-8-xbox-series-x-17-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Tekken%208%20(Xbox%20Series%20X)%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/1/4/1/3/2/6/0/300x300/23111445.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Amazon [amazon.com] has *Tekken 8* (Xbox Series X) for *$16.99*. *Shipping is free* with Prime or on $35+ Amazon [ amazon.com ] has Tekken 8 (Xbox Series X) for $16.99 . ",
+      "publishedAt": "2026-12-29T13:17:17.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "amz-B0B3DKMS13",
       "asin": "B0B3DKMS13",
       "hasDirectAsin": true,
@@ -1321,6 +1399,45 @@
       "publishedAt": "2026-12-23T19:15:23.000Z",
       "sources": [
         "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "dealnews-1bc7rdv",
+      "asin": null,
+      "hasDirectAsin": false,
+      "title": "Hori Piranha Plant Camera for Nintendo Switch 2",
+      "brand": "Nintendo",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "switch"
+      ],
+      "price": 19,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/s?k=Hori%20Piranha%20Plant%20Camera%20for%20Nintendo%20Switch%202&s=price-asc-rank",
+      "dealUrl": "https://www.dealnews.com/Hori-Piranha-Plant-Camera-for-Nintendo-Switch-2-for-19-free-shipping-w-Prime/22548417.html?iref=rss-c191",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Hori%20Piranha%20Plant%20Camera%20for%20Nintendo%20Switch%202%20coupon",
+      "image": "https://d.dlnws.com/64599/1798550372-61bqinej9ql.jpg?h=250&w=250",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "At $19, this Hori Piranha Plant camera matches its all-time low price at Amazon. (It is $21 off its regular price.) It has a flexible neck and a mouth that can open and c",
+      "publishedAt": "2026-12-29T13:19:38.000Z",
+      "sources": [
+        "DealNews"
       ],
       "curatorPick": false
     },
@@ -1559,6 +1676,45 @@
       "curatorPick": false
     },
     {
+      "id": "amz-B0BB13V163",
+      "asin": "B0BB13V163",
+      "hasDirectAsin": true,
+      "title": "$20 AMAZON Sonic Frontiers - Nintendo Switch",
+      "brand": "Nintendo",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "switch"
+      ],
+      "price": 20,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0BB13V163",
+      "dealUrl": "https://slickdeals.net/f/20603841-20-amazon-sonic-frontiers-nintendo-switch?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Sonic%20Frontiers%20-%20Nintendo%20Switch%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/1/2/8/0/9/4/300x300/23113176.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": false,
+      "prime": false,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "https://www.amazon.com/Sonic-Fron...V163/?_enc https://www.amazon.com/Sonic-Fron...V163/?_enc",
+      "publishedAt": "2026-12-29T15:16:21.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "dealnews-16whmys",
       "asin": null,
       "hasDirectAsin": false,
@@ -1712,6 +1868,45 @@
       "publishedAt": "2026-12-18T15:12:07.000Z",
       "sources": [
         "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "dealnews-srui9s",
+      "asin": null,
+      "hasDirectAsin": false,
+      "title": "Just Dance Decades of Hits Limited Edition for Nintendo Switch",
+      "brand": "Nintendo",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "switch"
+      ],
+      "price": 20,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/s?k=Just%20Dance%20Decades%20of%20Hits%20Limited%20Edition%20for%20Nintendo&s=price-asc-rank",
+      "dealUrl": "https://www.dealnews.com/products/Ubisoft/Just-Dance-Decades-of-Hits-Limited-Edition-for-Nintendo-Switch/524411.html?iref=rss-c191",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Just%20Dance%20Decades%20of%20Hits%20Limited%20Edition%20for%20Nintendo%20coupon",
+      "image": "https://d.dlnws.com/64599/1796724400-81fxluexpbl.jpg?h=250&w=154",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "At Amazon, get Just Dance Decades of Hits Limited Edition for Nintendo Switch for $20. It's the best price we could find by $3. Shipping is free for Prime members. Buy No",
+      "publishedAt": "2026-12-08T10:06:46.000Z",
+      "sources": [
+        "DealNews"
       ],
       "curatorPick": false
     },
@@ -2262,7 +2457,7 @@
       "curatorPick": false
     },
     {
-      "id": "dealnews-u26b79",
+      "id": "dealnews-hraht1",
       "asin": null,
       "hasDirectAsin": false,
       "title": "Logitech G305 Lightspeed Wireless Gaming Mouse",
@@ -2279,9 +2474,9 @@
       "savingsUsd": 0,
       "currency": "USD",
       "amazonUrl": "https://www.amazon.com/s?k=Logitech%20G305%20Lightspeed%20Wireless%20Gaming%20Mouse&s=price-asc-rank",
-      "dealUrl": "https://www.dealnews.com/products/Logitech/Logitech-G305-Lightspeed-Wireless-Gaming-Mouse/459191.html?iref=rss-c70",
+      "dealUrl": "https://www.dealnews.com/products/Logitech/Logitech-G305-Lightspeed-Wireless-Gaming-Mouse/180211.html?iref=rss-c70",
       "couponSearchUrl": "https://www.amazon.com/s?k=Logitech%20G305%20Lightspeed%20Wireless%20Gaming%20Mouse%20coupon",
-      "image": "https://d.dlnws.com/64599/1701379030-dn-image-7788863.jpg?h=250&w=180",
+      "image": "https://d.dlnws.com/64599/1707354400-dn-image-7383530.jpg?h=250&w=180",
       "coupon": {
         "hasCoupon": false,
         "type": "none",
@@ -2293,8 +2488,8 @@
       "prime": true,
       "wireless": true,
       "rgb": false,
-      "snippet": "Amazon has this Logitech G305 wireless gaming mouse at $13 off the regular price. The $27 price matches the lowest Amazon price Keepa has tracked for it. The mouse weighs",
-      "publishedAt": "2026-12-26T15:59:49.000Z",
+      "snippet": "This Logitech G305 wireless gaming mouse is $13 off at Amazon. It runs on one AA battery rated for 250 hours of use and weighs 3.4 oz. Shipping is free for Prime members.",
+      "publishedAt": "2026-12-24T13:36:18.000Z",
       "sources": [
         "DealNews"
       ],
@@ -2570,6 +2765,45 @@
       "rgb": false,
       "snippet": "Lenovo Product Marketplace, Inc. via Amazon [amazon.com] has *wegear GK470 75% Tri-Mode Wireless Mechanical Gaming Keyboard w/ Knob & Hot-Swap Linear Switches (Pink)* on ",
       "publishedAt": "2026-12-14T17:41:20.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "amz-B0FKPJZN97",
+      "asin": "B0FKPJZN97",
+      "hasDirectAsin": true,
+      "title": "[AC] $29.99 | Octopath Traveler 0 (Xbox Series X)",
+      "brand": "Xbox",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "xbox"
+      ],
+      "price": 29.99,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0FKPJZN97",
+      "dealUrl": "https://slickdeals.net/f/20603412-ac-29-99-octopath-traveler-0-xbox-series-x-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=%5BAC%5D%20Octopath%20Traveler%200%20(Xbox%20Series%20X)%20at%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/1/1/7/1/5/2/7/300x300/23111922.thumb",
+      "coupon": {
+        "hasCoupon": true,
+        "type": "clip",
+        "code": null,
+        "label": "Cupón en página",
+        "instructions": "Activa la casilla del cupón en la página del producto en Amazon."
+      },
+      "freeShipping": false,
+      "prime": false,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Amazon [amazon.com] has *Octopath Traveler 0 *(Xbox Series X) for $49.99 - $20.00 when you 'clip' the coupon on product page = *$29.99*. *Shipping is free*. *Savings* Cou",
+      "publishedAt": "2026-12-29T13:50:08.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -3007,6 +3241,45 @@
       "curatorPick": false
     },
     {
+      "id": "amz-B0D6FP8Q4J",
+      "asin": "B0D6FP8Q4J",
+      "hasDirectAsin": true,
+      "title": "Alan Wake 2 Deluxe Edition (PS5)",
+      "brand": "PlayStation",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "ps"
+      ],
+      "price": 30,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0D6FP8Q4J",
+      "dealUrl": "https://slickdeals.net/f/20603250-alan-wake-2-deluxe-edition-ps5-30-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Alan%20Wake%202%20Deluxe%20Edition%20(PS5)%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/1/4/1/3/2/6/0/300x300/23111412.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Amazon [amazon.com] has *Alan Wake 2 Deluxe Edition* (PS5) for *$29.99*. *Shipping is free* with Prime or on $35+ Amazon [ amazon.com ] has Alan Wake 2 Deluxe Edition (PS",
+      "publishedAt": "2026-12-29T13:11:55.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "amz-B0FKPD1TF9",
       "asin": "B0FKPD1TF9",
       "hasDirectAsin": true,
@@ -3278,45 +3551,6 @@
       "publishedAt": "2026-09-30T23:45:02.000Z",
       "sources": [
         "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "dealnews-woc5k",
-      "asin": null,
-      "hasDirectAsin": false,
-      "title": "Five Nights at Freddy's: Security Breach for PlayStation 4",
-      "brand": "PlayStation",
-      "isKnownBrand": true,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "ps"
-      ],
-      "price": 31.53,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/s?k=Five%20Nights%20at%20Freddy's%3A%20Security%20Breach%20for%20PlayStation%204&s=price-asc-rank",
-      "dealUrl": "https://www.dealnews.com/s313/Amazon/22547831.html?iref=rss-c191",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Five%20Nights%20at%20Freddy's%3A%20Security%20Breach%20for%20PlayStation%204%20coupon",
-      "image": "https://d.dlnws.com/64599/1798515946-draftworks_img_3e6eddemfkslcfmjffh.jpeg?h=250&w=217",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": true,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Fans of the horror franchise get a bigger, free-roam take on the series here, with a sprawling mega-mall setting to explore instead of the tight, camera-locked spaces of ",
-      "publishedAt": "2026-12-29T03:45:57.000Z",
-      "sources": [
-        "DealNews"
       ],
       "curatorPick": false
     },
@@ -3986,6 +4220,46 @@
       "curatorPick": false
     },
     {
+      "id": "amz-B0DR8S2DQY",
+      "asin": "B0DR8S2DQY",
+      "hasDirectAsin": true,
+      "title": "[Prime] 8Bitdo Ultimate 2 Wireless Controller for PC, Apple, Steam & Android, White",
+      "brand": "8BitDo",
+      "isKnownBrand": true,
+      "category": "mandos",
+      "categoryLabel": "Mandos / Controles",
+      "platforms": [
+        "pc"
+      ],
+      "price": 43.49,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0DR8S2DQY",
+      "dealUrl": "https://slickdeals.net/f/20514666-43-49-prime-8bitdo-ultimate-2-wireless-controller-for-pc-apple-steam-android-white-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=%5BPrime%5D%208Bitdo%20Ultimate%202%20Wireless%20Controller%20for%20PC%2C%20Apple%2C%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/2/9/8/1/5/7/1/1/300x300/22887657.thumb",
+      "coupon": {
+        "hasCoupon": true,
+        "type": "clip",
+        "code": null,
+        "label": "Cupón en página",
+        "instructions": "Activa la casilla del cupón en la página del producto en Amazon."
+      },
+      "freeShipping": true,
+      "prime": true,
+      "wireless": true,
+      "rgb": false,
+      "snippet": "Amazon.com has 8Bitdo Ultimate 2 Wireless Controller for PC, Apple, Steam & Android, White, TMR Joysticks, Hall/Tactile Triggers, 8Speed 2.4G, 1000Hz Polling Rate, Motion",
+      "publishedAt": "2026-12-11T11:00:51.000Z",
+      "sources": [
+        "Slickdeals",
+        "DealNews"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "amz-B0GTYV7BG5",
       "asin": "B0GTYV7BG5",
       "hasDirectAsin": true,
@@ -4019,45 +4293,6 @@
       "rgb": false,
       "snippet": "Amazon.com has 8Bitdo Ultimate 2 Wireless Controller for PC, Apple, Steam & Android, White | TMR Joysticks, Hall/Tactile Triggers, 8Speed 2.4G, 1000Hz Polling Rate, Motio",
       "publishedAt": "2026-12-20T08:35:54.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "amz-B0DR8S2DQY",
-      "asin": "B0DR8S2DQY",
-      "hasDirectAsin": true,
-      "title": "[Prime] 8Bitdo Ultimate 2 Wireless Controller for PC, Apple, Steam & Android, White",
-      "brand": "8BitDo",
-      "isKnownBrand": true,
-      "category": "mandos",
-      "categoryLabel": "Mandos / Controles",
-      "platforms": [
-        "pc"
-      ],
-      "price": 43.49,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0DR8S2DQY",
-      "dealUrl": "https://slickdeals.net/f/20514666-43-49-prime-8bitdo-ultimate-2-wireless-controller-for-pc-apple-steam-android-white-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=%5BPrime%5D%208Bitdo%20Ultimate%202%20Wireless%20Controller%20for%20PC%2C%20Apple%2C%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/2/9/8/1/5/7/1/1/300x300/22887657.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": false,
-      "prime": true,
-      "wireless": true,
-      "rgb": false,
-      "snippet": "Amazon.com has 8Bitdo Ultimate 2 Wireless Controller for PC, Apple, Steam & Android, White, TMR Joysticks, Hall/Tactile Triggers, 8Speed 2.4G, 1000Hz Polling Rate, Motion",
-      "publishedAt": "2026-12-11T11:00:51.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -4295,6 +4530,45 @@
       "sources": [
         "Slickdeals",
         "DealNews"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "amz-B0H7R3GR9P",
+      "asin": "B0H7R3GR9P",
+      "hasDirectAsin": true,
+      "title": "TECURS Wireless RGB Gasket Gaming Keyboard, Macro Customization & Calc",
+      "brand": "Otra marca",
+      "isKnownBrand": false,
+      "category": "teclados",
+      "categoryLabel": "Teclados",
+      "platforms": [
+        "pc"
+      ],
+      "price": 47.99,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0H7R3GR9P",
+      "dealUrl": "https://slickdeals.net/f/20603505-tecurs-wireless-rgb-gasket-gaming-keyboard-macro-customization-calc-47-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=TECURS%20Wireless%20RGB%20Gasket%20Gaming%20Keyboard%2C%20Macro%20Customization%20%26%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/2/1/7/8/3/1/2/4/300x300/23112222.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": false,
+      "prime": false,
+      "wireless": true,
+      "rgb": true,
+      "snippet": "Use promocode 1N7T009R at checkout for discount. * Hot-Swappable Pre-Lubed Linear Switches, Zero-Delay Tri-Mode, 11-Layer Dampening, Creamy Keyboard with Thocky Sound, 88",
+      "publishedAt": "2026-12-29T14:13:45.000Z",
+      "sources": [
+        "Slickdeals"
       ],
       "curatorPick": false
     },
@@ -6099,46 +6373,6 @@
       "curatorPick": false
     },
     {
-      "id": "amz-B0G36827DR",
-      "asin": "B0G36827DR",
-      "hasDirectAsin": true,
-      "title": "ASUS ROG Raikiri II Xbox Wireless Gaming Controller for PC, Xbox Series X|S",
-      "brand": "ASUS ROG / TUF",
-      "isKnownBrand": true,
-      "category": "mandos",
-      "categoryLabel": "Mandos / Controles",
-      "platforms": [
-        "xbox",
-        "pc"
-      ],
-      "price": 109.99,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0G36827DR",
-      "dealUrl": "https://slickdeals.net/f/20528958-109-99-asus-rog-raikiri-ii-xbox-wireless-gaming-controller-for-pc-xbox-series-x-s-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=ASUS%20ROG%20Raikiri%20II%20Xbox%20Wireless%20Gaming%20Controller%20for%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/2/9/8/1/5/7/1/1/300x300/22921383.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": false,
-      "prime": false,
-      "wireless": true,
-      "rgb": false,
-      "snippet": "Amazon.com has ASUS ROG Raikiri II Xbox Wireless Gaming Controller for PC, Xbox Series X|S | 2.4GHz/BT/3.5mm, Anti-Slip Grip, Travel Case, 50H Battery, ultra-low latency ",
-      "publishedAt": "2026-12-14T10:02:29.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "amz-B09738CV2G",
       "asin": "B09738CV2G",
       "hasDirectAsin": true,
@@ -6664,9 +6898,9 @@
       "savingsUsd": 0,
       "currency": "USD",
       "amazonUrl": "https://www.amazon.com/dp/B0BDMLY69R",
-      "dealUrl": "https://slickdeals.net/f/20600970-corsair-k100-air-wireless-rgb-mechanical-gaming-keyboard-ultra-thin-sub-1ms-slipstream-low-latency-bluetooth-cherry-mx-ultra-low-profile-keyswitches-129-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "dealUrl": "https://slickdeals.net/f/20603889-corsair-k100-air-wireless-rgb-mechanical-gaming-keyboard-ultra-thin-sub-1ms-slipstream-low-latency-bluetooth-cherry-mx-ultra-low-profile-keyswitches-na-layout-129-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
       "couponSearchUrl": "https://www.amazon.com/s?k=Corsair%20K100%20AIR%20Wireless%20RGB%20Mechanical%20Gaming%20Keyboard%20-%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/1/1/1/4/0/3/1/6/300x300/23105670.thumb",
+      "image": "https://static.slickdealscdn.com/attachment/1/1/1/4/0/3/1/6/300x300/23113302.thumb",
       "coupon": {
         "hasCoupon": false,
         "type": "none",
@@ -6679,7 +6913,7 @@
       "wireless": true,
       "rgb": true,
       "snippet": "Corsair K100 AIR Wireless RGB Mechanical Gaming Keyboard - Ultra-Thin, Sub-1ms Slipstream, Low-Latency Bluetooth, Cherry MX Ultra Low Profile Keyswitches - NA Layout, QWE",
-      "publishedAt": "2026-12-28T21:53:11.000Z",
+      "publishedAt": "2026-12-29T15:29:04.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -8247,6 +8481,45 @@
       "rgb": false,
       "snippet": "VITURE US via Amazon [amazon.com] has *VITURE Luma Pro XR/AR Glasses + VITURE x 8BitDo Ultimate 2C Controller* for *$339*. *Shipping is free*. *Savings* Free bonus item w",
       "publishedAt": "2026-12-18T08:56:53.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "amz-B0GWFXV9KD",
+      "asin": "B0GWFXV9KD",
+      "hasDirectAsin": true,
+      "title": "Samsung 27\" Odyssey G8 (G80HF) 5K Fast IPS Gaming Monitor, 180Hz, QHD 360Hz Dual Mode, LS27HG802EFXZA",
+      "brand": "Samsung",
+      "isKnownBrand": true,
+      "category": "monitores",
+      "categoryLabel": "Monitores",
+      "platforms": [
+        "pc"
+      ],
+      "price": 449.99,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0GWFXV9KD",
+      "dealUrl": "https://slickdeals.net/f/20602755-449-99-samsung-27-odyssey-g8-g80hf-5k-fast-ips-gaming-monitor-180hz-qhd-360hz-dual-mode-ls27hg802efxza-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Samsung%2027%22%20Odyssey%20G8%20(G80HF)%205K%20Fast%20IPS%20Gaming%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/2/9/8/1/5/7/1/1/300x300/23110491.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": false,
+      "prime": false,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Amazon.com has Samsung 27\" Odyssey G8 (G80HF) Gaming Monitor - 5K Resolution, Fast IPS | 180Hz, Dual Mode QHD 360Hz, 218 PPI, DP 2.1, HDR10+ Gaming, 1ms, GSync Compatible",
+      "publishedAt": "2026-12-29T08:28:24.000Z",
       "sources": [
         "Slickdeals"
       ],
