@@ -1,65 +1,65 @@
 {
-  "updatedAt": "2026-12-28T15:44:44.129Z",
-  "totalDeals": 220,
-  "couponDeals": 7,
-  "directAsinDeals": 184,
+  "updatedAt": "2026-12-29T00:29:25.935Z",
+  "totalDeals": 223,
+  "couponDeals": 6,
+  "directAsinDeals": 186,
   "cheapestPrice": 4.99,
   "stats": {
     "minPrice": 4.99,
     "maxPrice": 999,
     "byCategory": {
       "ratones": 26,
-      "teclados": 31,
-      "audifonos": 14,
+      "teclados": 33,
+      "audifonos": 16,
       "monitores": 33,
-      "mandos": 37,
-      "consolas": 37,
-      "componentes": 8,
+      "mandos": 38,
+      "consolas": 36,
+      "componentes": 9,
       "pc_laptops": 1,
-      "streaming": 16,
-      "sillas": 17
+      "streaming": 15,
+      "sillas": 16
     },
     "byPlatform": {
-      "pc": 175,
-      "ps": 25,
+      "pc": 179,
+      "ps": 23,
       "xbox": 17,
-      "switch": 24,
+      "switch": 26,
       "handheld": 1,
       "vr": 0
     },
     "byBrand": {
       "Logitech": 7,
-      "Redragon": 15,
+      "Redragon": 16,
       "Razer": 12,
+      "Otra marca": 17,
+      "Nintendo": 17,
       "Logitech G": 26,
-      "Otra marca": 15,
-      "Corsair": 12,
-      "PlayStation": 18,
-      "Nintendo": 15,
+      "Corsair": 13,
       "Turtle Beach": 18,
-      "MSI": 4,
-      "Xbox": 7,
+      "PlayStation": 16,
+      "MSI": 3,
+      "Xbox": 6,
       "GameSir": 1,
       "8BitDo": 12,
-      "HyperX": 5,
+      "HyperX": 4,
       "Glorious": 1,
       "ASUS ROG / TUF": 7,
       "Keychron": 7,
-      "Acer": 2,
       "Elgato": 9,
       "AMD": 1,
       "Gigabyte / AORUS": 1,
       "Samsung": 11,
       "Alienware / Dell": 2,
-      "SteelSeries": 4,
+      "SteelSeries": 5,
       "SCUF": 1,
       "Goplus": 1,
       "RESPAWN": 1,
-      "AOC": 1,
-      "LG UltraGear": 4
+      "AOC": 2,
+      "LG UltraGear": 4,
+      "Acer": 2
     },
     "couponCodeCount": 2,
-    "couponClipCount": 5
+    "couponClipCount": 4
   },
   "sources": [
     {
@@ -69,7 +69,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 1045
+      "ms": 993
     },
     {
       "id": "sd_keyboard",
@@ -78,7 +78,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 12,
-      "ms": 1020
+      "ms": 943
     },
     {
       "id": "sd_mech_kb",
@@ -86,8 +86,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 3,
-      "ms": 1174
+      "itemsKept": 4,
+      "ms": 823
     },
     {
       "id": "sd_headset",
@@ -95,8 +95,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 11,
-      "ms": 1103
+      "itemsKept": 13,
+      "ms": 909
     },
     {
       "id": "sd_monitor",
@@ -104,8 +104,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 14,
-      "ms": 1046
+      "itemsKept": 13,
+      "ms": 865
     },
     {
       "id": "sd_oled",
@@ -114,7 +114,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 1087
+      "ms": 955
     },
     {
       "id": "sd_controller",
@@ -123,7 +123,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 12,
-      "ms": 1026
+      "ms": 986
     },
     {
       "id": "sd_ps5",
@@ -132,7 +132,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 12,
-      "ms": 1001
+      "ms": 804
     },
     {
       "id": "sd_switch",
@@ -141,7 +141,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 882
+      "ms": 913
     },
     {
       "id": "sd_xbox",
@@ -149,8 +149,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 7,
-      "ms": 945
+      "itemsKept": 8,
+      "ms": 823
     },
     {
       "id": "sd_chair",
@@ -159,7 +159,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 3,
-      "ms": 992
+      "ms": 685
     },
     {
       "id": "sd_ssd",
@@ -167,8 +167,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 0,
-      "ms": 1151
+      "itemsKept": 1,
+      "ms": 1306
     },
     {
       "id": "sd_razer",
@@ -177,7 +177,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 942
+      "ms": 864
     },
     {
       "id": "sd_logitech_g",
@@ -186,7 +186,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 22,
-      "ms": 863
+      "ms": 829
     },
     {
       "id": "sd_corsair",
@@ -194,8 +194,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 13,
-      "ms": 1030
+      "itemsKept": 14,
+      "ms": 908
     },
     {
       "id": "sd_asus_rog",
@@ -204,7 +204,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 8,
-      "ms": 902
+      "ms": 772
     },
     {
       "id": "sd_steelseries",
@@ -212,8 +212,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 4,
-      "ms": 794
+      "itemsKept": 5,
+      "ms": 860
     },
     {
       "id": "sd_hyperx",
@@ -222,7 +222,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 5,
-      "ms": 815
+      "ms": 816
     },
     {
       "id": "sd_8bitdo",
@@ -231,7 +231,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 911
+      "ms": 855
     },
     {
       "id": "sd_turtle_beach",
@@ -240,7 +240,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 21,
-      "ms": 1110
+      "ms": 729
     },
     {
       "id": "sd_redragon",
@@ -249,7 +249,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 18,
-      "ms": 920
+      "ms": 595
     },
     {
       "id": "sd_keychron",
@@ -258,7 +258,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 7,
-      "ms": 734
+      "ms": 572
     },
     {
       "id": "sd_elgato",
@@ -267,7 +267,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 786
+      "ms": 668
     },
     {
       "id": "sd_coupons",
@@ -275,8 +275,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 19,
-      "ms": 979
+      "itemsKept": 18,
+      "ms": 811
     },
     {
       "id": "dn_videogames",
@@ -284,8 +284,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 21,
-      "itemsKept": 18,
-      "ms": 708
+      "itemsKept": 17,
+      "ms": 740
     },
     {
       "id": "dn_monitors",
@@ -294,16 +294,16 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 12,
-      "ms": 335
+      "ms": 503
     },
     {
       "id": "dn_input",
       "label": "DN Periféricos Amazon",
       "ok": true,
       "status": 200,
-      "itemsParsed": 20,
+      "itemsParsed": 21,
       "itemsKept": 13,
-      "ms": 355
+      "ms": 462
     }
   ],
   "deals": [
@@ -425,6 +425,45 @@
       "curatorPick": false
     },
     {
+      "id": "dealnews-1ynox5d",
+      "asin": null,
+      "hasDirectAsin": false,
+      "title": "KontrolFreek Game Controller Thumbsticks Deals at Amazon for From",
+      "brand": "Otra marca",
+      "isKnownBrand": false,
+      "category": "mandos",
+      "categoryLabel": "Mandos / Controles",
+      "platforms": [
+        "pc"
+      ],
+      "price": 7.49,
+      "originalPrice": 9.99,
+      "discountPct": 25,
+      "savingsUsd": 2.5,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/s?k=KontrolFreek%20Game%20Controller%20Thumbsticks%20Deals%20at%20for%20From&s=price-asc-rank",
+      "dealUrl": "https://www.dealnews.com/Kontrol-Freek-Game-Controller-Thumbsticks-Deals-at-Amazon-for-From-7-49-free-shipping-w-Prime/22545586.html?iref=rss-c191",
+      "couponSearchUrl": "https://www.amazon.com/s?k=KontrolFreek%20Game%20Controller%20Thumbsticks%20Deals%20at%20for%20From%20coupon",
+      "image": "https://d.dlnws.com/64599/1798477130-81mp1pktd9l.jpg?h=250&w=250",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Amazon is offering KontrolFreek controller thumbsticks and thumb grips starting at $7 for the No-Slip Thumb Grips made for Nintendo Switch Pro and Switch 2 controllers. D",
+      "publishedAt": "2026-12-28T16:59:46.000Z",
+      "sources": [
+        "DealNews"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "dealnews-1la3d8c",
       "asin": null,
       "hasDirectAsin": false,
@@ -458,6 +497,45 @@
       "rgb": false,
       "snippet": "This Logitech Studio Series mouse pad is 20% off the regular price at Amazon. The current price is $1 below its 90-day average. The cloth surface is spill-repellent, and ",
       "publishedAt": "2026-12-27T14:56:25.000Z",
+      "sources": [
+        "DealNews"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "dealnews-1fv9xy2",
+      "asin": null,
+      "hasDirectAsin": false,
+      "title": "Kawaii Bunny Dockable Protective Case w/ Screen Protector for Nintendo Switch 2",
+      "brand": "Nintendo",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "switch"
+      ],
+      "price": 9.49,
+      "originalPrice": 17.91,
+      "discountPct": 47,
+      "savingsUsd": 8.42,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/s?k=Kawaii%20Bunny%20Dockable%20Protective%20Case%20w%2F%20Screen%20Protector%20for&s=price-asc-rank",
+      "dealUrl": "https://www.dealnews.com/Kawaii-Bunny-Dockable-Protective-Case-w-Screen-Protector-for-Nintendo-Switch-2-for-9-free-shipping-w-Prime/22545852.html?iref=rss-c191",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Kawaii%20Bunny%20Dockable%20Protective%20Case%20w%2F%20Screen%20Protector%20for%20coupon",
+      "image": "https://d.dlnws.com/64599/1798487498-714plxq2bll.jpg?h=250&w=250",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "This FYOUNG Switch 2 case is 47% off at Amazon. The $9 price matches the lowest new price Keepa has tracked. The set includes a hard shell, one tempered glass screen prot",
+      "publishedAt": "2026-12-28T19:51:45.000Z",
       "sources": [
         "DealNews"
       ],
@@ -503,26 +581,26 @@
       "curatorPick": false
     },
     {
-      "id": "amz-B0GH8V1B24",
-      "asin": "B0GH8V1B24",
-      "hasDirectAsin": true,
-      "title": "Hasbro Gaming Guess Who? Bluey Edition Board Game",
-      "brand": "Otra marca",
-      "isKnownBrand": false,
-      "category": "sillas",
-      "categoryLabel": "Sillas y Setup",
+      "id": "dealnews-1q5gedh",
+      "asin": null,
+      "hasDirectAsin": false,
+      "title": "Heystop Hard Shell Water-Resistant Carrying Case for Nintendo Switch 2",
+      "brand": "Nintendo",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
       "platforms": [
-        "pc"
+        "switch"
       ],
-      "price": 11.49,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
+      "price": 12,
+      "originalPrice": 17,
+      "discountPct": 29,
+      "savingsUsd": 5,
       "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0GH8V1B24",
-      "dealUrl": "https://slickdeals.net/f/20588073-11-49-hasbro-gaming-guess-who-bluey-edition-board-game-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Hasbro%20Gaming%20Guess%20Who%3F%20Bluey%20Edition%20Board%20Game%20at%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/1/1/7/1/5/2/7/300x300/23075193.thumb",
+      "amazonUrl": "https://www.amazon.com/s?k=Heystop%20Hard%20Shell%20Water-Resistant%20Carrying%20Case%20for%20Nintendo%20Switch&s=price-asc-rank",
+      "dealUrl": "https://www.dealnews.com/Heystop-Hard-Shell-Water-Resistant-Carrying-Case-for-Nintendo-Switch-2-for-12-free-shipping-w-Prime/22545583.html?iref=rss-c191",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Heystop%20Hard%20Shell%20Water-Resistant%20Carrying%20Case%20for%20Nintendo%20Switch%20coupon",
+      "image": "https://d.dlnws.com/64599/1798477048-81iphin8fbl.jpg?h=250&w=250",
       "coupon": {
         "hasCoupon": false,
         "type": "none",
@@ -530,14 +608,14 @@
         "label": null,
         "instructions": null
       },
-      "freeShipping": false,
+      "freeShipping": true,
       "prime": true,
       "wireless": false,
       "rgb": false,
-      "snippet": "Amazon [amazon.com] has *Hasbro Gaming Guess Who? Bluey Edition Board Game* for *$11.49*. *Shipping is free* with Prime or on $35+ orders. *** Previous *Frontpage Deal* a",
-      "publishedAt": "2026-12-25T16:29:39.000Z",
+      "snippet": "At Amazon, this HEYSTOP Switch 2 case drops to $12, down from $17. That price is $5 below the 90-day average price tracked by Keepa. The hard shell case has 12 game card ",
+      "publishedAt": "2026-12-28T16:57:34.000Z",
       "sources": [
-        "Slickdeals"
+        "DealNews"
       ],
       "curatorPick": false
     },
@@ -575,84 +653,6 @@
       "rgb": false,
       "snippet": "Amazon [amazon.com] has *Corsair MM300 Anti-Fray Cloth Extended Gaming Mouse Pad *(36.6\" x 11.8\") for *$12.99*. *Shipping is free* with Prime or on $35+ orders. *** *Deal",
       "publishedAt": "2026-12-01T08:59:23.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "dealnews-1kil2c6",
-      "asin": null,
-      "hasDirectAsin": false,
-      "title": "Resident Evil 2 for PlayStation 5",
-      "brand": "PlayStation",
-      "isKnownBrand": true,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "ps"
-      ],
-      "price": 13,
-      "originalPrice": 30.23,
-      "discountPct": 57,
-      "savingsUsd": 17.23,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/s?k=Resident%20Evil%202%20for%20PlayStation%205&s=price-asc-rank",
-      "dealUrl": "https://www.dealnews.com/Resident-Evil-2-for-Play-Station-5-for-13-free-shipping-w-Prime/22462361.html?iref=rss-c191",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Resident%20Evil%202%20for%20PlayStation%205%20coupon",
-      "image": "https://d.dlnws.com/64599/1796307831-81w7dlvxvdl.jpg?h=250&w=216",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": true,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "At Amazon, Resident Evil 2 for PlayStation 5 is 57% off. The PS5 version adds a higher frame rate, ray tracing, and DualSense haptic feedback. Shipping is free for Prime ",
-      "publishedAt": "2026-12-03T14:23:57.000Z",
-      "sources": [
-        "DealNews"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "amz-B0DKW2H52M",
-      "asin": "B0DKW2H52M",
-      "hasDirectAsin": true,
-      "title": "Resident Evil 2 (PS5) - $13.49 Amazon & Walmart",
-      "brand": "PlayStation",
-      "isKnownBrand": true,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "ps"
-      ],
-      "price": 13.49,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0DKW2H52M",
-      "dealUrl": "https://slickdeals.net/f/20584707-resident-evil-2-ps5-13-49-amazon-walmart?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Resident%20Evil%202%20(PS5)%20-%20%26%20Walmart%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/9/4/6/5/6/8/300x300/23066667.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": true,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Amazon - Free shipping with Prime https://www.amazon.com/gp/product...0DER&psc=1 Walmart - Free store pick up. Free shipping on orders $35+ or with Walmart+... Amazon - F",
-      "publishedAt": "2026-12-24T19:38:54.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -890,6 +890,84 @@
       "publishedAt": "2026-11-29T16:28:36.000Z",
       "sources": [
         "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "dealnews-3kbiom",
+      "asin": null,
+      "hasDirectAsin": false,
+      "title": "Sega Sonic Superstars for PlayStation 5",
+      "brand": "PlayStation",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "ps"
+      ],
+      "price": 15,
+      "originalPrice": 30,
+      "discountPct": 50,
+      "savingsUsd": 15,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/s?k=Sega%20Sonic%20Superstars%20for%20PlayStation%205&s=price-asc-rank",
+      "dealUrl": "https://www.dealnews.com/Sega-Sonic-Superstars-for-Play-Station-5-for-15-free-shipping-w-Prime/22545716.html?iref=rss-c191",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Sega%20Sonic%20Superstars%20for%20PlayStation%205%20coupon",
+      "image": "https://d.dlnws.com/64599/1798482228-81nheuqztyl.jpg?h=250&w=195",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Sonic Superstars for PlayStation 5 is 50% off at Amazon. Up to four players can team up in local co-op, and an online Battle Mode is included. The price is $3 below its 9",
+      "publishedAt": "2026-12-28T18:23:55.000Z",
+      "sources": [
+        "DealNews"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "dealnews-15syoz8",
+      "asin": null,
+      "hasDirectAsin": false,
+      "title": "Heystop Joy-Con Grip & Steering Wheel 4-Pack for Nintendo Switch 2",
+      "brand": "Nintendo",
+      "isKnownBrand": true,
+      "category": "mandos",
+      "categoryLabel": "Mandos / Controles",
+      "platforms": [
+        "switch"
+      ],
+      "price": 15,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/s?k=Heystop%20Joy-Con%20Grip%20%26%20Steering%20Wheel%204-Pack%20for%20Nintendo&s=price-asc-rank",
+      "dealUrl": "https://www.dealnews.com/Heystop-Joy-Con-Grip-Steering-Wheel-4-Pack-for-Nintendo-Switch-2-for-15-free-shipping-w-Prime/22545596.html?iref=rss-c191",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Heystop%20Joy-Con%20Grip%20%26%20Steering%20Wheel%204-Pack%20for%20Nintendo%20coupon",
+      "image": "https://d.dlnws.com/64599/1798477255-61errzuqnkl.jpg?h=250&w=250",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "This HEYSTOP Nintendo Switch 2 accessory set is $5 off, matching the lowest price from any seller on Amazon over the past year. The pack covers two players with two Joy-C",
+      "publishedAt": "2026-12-28T17:01:40.000Z",
+      "sources": [
+        "DealNews"
       ],
       "curatorPick": false
     },
@@ -1481,6 +1559,45 @@
       "curatorPick": false
     },
     {
+      "id": "dealnews-16whmys",
+      "asin": null,
+      "hasDirectAsin": false,
+      "title": "Sega Virtua Fighter 5 R.E.V.O. World Stage 30th Anniversary Edition for Nintendo Switch 2",
+      "brand": "Nintendo",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "switch"
+      ],
+      "price": 20,
+      "originalPrice": 50,
+      "discountPct": 60,
+      "savingsUsd": 30,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/s?k=Sega%20Virtua%20Fighter%205%20R.E.V.O.%20World%20Stage%2030th%20Anniversary&s=price-asc-rank",
+      "dealUrl": "https://www.dealnews.com/Sega-Virtua-Fighter-5-R-E-V-O-World-Stage-30-th-Anniversary-Edition-for-Nintendo-Switch-2-for-20-free-shipping-w-Prime/22546013.html?iref=rss-c191",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Sega%20Virtua%20Fighter%205%20R.E.V.O.%20World%20Stage%2030th%20Anniversary%20coupon",
+      "image": "https://d.dlnws.com/64599/1798495428-81qsvmgu1jl.jpg?h=250&w=175",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Virtua Fighter 5 R.E.V.O. World Stage 30th Anniversary Edition for Nintendo Switch 2 is $20 at Amazon, down from $50. That price matches the lowest Amazon has sold it for",
+      "publishedAt": "2026-12-28T22:03:55.000Z",
+      "sources": [
+        "DealNews"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "amz-B0CMC3C3Z9",
       "asin": "B0CMC3C3Z9",
       "hasDirectAsin": true,
@@ -1599,45 +1716,6 @@
       "curatorPick": false
     },
     {
-      "id": "dealnews-srui9s",
-      "asin": null,
-      "hasDirectAsin": false,
-      "title": "Just Dance Decades of Hits Limited Edition for Nintendo Switch",
-      "brand": "Nintendo",
-      "isKnownBrand": true,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "switch"
-      ],
-      "price": 20,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/s?k=Just%20Dance%20Decades%20of%20Hits%20Limited%20Edition%20for%20Nintendo&s=price-asc-rank",
-      "dealUrl": "https://www.dealnews.com/products/Ubisoft/Just-Dance-Decades-of-Hits-Limited-Edition-for-Nintendo-Switch/524411.html?iref=rss-c191",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Just%20Dance%20Decades%20of%20Hits%20Limited%20Edition%20for%20Nintendo%20coupon",
-      "image": "https://d.dlnws.com/64599/1796724400-81fxluexpbl.jpg?h=250&w=154",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": true,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "At Amazon, get Just Dance Decades of Hits Limited Edition for Nintendo Switch for $20. It's the best price we could find by $3. Shipping is free for Prime members. Buy No",
-      "publishedAt": "2026-12-08T10:06:46.000Z",
-      "sources": [
-        "DealNews"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "amz-B0GMGKPBMG",
       "asin": "B0GMGKPBMG",
       "hasDirectAsin": true,
@@ -1673,45 +1751,6 @@
       "publishedAt": "2026-11-29T17:51:39.000Z",
       "sources": [
         "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "dealnews-1f2nbbu",
-      "asin": null,
-      "hasDirectAsin": false,
-      "title": "HyperX Gaming Headsets, Keyboards, & Mice Black Friday Deals at Amazon for From",
-      "brand": "HyperX",
-      "isKnownBrand": true,
-      "category": "ratones",
-      "categoryLabel": "Mouses / Ratones",
-      "platforms": [
-        "pc"
-      ],
-      "price": 20,
-      "originalPrice": 80,
-      "discountPct": 75,
-      "savingsUsd": 60,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/s?k=HyperX%20Gaming%20Headsets%2C%20Keyboards%2C%20%26%20Mice%20Black%20Friday%20Deals&s=price-asc-rank",
-      "dealUrl": "https://www.dealnews.com/Hyper-X-Gaming-Headsets-Keyboards-Mice-Black-Friday-Deals-at-Amazon-for-From-20-free-shipping-w-Prime/22438420.html?iref=rss-c191",
-      "couponSearchUrl": "https://www.amazon.com/s?k=HyperX%20Gaming%20Headsets%2C%20Keyboards%2C%20%26%20Mice%20Black%20Friday%20Deals%20coupon",
-      "image": "https://d.dlnws.com/64599/1795820545-71mqaev2krl-ac_cr0_2c0_2c0_2c0_sx352_sy330.jpg?h=234&w=250",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": true,
-      "wireless": true,
-      "rgb": false,
-      "snippet": "Amazon's HyperX Black Friday deals cover gaming headsets, keyboards, mice, and microphones, with discounts up to 63% off. The Cloud Jet Wireless headset drops to $30, dow",
-      "publishedAt": "2026-11-27T23:02:30.000Z",
-      "sources": [
-        "DealNews"
       ],
       "curatorPick": false
     },
@@ -2028,10 +2067,10 @@
       "curatorPick": false
     },
     {
-      "id": "dealnews-flejrf",
-      "asin": null,
-      "hasDirectAsin": false,
-      "title": "Game Traveler Nintendo Switch and OLED Deluxe Travel Case",
+      "id": "amz-B0F666K47N",
+      "asin": "B0F666K47N",
+      "hasDirectAsin": true,
+      "title": "Raidou: Remastered – The Mystery of the Soulless Army Launch Edition - Nintendo Switch 2Raidou: Remastered – The Mystery of the Soulless Army Launch Edition - Switch 2",
       "brand": "Nintendo",
       "isKnownBrand": true,
       "category": "consolas",
@@ -2040,14 +2079,14 @@
         "switch"
       ],
       "price": 24.99,
-      "originalPrice": 35,
-      "discountPct": 29,
-      "savingsUsd": 10.01,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
       "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/s?k=Game%20Traveler%20Nintendo%20Switch%20and%20OLED%20Deluxe%20Travel%20Case&s=price-asc-rank",
-      "dealUrl": "https://www.dealnews.com/s313/Amazon/22542659.html?iref=rss-c191",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Game%20Traveler%20Nintendo%20Switch%20and%20OLED%20Deluxe%20Travel%20Case%20coupon",
-      "image": "https://d.dlnws.com/64599/1798394463-draftworks_img_obnp1r0infb63agonaa.jpeg?h=250&w=250",
+      "amazonUrl": "https://www.amazon.com/dp/B0F666K47N",
+      "dealUrl": "https://slickdeals.net/f/20601348-raidou-remastered-the-mystery-of-the-soulless-army-launch-edition-nintendo-switch-2raidou-remastered-the-mystery-of-the-soulless-army-launch-edition-switch-2-24-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Raidou%3A%20Remastered%20%E2%80%93%20The%20Mystery%20of%20the%20Soulless%20Army%20coupon",
+      "image": null,
       "coupon": {
         "hasCoupon": false,
         "type": "none",
@@ -2055,14 +2094,14 @@
         "label": null,
         "instructions": null
       },
-      "freeShipping": true,
-      "prime": true,
+      "freeShipping": false,
+      "prime": false,
       "wireless": false,
       "rgb": false,
-      "snippet": "This case suits anyone who tosses their Switch in a backpack and wants the screen and joy-cons protected from scratches during daily commutes or trips, with slots built i",
-      "publishedAt": "2026-12-27T18:01:14.000Z",
+      "snippet": "https://www.amazon.com/dp/B0F666K47N https://www.amazon.com/dp/B0F666K47N",
+      "publishedAt": "2026-12-29T00:21:15.000Z",
       "sources": [
-        "DealNews"
+        "Slickdeals"
       ],
       "curatorPick": false
     },
@@ -2100,45 +2139,6 @@
       "rgb": true,
       "snippet": "Black https://www.bestbuy.com/product/g...J39TGZ8SRL White https://www.bestbuy.com/product/g...J39TGZ8S6T Also available on amazon https://www.amazon.com/GLORIOUS-U...r=8",
       "publishedAt": "2026-12-25T11:10:37.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "amz-B0GGDJ9X51",
-      "asin": "B0GGDJ9X51",
-      "hasDirectAsin": true,
-      "title": "Sonic Racing: CrossWorlds Amazon Exclusive Edition - Nintendo Switch 2 (Season Pass $20.99)",
-      "brand": "Nintendo",
-      "isKnownBrand": true,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "switch"
-      ],
-      "price": 24.99,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0GGDJ9X51",
-      "dealUrl": "https://slickdeals.net/f/20584725-24-99-sonic-racing-crossworlds-amazon-exclusive-edition-nintendo-switch-2-season-pass-20-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Sonic%20Racing%3A%20CrossWorlds%20Exclusive%20Edition%20-%20Nintendo%20Switch%202%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/8/6/7/1/9/300x300/23066748.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": false,
-      "prime": false,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Amazon.com [amazon.com] has *Sonic Racing: CrossWorlds Amazon Exclusive Edition - Nintendo Switch 2* on sale for *$24.99*. Nintendo.com [nintendo.com] has *Sonic Racing: ",
-      "publishedAt": "2026-12-24T19:47:39.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -2418,6 +2418,46 @@
       "curatorPick": false
     },
     {
+      "id": "amz-B0HJLYS325",
+      "asin": "B0HJLYS325",
+      "hasDirectAsin": true,
+      "title": "Solakaka SM600 Wireless Gaming Mouse w/ Honeycomb Shell",
+      "brand": "Otra marca",
+      "isKnownBrand": false,
+      "category": "ratones",
+      "categoryLabel": "Mouses / Ratones",
+      "platforms": [
+        "pc"
+      ],
+      "price": 28.88,
+      "originalPrice": 35,
+      "discountPct": 17,
+      "savingsUsd": 6.12,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0HJLYS325",
+      "dealUrl": "https://slickdeals.net/f/20600511-solakaka-sm600-wireless-gaming-mouse-with-honeycomb-shell-bt5-0-type-c-wired-2-4g-wireless-mouse-with-2-side-buttons-programmable-macro-gamer-mouse-28-88?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=SOLAKAKA%20SM600%20Wireless%20Gaming%20Mouse%20with%20Honeycomb%20Shell%20BT5.0%2FType-C%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/6/2/0/0/0/9/300x300/23104662.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": true,
+      "wireless": true,
+      "rgb": false,
+      "snippet": "SOLAKAKA via Amazon has SOLAKAKA SM600 Wireless Gaming Mouse with Honeycomb Shell for $28.88 https://www.amazon.com/dp/B0HJLYS325? SOLAKAKA via Amazon has SOLAKAKA SM600 ",
+      "publishedAt": "2026-12-28T20:04:31.000Z",
+      "sources": [
+        "Slickdeals",
+        "DealNews"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "amz-B0CXH14PPD",
       "asin": "B0CXH14PPD",
       "hasDirectAsin": true,
@@ -2530,6 +2570,45 @@
       "rgb": false,
       "snippet": "Lenovo Product Marketplace, Inc. via Amazon [amazon.com] has *wegear GK470 75% Tri-Mode Wireless Mechanical Gaming Keyboard w/ Knob & Hot-Swap Linear Switches (Pink)* on ",
       "publishedAt": "2026-12-14T17:41:20.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "amz-B0GS9HLHJC",
+      "asin": "B0GS9HLHJC",
+      "hasDirectAsin": true,
+      "title": "VGN S99 99-Key Tri-Mode Wireless Mechanical Gaming Keyboard (Various)",
+      "brand": "Otra marca",
+      "isKnownBrand": false,
+      "category": "teclados",
+      "categoryLabel": "Teclados",
+      "platforms": [
+        "pc"
+      ],
+      "price": 29.99,
+      "originalPrice": 59.98,
+      "discountPct": 50,
+      "savingsUsd": 29.99,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0GS9HLHJC",
+      "dealUrl": "https://slickdeals.net/f/20600439-vgn-s99-99-key-tri-mode-wireless-mechanical-gaming-keyboard-various-29-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=VGN%20S99%2099-Key%20Tri-Mode%20Wireless%20Mechanical%20Gaming%20Keyboard%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/3/3/2/3/5/9/2/4/300x300/23104380.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": false,
+      "wireless": true,
+      "rgb": false,
+      "snippet": "MyGolfGuru via Amazon [amazon.com] has *VGN S99 99-Key Tri-Mode Wireless Mechanical Gaming Keyboard (Various)* on sale for $59.99 - 50% off w/ code S99V98 = *$29.99*. *Sh",
+      "publishedAt": "2026-12-28T19:40:02.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -3203,6 +3282,45 @@
       "curatorPick": false
     },
     {
+      "id": "amz-B098JGRWFX",
+      "asin": "B098JGRWFX",
+      "hasDirectAsin": true,
+      "title": "Logitech ASTRO A10 Gen 2 Cross-Platform Wired Gaming Headset (Grey)",
+      "brand": "Logitech",
+      "isKnownBrand": true,
+      "category": "audifonos",
+      "categoryLabel": "Headsets / Audio",
+      "platforms": [
+        "pc"
+      ],
+      "price": 32.99,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B098JGRWFX",
+      "dealUrl": "https://slickdeals.net/f/20599896-logitech-astro-a10-gen-2-cross-platform-wired-gaming-headset-grey-32-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Logitech%20ASTRO%20A10%20Gen%202%20Cross-Platform%20Wired%20Gaming%20Headset%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/1/4/8/5/3/3/0/300x300/23102757.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Amazon [amazon.com] has *Logitech ASTRO A10 Gen 2 Cross-Platform Wired Gaming Headset *(Grey) on sale for *$32.99*. Shipping is free w/ Prime or on orders $35+. Target [t",
+      "publishedAt": "2026-12-28T17:21:24.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "amz-B0HK3WT2HF",
       "asin": "B0HK3WT2HF",
       "hasDirectAsin": true,
@@ -3471,45 +3589,6 @@
       "rgb": false,
       "snippet": "AOC Innovations via Amazon has AOC 2.4GHz Wireless Gaming Headset for PS5, PS4, PC, Switch, 45Hr for $ 39.98 https://www.amazon.com/dp/B0HGR4SDYC? AOC Innovations via Ama",
       "publishedAt": "2026-12-21T20:33:30.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "amz-B0HHRDVNPN",
-      "asin": "B0HHRDVNPN",
-      "hasDirectAsin": true,
-      "title": "MXGP 26: The Official Game (PlayStation 5)",
-      "brand": "PlayStation",
-      "isKnownBrand": true,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "ps"
-      ],
-      "price": 39.99,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0HHRDVNPN",
-      "dealUrl": "https://slickdeals.net/f/20586822-39-99-mxgp-26-the-official-game-playstation-5-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=MXGP%2026%3A%20The%20Official%20Game%20(PlayStation%205)%20at%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/1/1/7/1/5/2/7/300x300/23071350.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": false,
-      "prime": false,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Amazon [amazon.com] has *MXGP 26: The Official Game *(PlayStation 5) for *$39.99*. *Shipping is free*. amazon.com/dp/B0HHRDVNPN [amazon.com] Please report the deal if exp",
-      "publishedAt": "2026-12-25T09:58:28.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -3790,45 +3869,6 @@
       "curatorPick": false
     },
     {
-      "id": "dealnews-115cay5",
-      "asin": null,
-      "hasDirectAsin": false,
-      "title": "Marvel Tōkon: Fighting Souls for PlayStation 5",
-      "brand": "PlayStation",
-      "isKnownBrand": true,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "ps"
-      ],
-      "price": 40,
-      "originalPrice": 60,
-      "discountPct": 33,
-      "savingsUsd": 20,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/s?k=Marvel%20T%C5%8Dkon%3A%20Fighting%20Souls%20for%20PlayStation%205&s=price-asc-rank",
-      "dealUrl": "https://www.dealnews.com/Marvel-T-kon-Fighting-Souls-for-Play-Station-5-for-40-free-shipping/22450654.html?iref=rss-c191",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Marvel%20T%C5%8Dkon%3A%20Fighting%20Souls%20for%20PlayStation%205%20coupon",
-      "image": "https://d.dlnws.com/64599/1796072185-91dt1iisofl.jpg?h=250&w=200",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": false,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Amazon has Marvel Tōkon: Fighting Souls for PlayStation 5 at $40, down from $60. The game launched in August 2026 and is published by Sony Interactive Entertainment. Ship",
-      "publishedAt": "2026-11-30T20:56:32.000Z",
-      "sources": [
-        "DealNews"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "amz-B0F8J24GMH",
       "asin": "B0F8J24GMH",
       "hasDirectAsin": true,
@@ -3946,46 +3986,6 @@
       "curatorPick": false
     },
     {
-      "id": "amz-B0DR8S2DQY",
-      "asin": "B0DR8S2DQY",
-      "hasDirectAsin": true,
-      "title": "[Prime] 8Bitdo Ultimate 2 Wireless Controller for PC, Apple, Steam & Android, White",
-      "brand": "8BitDo",
-      "isKnownBrand": true,
-      "category": "mandos",
-      "categoryLabel": "Mandos / Controles",
-      "platforms": [
-        "pc"
-      ],
-      "price": 43.49,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0DR8S2DQY",
-      "dealUrl": "https://slickdeals.net/f/20514666-43-49-prime-8bitdo-ultimate-2-wireless-controller-for-pc-apple-steam-android-white-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=%5BPrime%5D%208Bitdo%20Ultimate%202%20Wireless%20Controller%20for%20PC%2C%20Apple%2C%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/2/9/8/1/5/7/1/1/300x300/22887657.thumb",
-      "coupon": {
-        "hasCoupon": true,
-        "type": "clip",
-        "code": null,
-        "label": "Cupón en página",
-        "instructions": "Activa la casilla del cupón en la página del producto en Amazon."
-      },
-      "freeShipping": true,
-      "prime": true,
-      "wireless": true,
-      "rgb": false,
-      "snippet": "Amazon.com has 8Bitdo Ultimate 2 Wireless Controller for PC, Apple, Steam & Android, White, TMR Joysticks, Hall/Tactile Triggers, 8Speed 2.4G, 1000Hz Polling Rate, Motion",
-      "publishedAt": "2026-12-11T11:00:51.000Z",
-      "sources": [
-        "Slickdeals",
-        "DealNews"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "amz-B0GTYV7BG5",
       "asin": "B0GTYV7BG5",
       "hasDirectAsin": true,
@@ -4019,6 +4019,45 @@
       "rgb": false,
       "snippet": "Amazon.com has 8Bitdo Ultimate 2 Wireless Controller for PC, Apple, Steam & Android, White | TMR Joysticks, Hall/Tactile Triggers, 8Speed 2.4G, 1000Hz Polling Rate, Motio",
       "publishedAt": "2026-12-20T08:35:54.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "amz-B0DR8S2DQY",
+      "asin": "B0DR8S2DQY",
+      "hasDirectAsin": true,
+      "title": "[Prime] 8Bitdo Ultimate 2 Wireless Controller for PC, Apple, Steam & Android, White",
+      "brand": "8BitDo",
+      "isKnownBrand": true,
+      "category": "mandos",
+      "categoryLabel": "Mandos / Controles",
+      "platforms": [
+        "pc"
+      ],
+      "price": 43.49,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0DR8S2DQY",
+      "dealUrl": "https://slickdeals.net/f/20514666-43-49-prime-8bitdo-ultimate-2-wireless-controller-for-pc-apple-steam-android-white-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=%5BPrime%5D%208Bitdo%20Ultimate%202%20Wireless%20Controller%20for%20PC%2C%20Apple%2C%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/2/9/8/1/5/7/1/1/300x300/22887657.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": false,
+      "prime": true,
+      "wireless": true,
+      "rgb": false,
+      "snippet": "Amazon.com has 8Bitdo Ultimate 2 Wireless Controller for PC, Apple, Steam & Android, White, TMR Joysticks, Hall/Tactile Triggers, 8Speed 2.4G, 1000Hz Polling Rate, Motion",
+      "publishedAt": "2026-12-11T11:00:51.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -4064,45 +4103,6 @@
       "curatorPick": false
     },
     {
-      "id": "amz-B0HNT6GCXS",
-      "asin": "B0HNT6GCXS",
-      "hasDirectAsin": true,
-      "title": "Acer Dynamic Microphone, AI Noise Reduction, USB-C/XLR Gaming Mic for PC Podcast Microphone for Content Creators, Streaming & Singing",
-      "brand": "Acer",
-      "isKnownBrand": true,
-      "category": "streaming",
-      "categoryLabel": "Streaming y Captura",
-      "platforms": [
-        "pc"
-      ],
-      "price": 44.99,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0HNT6GCXS",
-      "dealUrl": "https://slickdeals.net/f/20588469-acer-dynamic-microphone-ai-noise-reduction-usb-c-xlr-gaming-mic-for-pc-podcast-microphone-for-content-creators-streaming-singing-44-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Acer%20Dynamic%20Microphone%2C%20AI%20Noise%20Reduction%2C%20USB-C%2FXLR%20Gaming%20Mic%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/6/2/0/0/0/9/300x300/23075943.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": false,
-      "prime": false,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Amazon has Acer Dynamic Microphone, AI Noise Reduction, USB-C/XLR Gaming Mic for PC for $44.99 https://www.amazon.com/dp/B0HNT6GCXS? Amazon has Acer Dynamic Microphone, A",
-      "publishedAt": "2026-12-25T18:24:10.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "amz-B0GJWDGYC8",
       "asin": "B0GJWDGYC8",
       "hasDirectAsin": true,
@@ -4142,10 +4142,10 @@
       "curatorPick": false
     },
     {
-      "id": "dealnews-1meeai5",
+      "id": "dealnews-1193e08",
       "asin": null,
       "hasDirectAsin": false,
-      "title": "Star Wars Zero Company for PlayStation 5",
+      "title": "Ys Memoire: The Oath in Felghana PlayStation 5",
       "brand": "PlayStation",
       "isKnownBrand": true,
       "category": "consolas",
@@ -4153,15 +4153,15 @@
       "platforms": [
         "ps"
       ],
-      "price": 45,
-      "originalPrice": 60,
-      "discountPct": 25,
-      "savingsUsd": 15,
+      "price": 45.49,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
       "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/s?k=Star%20Wars%20Zero%20Company%20for%20PlayStation%205&s=price-asc-rank",
-      "dealUrl": "https://www.dealnews.com/Star-Wars-Zero-Company-for-Play-Station-5-for-45-free-shipping/22455535.html?iref=rss-c191",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Star%20Wars%20Zero%20Company%20for%20PlayStation%205%20coupon",
-      "image": "https://d.dlnws.com/64599/1796139757-81w5muvnr-l.jpg?h=250&w=201",
+      "amazonUrl": "https://www.amazon.com/s?k=Ys%20Memoire%3A%20The%20Oath%20in%20Felghana%20PlayStation%205&s=price-asc-rank",
+      "dealUrl": "https://www.dealnews.com/s313/Amazon/22545824.html?iref=rss-c191",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Ys%20Memoire%3A%20The%20Oath%20in%20Felghana%20PlayStation%205%20coupon",
+      "image": "https://d.dlnws.com/64599/1798486261-draftworks_img_20c48g9o5vmcbnkkaih.jpeg?h=250&w=217",
       "coupon": {
         "hasCoupon": false,
         "type": "none",
@@ -4173,8 +4173,8 @@
       "prime": false,
       "wireless": false,
       "rgb": false,
-      "snippet": "At Amazon, Star Wars Zero Company for PlayStation 5 is 25% off. This is the standard disc edition of the full game from Electronic Arts. Shipping is free. Buy Now at Amaz",
-      "publishedAt": "2026-12-01T15:42:44.000Z",
+      "snippet": "Fans of classic action RPGs will appreciate this remade entry in the long-running Ys series, which pairs fast-paced combat with a soundtrack the franchise is known for. B",
+      "publishedAt": "2026-12-28T19:31:12.000Z",
       "sources": [
         "DealNews"
       ],
@@ -4259,6 +4259,45 @@
       "curatorPick": false
     },
     {
+      "id": "dealnews-1wcoemi",
+      "asin": null,
+      "hasDirectAsin": false,
+      "title": "Redragon K745 HE Wired Hall-Effect Magnetic Rapid Trigger Gaming Keyboard",
+      "brand": "Redragon",
+      "isKnownBrand": true,
+      "category": "teclados",
+      "categoryLabel": "Teclados",
+      "platforms": [
+        "pc"
+      ],
+      "price": 47,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/s?k=Redragon%20K745%20HE%20Wired%20Hall-Effect%20Magnetic%20Rapid%20Trigger%20Gaming&s=price-asc-rank",
+      "dealUrl": "https://www.dealnews.com/Redragon-K745-HE-Wired-Hall-Effect-Magnetic-Rapid-Trigger-Gaming-Keyboard-for-47-free-shipping/22545875.html?iref=rss-c70",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Redragon%20K745%20HE%20Wired%20Hall-Effect%20Magnetic%20Rapid%20Trigger%20Gaming%20coupon",
+      "image": "https://d.dlnws.com/64599/1798488507-product-trimmed.jpg?h=130&w=250",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": false,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "At Amazon, this Redragon K745 HE gaming keyboard is $23 off the regular price. The current price is also $20 below its 90-day average. Its magnetic Hall-effect switches h",
+      "publishedAt": "2026-12-28T20:08:34.000Z",
+      "sources": [
+        "DealNews"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "amz-B0H3X9XS4Z",
       "asin": "B0H3X9XS4Z",
       "hasDirectAsin": true,
@@ -4294,45 +4333,6 @@
       "publishedAt": "2026-12-26T10:42:25.000Z",
       "sources": [
         "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "dealnews-w6n5oa",
-      "asin": null,
-      "hasDirectAsin": false,
-      "title": "Microsoft Xbox Wireless Controller",
-      "brand": "Xbox",
-      "isKnownBrand": true,
-      "category": "mandos",
-      "categoryLabel": "Mandos / Controles",
-      "platforms": [
-        "xbox"
-      ],
-      "price": 49,
-      "originalPrice": 76.56,
-      "discountPct": 36,
-      "savingsUsd": 27.56,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/s?k=Microsoft%20Xbox%20Wireless%20Controller&s=price-asc-rank",
-      "dealUrl": "https://www.dealnews.com/Microsoft-Xbox-Wireless-Controller-for-49-free-shipping/22462122.html?iref=rss-c191",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Microsoft%20Xbox%20Wireless%20Controller%20coupon",
-      "image": "https://d.dlnws.com/64599/1796295472-product-trimmed.jpg?h=177&w=250",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": false,
-      "wireless": true,
-      "rgb": false,
-      "snippet": "Update: The price has changed to $49.00 since this was originally published. The Xbox Wireless Controller in Velocity Green is $45 on Amazon, 36% off the regular price. T",
-      "publishedAt": "2026-12-03T10:57:59.000Z",
-      "sources": [
-        "DealNews"
       ],
       "curatorPick": false
     },
@@ -4442,15 +4442,54 @@
         "label": null,
         "instructions": null
       },
-      "freeShipping": true,
+      "freeShipping": false,
       "prime": false,
       "wireless": true,
       "rgb": true,
       "snippet": "Logitech G703 LIGHTSPEED Wireless Gaming Mouse, Hero 25K Sensor - Black | Lightweight gaming mouse, PowerPlay compatible, Lightsync RGB, 95G + 10G optional, 100-25,600 DP",
       "publishedAt": "2026-12-17T23:55:03.000Z",
       "sources": [
-        "Slickdeals",
-        "DealNews"
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "amz-B0GZ5QXRXT",
+      "asin": "B0GZ5QXRXT",
+      "hasDirectAsin": true,
+      "title": "Star Wars Galactic Racer - Xbox Series X/PS5",
+      "brand": "PlayStation",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "ps",
+        "xbox"
+      ],
+      "price": 50,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0GZ5QXRXT",
+      "dealUrl": "https://slickdeals.net/f/20600757-star-wars-galactic-racer-xbox-series-x-ps5-50?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Star%20Wars%20Galactic%20Racer%20-%20Xbox%20Series%20X%2FPS5%20coupon",
+      "image": null,
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": false,
+      "prime": false,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Physical copy https://www.amazon.com/dp/B0GZ5QXRXT Physical copy https://www.amazon.com/dp/B0GZ5QXRXT",
+      "publishedAt": "2026-12-28T20:55:37.000Z",
+      "sources": [
+        "Slickdeals"
       ],
       "curatorPick": false
     },
@@ -5256,9 +5295,9 @@
       "savingsUsd": 0,
       "currency": "USD",
       "amazonUrl": "https://www.amazon.com/dp/B0D1DN9GR2",
-      "dealUrl": "https://slickdeals.net/f/20514936-74-99-logitech-g515-lightspeed-tkl-wireless-gaming-keyboard-low-profile-keyboard-white-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Logitech%20G515%20LIGHTSPEED%20TKL%20Wireless%20Gaming%20Keyboard%2C%20Low%20Profile%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/2/9/8/1/5/7/1/1/300x300/22888257.thumb",
+      "dealUrl": "https://slickdeals.net/f/20591577-74-99-logitech-g515-lightspeed-tkl-wireless-mechanical-tactile-keyboard-brown-switches-white?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Logitech%20G515%20LIGHTSPEED%20TKL%20Wireless%20Mechanical%20Tactile%20Keyboard%2C%20Brown%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/8/6/7/1/9/300x300/23083230.thumb",
       "coupon": {
         "hasCoupon": false,
         "type": "none",
@@ -5269,8 +5308,8 @@
       "freeShipping": false,
       "prime": false,
       "wireless": true,
-      "rgb": true,
-      "snippet": "Amazon.com has Logitech G515 LIGHTSPEED TKL Wireless Gaming Keyboard, Low Profile Keyboard | LIGHTSYNC RGB, Thin Tenkeyless Design, double-shot PBT Keycaps, Tactile (Brow",
+      "rgb": false,
+      "snippet": "Amazon.com [amazon.com] has *Logitech G515 LIGHTSPEED TKL Wireless Gaming Keyboard (White, Tactile)* on sale for *$74.99*. Amazon.com [ amazon.com ] has Logitech G515 LIG",
       "publishedAt": "2026-12-26T15:53:48.000Z",
       "sources": [
         "Slickdeals"
@@ -5779,45 +5818,6 @@
       "rgb": true,
       "snippet": "Amazon.com has Logitech G PRO X 60% Wireless Gaming Keyboard (Tactile Optical) - Black | Lightspeed, ultra-compact TKL 60% mechanical, for Windows PC, LIGHTSYNC RGB, dual",
       "publishedAt": "2026-11-29T09:39:06.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "amz-B0GXCK345X",
-      "asin": "B0GXCK345X",
-      "hasDirectAsin": true,
-      "title": "24\" MSI MAG 245C X24 1080p 240Hz VA Gaming Monitor",
-      "brand": "MSI",
-      "isKnownBrand": true,
-      "category": "monitores",
-      "categoryLabel": "Monitores",
-      "platforms": [
-        "pc"
-      ],
-      "price": 95,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0GXCK345X",
-      "dealUrl": "https://slickdeals.net/f/20563572-24-msi-mag-245c-x24-1080p-240hz-va-gaming-monitor-95-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=24%22%20MSI%20MAG%20245C%20X24%201080p%20240Hz%20VA%20Gaming%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/1/4/8/5/3/3/0/300x300/23011293.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": false,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Various Retailers [amazon.com] have *24\" MSI MAG 245C X24 1080p 240Hz VA Gaming Monitor* on sale for *$94.99*. *Shipping is free*. Available Retailers: Amazon [amazon.com",
-      "publishedAt": "2026-12-20T15:33:43.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -6646,6 +6646,45 @@
       "curatorPick": false
     },
     {
+      "id": "amz-B0BDMLY69R",
+      "asin": "B0BDMLY69R",
+      "hasDirectAsin": true,
+      "title": "Corsair K100 AIR Wireless RGB Mechanical Gaming Keyboard - Ultra-Thin, Sub-1ms Slipstream, Low-Latency Bluetooth, Cherry MX Ultra Low Profile Keyswitches",
+      "brand": "Corsair",
+      "isKnownBrand": true,
+      "category": "teclados",
+      "categoryLabel": "Teclados",
+      "platforms": [
+        "pc"
+      ],
+      "price": 129.99,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0BDMLY69R",
+      "dealUrl": "https://slickdeals.net/f/20600970-corsair-k100-air-wireless-rgb-mechanical-gaming-keyboard-ultra-thin-sub-1ms-slipstream-low-latency-bluetooth-cherry-mx-ultra-low-profile-keyswitches-129-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Corsair%20K100%20AIR%20Wireless%20RGB%20Mechanical%20Gaming%20Keyboard%20-%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/1/1/1/4/0/3/1/6/300x300/23105670.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": false,
+      "prime": false,
+      "wireless": true,
+      "rgb": true,
+      "snippet": "Corsair K100 AIR Wireless RGB Mechanical Gaming Keyboard - Ultra-Thin, Sub-1ms Slipstream, Low-Latency Bluetooth, Cherry MX Ultra Low Profile Keyswitches - NA Layout, QWE",
+      "publishedAt": "2026-12-28T21:53:11.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "amz-B0G12HGHGM",
       "asin": "B0G12HGHGM",
       "hasDirectAsin": true,
@@ -7039,45 +7078,6 @@
       "curatorPick": false
     },
     {
-      "id": "amz-B0GNZHTVXW",
-      "asin": "B0GNZHTVXW",
-      "hasDirectAsin": true,
-      "title": "Logitech G512 X 98 TMR + Linear Switch Mechanical Gaming Keyboard - White",
-      "brand": "Logitech",
-      "isKnownBrand": true,
-      "category": "teclados",
-      "categoryLabel": "Teclados",
-      "platforms": [
-        "pc"
-      ],
-      "price": 149.99,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0GNZHTVXW",
-      "dealUrl": "https://slickdeals.net/f/20514561-149-99-logitech-g512-x-98-tmr-linear-switch-mechanical-gaming-keyboard-white-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Logitech%20G512%20X%2098%20TMR%20%2B%20Linear%20Switch%20Mechanical%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/2/9/8/1/5/7/1/1/300x300/22887459.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": false,
-      "prime": false,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Amazon.com has Logitech G512 X 98 TMR + Linear Switch Mechanical Gaming Keyboard - White | Hot-Swappable 9x TMR Rapid Trigger + Linear Mechanical Switches, Gasket, PBT Ke",
-      "publishedAt": "2026-12-11T10:34:39.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "amz-B0BXHL5DMD",
       "asin": "B0BXHL5DMD",
       "hasDirectAsin": true,
@@ -7111,6 +7111,45 @@
       "rgb": false,
       "snippet": "Amazon [amazon.com] has *Elgato Stream Deck + Studio Controller w/ Customizable Touch Strip and Dials* for *$149.99*. *Shipping is free*. * Black [amazon.com] * White [am",
       "publishedAt": "2026-10-06T10:48:42.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "amz-B0FRNR8Y11",
+      "asin": "B0FRNR8Y11",
+      "hasDirectAsin": true,
+      "title": "SteelSeries Arctis Nova 7 / 7P Wireless Gen 2 Gaming Headset (Black or White)",
+      "brand": "SteelSeries",
+      "isKnownBrand": true,
+      "category": "audifonos",
+      "categoryLabel": "Headsets / Audio",
+      "platforms": [
+        "pc"
+      ],
+      "price": 150,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0FRNR8Y11",
+      "dealUrl": "https://slickdeals.net/f/20599890-steelseries-arctis-nova-7-7p-wireless-gen-2-gaming-headset-black-or-white-150-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=SteelSeries%20Arctis%20Nova%207%20%2F%207P%20Wireless%20Gen%202%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/1/4/8/5/3/3/0/300x300/23102733.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": false,
+      "wireless": true,
+      "rgb": false,
+      "snippet": "Amazon [amazon.com] has *SteelSeries Arctis Nova 7 Wireless Gen 2 Gaming Headset* on sale for the prices below. *Shipping is free.* * Arctis Nova 7 Gen 2 (PC | PlayStatio",
+      "publishedAt": "2026-12-28T17:19:00.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -7393,7 +7432,7 @@
       "id": "amz-B0D4RKYZJ5",
       "asin": "B0D4RKYZJ5",
       "hasDirectAsin": true,
-      "title": "$161.99 SteelSeries Apex Pro Gen 3 Full Size Wired Magnetic Hall Effect OmniPoint Adjustable Gaming Keyboard with Rapid Tap - Black",
+      "title": "SteelSeries Apex Pro Gen 3 OmniPoint 3.0 RGB Gaming Keyboard w/ Adjustable Actuation & Rapid Trigger",
       "brand": "SteelSeries",
       "isKnownBrand": true,
       "category": "teclados",
@@ -7937,6 +7976,45 @@
       "curatorPick": false
     },
     {
+      "id": "amz-B0GRCS9XWS",
+      "asin": "B0GRCS9XWS",
+      "hasDirectAsin": true,
+      "title": "27\" AOC 1440p QHD 300Hz Mini-LED VA Gaming Monitor (Q27G4SMN)",
+      "brand": "AOC",
+      "isKnownBrand": true,
+      "category": "monitores",
+      "categoryLabel": "Monitores",
+      "platforms": [
+        "pc"
+      ],
+      "price": 249.99,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0GRCS9XWS",
+      "dealUrl": "https://slickdeals.net/f/20599971-27-aoc-1440p-qhd-300hz-mini-led-va-gaming-monitor-q27g4smn-249-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=27%22%20AOC%201440p%20QHD%20300Hz%20Mini-LED%20VA%20Gaming%20Monitor%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/2/1/6/8/2/2/0/300x300/23103093.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": false,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Amazon [amazon.com] has *27\" AOC 1440p QHD 300Hz Mini-LED VA Gaming Monitor (Q27G4SMN)* on sale for *$249.99*. *Shipping is free*. Amazon [ amazon.com ] has 27\" AOC 1440p",
+      "publishedAt": "2026-12-28T17:32:52.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "amz-B07PFB72NL",
       "asin": "B07PFB72NL",
       "hasDirectAsin": true,
@@ -8324,6 +8402,45 @@
       "rgb": false,
       "snippet": "Amazon [amazon.com] has *Logitech G RS50 Direct Drive Racing Wheel & RS Pedal SE (Hall Effect) Bundle* on sale for *$499.98*. *Shipping is free*. *Compiled From Merchant'",
       "publishedAt": "2026-12-14T04:06:57.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "amz-B0FRN8GDKR",
+      "asin": "B0FRN8GDKR",
+      "hasDirectAsin": true,
+      "title": "Acer Aspire Go 15: 15.6\" FHD IPS Touch, i5-13420H, 16GB DDR5, 1TB SSD",
+      "brand": "Acer",
+      "isKnownBrand": true,
+      "category": "componentes",
+      "categoryLabel": "Componentes y SSD",
+      "platforms": [
+        "pc"
+      ],
+      "price": 549.99,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0FRN8GDKR",
+      "dealUrl": "https://slickdeals.net/f/20600172-acer-aspire-go-15-15-6-fhd-ips-touch-i5-13420h-16gb-ddr5-1tb-ssd-549-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Acer%20Aspire%20Go%2015%3A%2015.6%22%20FHD%20IPS%20Touch%2C%20i5-13420H%2C%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/2/6/8/0/6/1/2/1/300x300/23103816.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": false,
+      "prime": false,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Available at: * Acer via eBay [ebay.com] * Acer via Target [target.com] * Acer_Authorized via Amazon [amazon.com] Acer Aspire Go 15 AI Ready 15.6\" Intel Core i5-13420H 13",
+      "publishedAt": "2026-12-28T18:25:37.000Z",
       "sources": [
         "Slickdeals"
       ],
