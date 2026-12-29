@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-29T00:29:25.935Z",
-  "totalDeals": 223,
+  "updatedAt": "2026-12-29T07:55:21.475Z",
+  "totalDeals": 220,
   "couponDeals": 6,
-  "directAsinDeals": 186,
+  "directAsinDeals": 185,
   "cheapestPrice": 4.99,
   "stats": {
     "minPrice": 4.99,
     "maxPrice": 999,
     "byCategory": {
-      "ratones": 26,
-      "teclados": 33,
+      "ratones": 25,
+      "teclados": 32,
       "audifonos": 16,
-      "monitores": 33,
+      "monitores": 31,
       "mandos": 38,
-      "consolas": 36,
+      "consolas": 37,
       "componentes": 9,
       "pc_laptops": 1,
       "streaming": 15,
       "sillas": 16
     },
     "byPlatform": {
-      "pc": 179,
-      "ps": 23,
+      "pc": 175,
+      "ps": 24,
       "xbox": 17,
       "switch": 26,
       "handheld": 1,
@@ -31,12 +31,12 @@
       "Logitech": 7,
       "Redragon": 16,
       "Razer": 12,
-      "Otra marca": 17,
+      "Otra marca": 16,
       "Nintendo": 17,
       "Logitech G": 26,
       "Corsair": 13,
       "Turtle Beach": 18,
-      "PlayStation": 16,
+      "PlayStation": 17,
       "MSI": 3,
       "Xbox": 6,
       "GameSir": 1,
@@ -48,9 +48,9 @@
       "Elgato": 9,
       "AMD": 1,
       "Gigabyte / AORUS": 1,
-      "Samsung": 11,
+      "Samsung": 9,
       "Alienware / Dell": 2,
-      "SteelSeries": 5,
+      "SteelSeries": 4,
       "SCUF": 1,
       "Goplus": 1,
       "RESPAWN": 1,
@@ -69,7 +69,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 993
+      "ms": 807
     },
     {
       "id": "sd_keyboard",
@@ -78,7 +78,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 12,
-      "ms": 943
+      "ms": 782
     },
     {
       "id": "sd_mech_kb",
@@ -86,8 +86,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 4,
-      "ms": 823
+      "itemsKept": 5,
+      "ms": 773
     },
     {
       "id": "sd_headset",
@@ -96,7 +96,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 909
+      "ms": 849
     },
     {
       "id": "sd_monitor",
@@ -105,7 +105,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 865
+      "ms": 851
     },
     {
       "id": "sd_oled",
@@ -114,7 +114,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 955
+      "ms": 924
     },
     {
       "id": "sd_controller",
@@ -123,7 +123,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 12,
-      "ms": 986
+      "ms": 878
     },
     {
       "id": "sd_ps5",
@@ -132,7 +132,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 12,
-      "ms": 804
+      "ms": 779
     },
     {
       "id": "sd_switch",
@@ -141,7 +141,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 913
+      "ms": 744
     },
     {
       "id": "sd_xbox",
@@ -150,7 +150,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 8,
-      "ms": 823
+      "ms": 691
     },
     {
       "id": "sd_chair",
@@ -159,7 +159,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 3,
-      "ms": 685
+      "ms": 617
     },
     {
       "id": "sd_ssd",
@@ -168,7 +168,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 1,
-      "ms": 1306
+      "ms": 833
     },
     {
       "id": "sd_razer",
@@ -177,7 +177,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 864
+      "ms": 640
     },
     {
       "id": "sd_logitech_g",
@@ -186,7 +186,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 22,
-      "ms": 829
+      "ms": 609
     },
     {
       "id": "sd_corsair",
@@ -195,7 +195,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 14,
-      "ms": 908
+      "ms": 619
     },
     {
       "id": "sd_asus_rog",
@@ -204,7 +204,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 8,
-      "ms": 772
+      "ms": 687
     },
     {
       "id": "sd_steelseries",
@@ -213,7 +213,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 5,
-      "ms": 860
+      "ms": 597
     },
     {
       "id": "sd_hyperx",
@@ -222,7 +222,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 5,
-      "ms": 816
+      "ms": 581
     },
     {
       "id": "sd_8bitdo",
@@ -231,7 +231,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 855
+      "ms": 709
     },
     {
       "id": "sd_turtle_beach",
@@ -240,7 +240,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 21,
-      "ms": 729
+      "ms": 584
     },
     {
       "id": "sd_redragon",
@@ -248,8 +248,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 18,
-      "ms": 595
+      "itemsKept": 19,
+      "ms": 467
     },
     {
       "id": "sd_keychron",
@@ -258,7 +258,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 7,
-      "ms": 572
+      "ms": 470
     },
     {
       "id": "sd_elgato",
@@ -267,7 +267,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 668
+      "ms": 509
     },
     {
       "id": "sd_coupons",
@@ -276,16 +276,16 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 18,
-      "ms": 811
+      "ms": 812
     },
     {
       "id": "dn_videogames",
       "label": "DN Videojuegos Amazon",
       "ok": true,
       "status": 200,
-      "itemsParsed": 21,
-      "itemsKept": 17,
-      "ms": 740
+      "itemsParsed": 22,
+      "itemsKept": 18,
+      "ms": 689
     },
     {
       "id": "dn_monitors",
@@ -293,17 +293,17 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 20,
-      "itemsKept": 12,
-      "ms": 503
+      "itemsKept": 10,
+      "ms": 829
     },
     {
       "id": "dn_input",
       "label": "DN Periféricos Amazon",
       "ok": true,
       "status": 200,
-      "itemsParsed": 21,
+      "itemsParsed": 22,
       "itemsKept": 13,
-      "ms": 462
+      "ms": 697
     }
   ],
   "deals": [
@@ -3282,6 +3282,45 @@
       "curatorPick": false
     },
     {
+      "id": "dealnews-woc5k",
+      "asin": null,
+      "hasDirectAsin": false,
+      "title": "Five Nights at Freddy's: Security Breach for PlayStation 4",
+      "brand": "PlayStation",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "ps"
+      ],
+      "price": 31.53,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/s?k=Five%20Nights%20at%20Freddy's%3A%20Security%20Breach%20for%20PlayStation%204&s=price-asc-rank",
+      "dealUrl": "https://www.dealnews.com/s313/Amazon/22547831.html?iref=rss-c191",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Five%20Nights%20at%20Freddy's%3A%20Security%20Breach%20for%20PlayStation%204%20coupon",
+      "image": "https://d.dlnws.com/64599/1798515946-draftworks_img_3e6eddemfkslcfmjffh.jpeg?h=250&w=217",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Fans of the horror franchise get a bigger, free-roam take on the series here, with a sprawling mega-mall setting to explore instead of the tight, camera-locked spaces of ",
+      "publishedAt": "2026-12-29T03:45:57.000Z",
+      "sources": [
+        "DealNews"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "amz-B098JGRWFX",
       "asin": "B098JGRWFX",
       "hasDirectAsin": true,
@@ -3869,45 +3908,6 @@
       "curatorPick": false
     },
     {
-      "id": "amz-B0F8J24GMH",
-      "asin": "B0F8J24GMH",
-      "hasDirectAsin": true,
-      "title": "VGN Dragonfly F1 Pro Max Wireless Gaming Mouse, 130h Playtime Long Endurance, 55g Lightweight, PAW3395 26K DPI Flagship Sensor, 4000Hz Polling Rate Supported,",
-      "brand": "Otra marca",
-      "isKnownBrand": false,
-      "category": "ratones",
-      "categoryLabel": "Mouses / Ratones",
-      "platforms": [
-        "pc"
-      ],
-      "price": 40.49,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0F8J24GMH",
-      "dealUrl": "https://slickdeals.net/f/20570832-vgn-dragonfly-f1-pro-max-wireless-gaming-mouse-130h-playtime-long-endurance-55g-lightweight-paw3395-26k-dpi-flagship-sensor-4000hz-polling-rate-supported-40-49-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=VGN%20Dragonfly%20F1%20Pro%20Max%20Wireless%20Gaming%20Mouse%2C%20130h%20coupon",
-      "image": null,
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": false,
-      "wireless": true,
-      "rgb": false,
-      "snippet": "[font][font]https://www.amazon.com/dp/B0F8J24GMH?th=1[/font][/font] [amazon.com] [font][font]https://www.amazon.com/dp/B0F8J24GMH?th=1[/font][/font] [ amazon.com ]",
-      "publishedAt": "2026-12-22T01:09:49.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "amz-B0F1HTGDTL",
       "asin": "B0F1HTGDTL",
       "hasDirectAsin": true,
@@ -4259,9 +4259,9 @@
       "curatorPick": false
     },
     {
-      "id": "dealnews-1wcoemi",
-      "asin": null,
-      "hasDirectAsin": false,
+      "id": "amz-B0GPX2KVX2",
+      "asin": "B0GPX2KVX2",
+      "hasDirectAsin": true,
       "title": "Redragon K745 HE Wired Hall-Effect Magnetic Rapid Trigger Gaming Keyboard",
       "brand": "Redragon",
       "isKnownBrand": true,
@@ -4275,10 +4275,10 @@
       "discountPct": null,
       "savingsUsd": 0,
       "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/s?k=Redragon%20K745%20HE%20Wired%20Hall-Effect%20Magnetic%20Rapid%20Trigger%20Gaming&s=price-asc-rank",
+      "amazonUrl": "https://www.amazon.com/dp/B0GPX2KVX2",
       "dealUrl": "https://www.dealnews.com/Redragon-K745-HE-Wired-Hall-Effect-Magnetic-Rapid-Trigger-Gaming-Keyboard-for-47-free-shipping/22545875.html?iref=rss-c70",
       "couponSearchUrl": "https://www.amazon.com/s?k=Redragon%20K745%20HE%20Wired%20Hall-Effect%20Magnetic%20Rapid%20Trigger%20Gaming%20coupon",
-      "image": "https://d.dlnws.com/64599/1798488507-product-trimmed.jpg?h=130&w=250",
+      "image": "https://static.slickdealscdn.com/attachment/6/2/0/0/0/9/300x300/23106915.thumb",
       "coupon": {
         "hasCoupon": false,
         "type": "none",
@@ -4290,9 +4290,10 @@
       "prime": false,
       "wireless": false,
       "rgb": false,
-      "snippet": "At Amazon, this Redragon K745 HE gaming keyboard is $23 off the regular price. The current price is also $20 below its 90-day average. Its magnetic Hall-effect switches h",
-      "publishedAt": "2026-12-28T20:08:34.000Z",
+      "snippet": "Redragon via Amazon has Redragon K745 HE Wired Hall-Effect Magnetic Rapid Trigger Gaming Keyboard for $47.02 https://www.amazon.com/dp/B0GPX2KVX2? Redragon via Amazon has",
+      "publishedAt": "2026-12-29T00:41:32.000Z",
       "sources": [
+        "Slickdeals",
         "DealNews"
       ],
       "curatorPick": false
@@ -7039,45 +7040,6 @@
       "curatorPick": false
     },
     {
-      "id": "amz-B0DGZLHN8G",
-      "asin": "B0DGZLHN8G",
-      "hasDirectAsin": true,
-      "title": "SteelSeries Apex Pro TKL Gen 3 Gaming Keyboard - Black/White",
-      "brand": "SteelSeries",
-      "isKnownBrand": true,
-      "category": "teclados",
-      "categoryLabel": "Teclados",
-      "platforms": [
-        "pc"
-      ],
-      "price": 149.99,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0DGZLHN8G",
-      "dealUrl": "https://slickdeals.net/f/20515209-149-99-steelseries-apex-pro-tkl-gen-3-gaming-keyboard-black-white-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=SteelSeries%20Apex%20Pro%20TKL%20Gen%203%20Gaming%20Keyboard%20-%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/2/9/8/1/5/7/1/1/300x300/22889256.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": false,
-      "prime": false,
-      "wireless": false,
-      "rgb": true,
-      "snippet": "Amazon.com has SteelSeries Apex Pro TKL Gen 3 Gaming Keyboard - Black | OmniPoint 3.0 Analog Magnetic Switches, Rapid Trigger, Rapid Tap/SOCD, Protection Mode, OLED, RGB,",
-      "publishedAt": "2026-12-11T13:37:30.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "amz-B0BXHL5DMD",
       "asin": "B0BXHL5DMD",
       "hasDirectAsin": true,
@@ -7312,45 +7274,6 @@
       "curatorPick": false
     },
     {
-      "id": "dealnews-1elxibu",
-      "asin": null,
-      "hasDirectAsin": false,
-      "title": "Samsung Odyssey G5 G50F 27\" QHD Monitor",
-      "brand": "Samsung",
-      "isKnownBrand": true,
-      "category": "monitores",
-      "categoryLabel": "Monitores",
-      "platforms": [
-        "pc"
-      ],
-      "price": 160,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/s?k=Samsung%20Odyssey%20G5%20G50F%2027%22%20QHD%20Monitor&s=price-asc-rank",
-      "dealUrl": "https://www.dealnews.com/products/Samsung/Samsung-Odyssey-G5-G50-F-27-QHD-Monitor/576720.html?iref=rss-c75",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Samsung%20Odyssey%20G5%20G50F%2027%22%20QHD%20Monitor%20coupon",
-      "image": "https://d.dlnws.com/64599/1798316368-71leikg2hul.jpg?h=250&w=250",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": false,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "At Amazon, this Samsung Odyssey G5 monitor is $160, down from the $280 regular price. That matches its all-time low on Amazon. The 27\" QHD IPS panel runs at 180Hz with a ",
-      "publishedAt": "2026-12-26T20:19:51.000Z",
-      "sources": [
-        "DealNews"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "dealnews-1y4lz90",
       "asin": null,
       "hasDirectAsin": false,
@@ -7542,45 +7465,6 @@
       "publishedAt": "2026-12-28T08:26:14.000Z",
       "sources": [
         "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "dealnews-1ve8mdo",
-      "asin": null,
-      "hasDirectAsin": false,
-      "title": "Samsung ViewFinity S50GC 34\" Ultra-WQHD Monitor",
-      "brand": "Samsung",
-      "isKnownBrand": true,
-      "category": "monitores",
-      "categoryLabel": "Monitores",
-      "platforms": [
-        "pc"
-      ],
-      "price": 190,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/s?k=Samsung%20ViewFinity%20S50GC%2034%22%20Ultra-WQHD%20Monitor&s=price-asc-rank",
-      "dealUrl": "https://www.dealnews.com/products/Samsung/Samsung-View-Finity-S50-GC-34-Ultra-WQHD-Monitor/576645.html?iref=rss-c75",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Samsung%20ViewFinity%20S50GC%2034%22%20Ultra-WQHD%20Monitor%20coupon",
-      "image": "https://d.dlnws.com/64599/1798295922-product-trimmed.jpg?h=164&w=250",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": false,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "This Samsung ViewFinity S50GC monitor is $140 off at Amazon. The price matches its all-time low on Amazon, according to Keepa. The 34\" screen has a 3440 x 1440 resolution",
-      "publishedAt": "2026-12-26T14:38:47.000Z",
-      "sources": [
-        "DealNews"
       ],
       "curatorPick": false
     },
