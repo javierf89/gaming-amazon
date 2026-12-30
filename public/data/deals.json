@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-30T03:16:43.212Z",
-  "totalDeals": 230,
+  "updatedAt": "2026-12-30T11:36:44.281Z",
+  "totalDeals": 229,
   "couponDeals": 10,
-  "directAsinDeals": 196,
+  "directAsinDeals": 195,
   "cheapestPrice": 4.99,
   "stats": {
     "minPrice": 4.99,
@@ -17,10 +17,10 @@
       "componentes": 10,
       "pc_laptops": 1,
       "streaming": 15,
-      "sillas": 18
+      "sillas": 17
     },
     "byPlatform": {
-      "pc": 179,
+      "pc": 178,
       "ps": 26,
       "xbox": 17,
       "switch": 29,
@@ -28,15 +28,15 @@
       "vr": 0
     },
     "byBrand": {
-      "Logitech": 7,
+      "Logitech": 6,
       "Nintendo": 20,
       "Redragon": 16,
       "Razer": 12,
       "Otra marca": 19,
       "Logitech G": 26,
       "Corsair": 13,
-      "Turtle Beach": 18,
       "PlayStation": 19,
+      "Turtle Beach": 18,
       "MSI": 3,
       "Xbox": 7,
       "GameSir": 1,
@@ -46,9 +46,8 @@
       "ASUS ROG / TUF": 6,
       "Keychron": 7,
       "Elgato": 9,
-      "AMD": 1,
       "Gigabyte / AORUS": 1,
-      "Samsung": 10,
+      "Samsung": 11,
       "Alienware / Dell": 2,
       "SteelSeries": 4,
       "GTPLAYER": 1,
@@ -70,7 +69,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 1002
+      "ms": 930
     },
     {
       "id": "sd_keyboard",
@@ -79,7 +78,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 898
+      "ms": 830
     },
     {
       "id": "sd_mech_kb",
@@ -88,7 +87,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 7,
-      "ms": 947
+      "ms": 851
     },
     {
       "id": "sd_headset",
@@ -97,7 +96,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 902
+      "ms": 886
     },
     {
       "id": "sd_monitor",
@@ -106,7 +105,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 1133
+      "ms": 1003
     },
     {
       "id": "sd_oled",
@@ -115,7 +114,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 1109
+      "ms": 1103
     },
     {
       "id": "sd_controller",
@@ -124,7 +123,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 965
+      "ms": 1093
     },
     {
       "id": "sd_ps5",
@@ -132,8 +131,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 13,
-      "ms": 1036
+      "itemsKept": 12,
+      "ms": 979
     },
     {
       "id": "sd_switch",
@@ -142,7 +141,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 796
+      "ms": 766
     },
     {
       "id": "sd_xbox",
@@ -151,7 +150,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 9,
-      "ms": 783
+      "ms": 744
     },
     {
       "id": "sd_chair",
@@ -160,7 +159,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 4,
-      "ms": 880
+      "ms": 642
     },
     {
       "id": "sd_ssd",
@@ -169,7 +168,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 2,
-      "ms": 928
+      "ms": 1085
     },
     {
       "id": "sd_razer",
@@ -178,7 +177,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 709
+      "ms": 884
     },
     {
       "id": "sd_logitech_g",
@@ -187,7 +186,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 22,
-      "ms": 661
+      "ms": 673
     },
     {
       "id": "sd_corsair",
@@ -196,7 +195,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 871
+      "ms": 893
     },
     {
       "id": "sd_asus_rog",
@@ -205,7 +204,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 7,
-      "ms": 876
+      "ms": 838
     },
     {
       "id": "sd_steelseries",
@@ -214,7 +213,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 5,
-      "ms": 791
+      "ms": 699
     },
     {
       "id": "sd_hyperx",
@@ -223,7 +222,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 5,
-      "ms": 659
+      "ms": 627
     },
     {
       "id": "sd_8bitdo",
@@ -232,7 +231,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 937
+      "ms": 1037
     },
     {
       "id": "sd_turtle_beach",
@@ -241,7 +240,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 21,
-      "ms": 616
+      "ms": 865
     },
     {
       "id": "sd_redragon",
@@ -250,7 +249,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 19,
-      "ms": 535
+      "ms": 557
     },
     {
       "id": "sd_keychron",
@@ -259,7 +258,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 7,
-      "ms": 714
+      "ms": 785
     },
     {
       "id": "sd_elgato",
@@ -268,7 +267,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 493
+      "ms": 571
     },
     {
       "id": "sd_coupons",
@@ -276,8 +275,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 19,
-      "ms": 1088
+      "itemsKept": 18,
+      "ms": 859
     },
     {
       "id": "dn_videogames",
@@ -286,7 +285,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 17,
-      "ms": 961
+      "ms": 328
     },
     {
       "id": "dn_monitors",
@@ -295,7 +294,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 10,
-      "ms": 258
+      "ms": 370
     },
     {
       "id": "dn_input",
@@ -304,7 +303,7 @@
       "status": 200,
       "itemsParsed": 21,
       "itemsKept": 13,
-      "ms": 522
+      "ms": 263
     }
   ],
   "deals": [
@@ -504,45 +503,6 @@
       "curatorPick": false
     },
     {
-      "id": "dealnews-1la3d8c",
-      "asin": null,
-      "hasDirectAsin": false,
-      "title": "Logitech Studio Series Anti-Slip Mouse Pad",
-      "brand": "Logitech",
-      "isKnownBrand": true,
-      "category": "sillas",
-      "categoryLabel": "Sillas y Setup",
-      "platforms": [
-        "pc"
-      ],
-      "price": 7.99,
-      "originalPrice": 9.99,
-      "discountPct": 20,
-      "savingsUsd": 2,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/s?k=Logitech%20Studio%20Series%20Anti-Slip%20Mouse%20Pad&s=price-asc-rank",
-      "dealUrl": "https://www.dealnews.com/products/Logitech/Logitech-Studio-Series-Anti-Slip-Mouse-Pad/576936.html?iref=rss-c70",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Logitech%20Studio%20Series%20Anti-Slip%20Mouse%20Pad%20coupon",
-      "image": "https://d.dlnws.com/64599/1798383373-81wqsjtppyl.jpg?h=250&w=250",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": true,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "This Logitech Studio Series mouse pad is 20% off the regular price at Amazon. The current price is $1 below its 90-day average. The cloth surface is spill-repellent, and ",
-      "publishedAt": "2026-12-27T14:56:25.000Z",
-      "sources": [
-        "DealNews"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "dealnews-1fv9xy2",
       "asin": null,
       "hasDirectAsin": false,
@@ -695,6 +655,45 @@
       "publishedAt": "2026-12-01T08:59:23.000Z",
       "sources": [
         "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "dealnews-1kil2c6",
+      "asin": null,
+      "hasDirectAsin": false,
+      "title": "Resident Evil 2 for PlayStation 5",
+      "brand": "PlayStation",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "ps"
+      ],
+      "price": 13,
+      "originalPrice": 30.23,
+      "discountPct": 57,
+      "savingsUsd": 17.23,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/s?k=Resident%20Evil%202%20for%20PlayStation%205&s=price-asc-rank",
+      "dealUrl": "https://www.dealnews.com/Resident-Evil-2-for-Play-Station-5-for-13-free-shipping-w-Prime/22462361.html?iref=rss-c191",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Resident%20Evil%202%20for%20PlayStation%205%20coupon",
+      "image": "https://d.dlnws.com/64599/1796307831-81w7dlvxvdl.jpg?h=250&w=216",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "At Amazon, Resident Evil 2 for PlayStation 5 is 57% off. The PS5 version adds a higher frame rate, ray tracing, and DualSense haptic feedback. Shipping is free for Prime ",
+      "publishedAt": "2026-12-03T14:23:57.000Z",
+      "sources": [
+        "DealNews"
       ],
       "curatorPick": false
     },
@@ -1875,7 +1874,7 @@
       "id": "amz-B0CMC3C3Z9",
       "asin": "B0CMC3C3Z9",
       "hasDirectAsin": true,
-      "title": "Silent Hill 2 for PS5",
+      "title": "Silent Hill 2 (PS5)",
       "brand": "PlayStation",
       "isKnownBrand": true,
       "category": "consolas",
@@ -1884,9 +1883,9 @@
         "ps"
       ],
       "price": 20,
-      "originalPrice": 30,
-      "discountPct": 33,
-      "savingsUsd": 10,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
       "currency": "USD",
       "amazonUrl": "https://www.amazon.com/dp/B0CMC3C3Z9",
       "dealUrl": "https://slickdeals.net/f/20587311-silent-hill-2-ps5-20-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -1904,47 +1903,7 @@
       "wireless": false,
       "rgb": false,
       "snippet": "Amazon [amazon.com] has *Silent Hill 2* (PS5) for *$19.93*. *Shipping is free* with Prime or on $35+ Amazon [ amazon.com ] has Silent Hill 2 (PS5) for $19.93 . Shipping i",
-      "publishedAt": "2026-12-27T14:11:41.000Z",
-      "sources": [
-        "Slickdeals",
-        "DealNews"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "amz-B0FSGGYHFL",
-      "asin": "B0FSGGYHFL",
-      "hasDirectAsin": true,
-      "title": "Yakuza Kiwami 3 & Dark Ties (PS5)",
-      "brand": "PlayStation",
-      "isKnownBrand": true,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "ps"
-      ],
-      "price": 20,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0FSGGYHFL",
-      "dealUrl": "https://slickdeals.net/f/20587281-yakuza-kiwami-3-dark-ties-ps5-20-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Yakuza%20Kiwami%203%20%26%20Dark%20Ties%20(PS5)%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/1/4/1/3/2/6/0/300x300/23072604.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": true,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Amazon [amazon.com] has *Yakuza Kiwami 3 & Dark Ties* (PS5) for *$19.99*. *Shipping is free* with Prime or on $35+ Amazon [ amazon.com ] has Yakuza Kiwami 3 & Dark Ties (",
-      "publishedAt": "2026-12-25T13:16:31.000Z",
+      "publishedAt": "2026-12-25T13:29:39.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -1986,6 +1945,45 @@
       "publishedAt": "2026-12-18T15:12:07.000Z",
       "sources": [
         "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "dealnews-srui9s",
+      "asin": null,
+      "hasDirectAsin": false,
+      "title": "Just Dance Decades of Hits Limited Edition for Nintendo Switch",
+      "brand": "Nintendo",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "switch"
+      ],
+      "price": 20,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/s?k=Just%20Dance%20Decades%20of%20Hits%20Limited%20Edition%20for%20Nintendo&s=price-asc-rank",
+      "dealUrl": "https://www.dealnews.com/products/Ubisoft/Just-Dance-Decades-of-Hits-Limited-Edition-for-Nintendo-Switch/524411.html?iref=rss-c191",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Just%20Dance%20Decades%20of%20Hits%20Limited%20Edition%20for%20Nintendo%20coupon",
+      "image": "https://d.dlnws.com/64599/1796724400-81fxluexpbl.jpg?h=250&w=154",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "At Amazon, get Just Dance Decades of Hits Limited Edition for Nintendo Switch for $20. It's the best price we could find by $3. Shipping is free for Prime members. Buy No",
+      "publishedAt": "2026-12-08T10:06:46.000Z",
+      "sources": [
+        "DealNews"
       ],
       "curatorPick": false
     },
@@ -4757,14 +4755,15 @@
         "label": null,
         "instructions": null
       },
-      "freeShipping": false,
+      "freeShipping": true,
       "prime": false,
       "wireless": true,
       "rgb": true,
       "snippet": "Logitech G703 LIGHTSPEED Wireless Gaming Mouse, Hero 25K Sensor - Black | Lightweight gaming mouse, PowerPlay compatible, Lightsync RGB, 95G + 10G optional, 100-25,600 DP",
       "publishedAt": "2026-12-17T23:55:03.000Z",
       "sources": [
-        "Slickdeals"
+        "Slickdeals",
+        "DealNews"
       ],
       "curatorPick": false
     },
@@ -5158,45 +5157,6 @@
       "publishedAt": "2026-12-07T10:04:08.000Z",
       "sources": [
         "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "dealnews-dtgxrg",
-      "asin": null,
-      "hasDirectAsin": false,
-      "title": "The Legend of Zelda: Ocarina of Time for Nintendo Switch 2",
-      "brand": "Nintendo",
-      "isKnownBrand": true,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "switch"
-      ],
-      "price": 60,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/s?k=The%20Legend%20of%20Zelda%3A%20Ocarina%20of%20Time%20for%20Nintendo&s=price-asc-rank",
-      "dealUrl": "https://www.dealnews.com/The-Legend-of-Zelda-Ocarina-of-Time-for-Nintendo-Switch-2-for-60-free-shipping/22542832.html?iref=rss-c191",
-      "couponSearchUrl": "https://www.amazon.com/s?k=The%20Legend%20of%20Zelda%3A%20Ocarina%20of%20Time%20for%20Nintendo%20coupon",
-      "image": "https://d.dlnws.com/64599/1798408797-91-ftpg_jvl.jpg?h=250&w=250",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": false,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "The Legend of Zelda: Ocarina of Time for Nintendo Switch 2 is $10 off at Amazon. That price is $5 below its 90-day average. This version adds voiced cutscenes, expanded d",
-      "publishedAt": "2026-12-27T22:00:03.000Z",
-      "sources": [
-        "DealNews"
       ],
       "curatorPick": false
     },
@@ -5821,45 +5781,6 @@
       "rgb": false,
       "snippet": "Leopard Gaming Chair, High Back PU Leather Office Chair, Adjustable Video Gaming Chairs, Swivel Racing Chair with Adjustable Armrest, various colors, from [amazon.com] $8",
       "publishedAt": "2026-12-04T23:55:13.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "amz-B0CHHSFMRL",
-      "asin": "B0CHHSFMRL",
-      "hasDirectAsin": true,
-      "title": "Sceptre 27-inch Prime Gaming Monitor 100Hz 1ms DisplayPort HDMI x2 100% sRGB AMD FreeSync Build-in Speakers (E275W-FW100T Series)",
-      "brand": "AMD",
-      "isKnownBrand": true,
-      "category": "monitores",
-      "categoryLabel": "Monitores",
-      "platforms": [
-        "pc"
-      ],
-      "price": 84.97,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0CHHSFMRL",
-      "dealUrl": "https://slickdeals.net/f/20571126-sceptre-27-inch-prime-gaming-monitor-100hz-1ms-displayport-hdmi-x2-100-srgb-amd-freesync-build-in-speakers-e275w-fw100t-series-84-97?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Sceptre%2027-inch%20Prime%20Gaming%20Monitor%20100Hz%201ms%20DisplayPort%20HDMI%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/6/2/0/0/0/9/300x300/23030070.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": false,
-      "prime": true,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Amazon has Sceptre 27-inch Prime Gaming Monitor 100Hz 1ms DisplayPort HDMI x2 100% sRGB AMD FreeSync Build-in Speakers, Eye Care Frameless Machine Black 2025 (E275W-FW100",
-      "publishedAt": "2026-12-22T01:52:53.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -8878,6 +8799,84 @@
       "curatorPick": false
     },
     {
+      "id": "amz-B0DSGJRKCR",
+      "asin": "B0DSGJRKCR",
+      "hasDirectAsin": true,
+      "title": "Samsung 49\" Odyssey OLED G9 (G91SD) Dual QHD 144Hz QD-OLED Curved Gaming Monitor",
+      "brand": "Samsung",
+      "isKnownBrand": true,
+      "category": "monitores",
+      "categoryLabel": "Monitores",
+      "platforms": [
+        "pc"
+      ],
+      "price": 745.99,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0DSGJRKCR",
+      "dealUrl": "https://slickdeals.net/f/20607399-samsung-49-odyssey-oled-g9-g91sd-dual-qhd-144hz-qd-oled-curved-gaming-monitor-745-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Samsung%2049%22%20Odyssey%20OLED%20G9%20(G91SD)%20Dual%20QHD%20144Hz%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/23124795.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": false,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Amazon [amazon.com] has *Samsung 49\" Odyssey OLED G9 (G91SD) Dual QHD 144Hz QD-OLED Curved Gaming Monitor* for *$745.99*. *Shipping is free* w/ Prime or on $35+ orders. T",
+      "publishedAt": "2026-12-30T11:18:43.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "dealnews-12bkebs",
+      "asin": null,
+      "hasDirectAsin": false,
+      "title": "Samsung Odyssey OLED G9 G91SD 49\" Dual QHD Curved Gaming Monitor",
+      "brand": "Samsung",
+      "isKnownBrand": true,
+      "category": "monitores",
+      "categoryLabel": "Monitores",
+      "platforms": [
+        "pc"
+      ],
+      "price": 769.26,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/s?k=Samsung%20Odyssey%20OLED%20G9%20G91SD%2049%22%20Dual%20QHD%20Curved&s=price-asc-rank",
+      "dealUrl": "https://www.dealnews.com/products/Samsung/Samsung-Odyssey-OLED-G9-G91-SD-49-Dual-QHD-Curved-Gaming-Monitor/576942.html?iref=rss-c75",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Samsung%20Odyssey%20OLED%20G9%20G91SD%2049%22%20Dual%20QHD%20Curved%20coupon",
+      "image": "https://d.dlnws.com/64599/1798384445-product-trimmed.jpg?h=139&w=250",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": false,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Update: The price has dropped to $769.26 since this was originally published. Samsung's 49\" Odyssey OLED G9 gaming monitor is $500 off at Amazon. That puts it $122 below ",
+      "publishedAt": "2026-12-27T15:14:10.000Z",
+      "sources": [
+        "DealNews"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "amz-B0FP14VRGS",
       "asin": "B0FP14VRGS",
       "hasDirectAsin": true,
@@ -8991,45 +8990,6 @@
       "publishedAt": "2026-12-16T14:27:49.000Z",
       "sources": [
         "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "dealnews-12bkebs",
-      "asin": null,
-      "hasDirectAsin": false,
-      "title": "Samsung Odyssey OLED G9 G91SD 49\" Dual QHD Curved Gaming Monitor",
-      "brand": "Samsung",
-      "isKnownBrand": true,
-      "category": "monitores",
-      "categoryLabel": "Monitores",
-      "platforms": [
-        "pc"
-      ],
-      "price": 800,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/s?k=Samsung%20Odyssey%20OLED%20G9%20G91SD%2049%22%20Dual%20QHD%20Curved&s=price-asc-rank",
-      "dealUrl": "https://www.dealnews.com/products/Samsung/Samsung-Odyssey-OLED-G9-G91-SD-49-Dual-QHD-Curved-Gaming-Monitor/576942.html?iref=rss-c75",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Samsung%20Odyssey%20OLED%20G9%20G91SD%2049%22%20Dual%20QHD%20Curved%20coupon",
-      "image": "https://d.dlnws.com/64599/1798384445-product-trimmed.jpg?h=139&w=250",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": false,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Samsung's 49\" Odyssey OLED G9 gaming monitor is $500 off at Amazon. That puts it $122 below its 90-day average price. The curved QD-OLED screen has a 5120 x 1440 resoluti",
-      "publishedAt": "2026-12-27T15:14:10.000Z",
-      "sources": [
-        "DealNews"
       ],
       "curatorPick": false
     },
