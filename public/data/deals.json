@@ -1,28 +1,28 @@
 {
-  "updatedAt": "2026-12-30T11:36:44.281Z",
-  "totalDeals": 229,
+  "updatedAt": "2026-12-30T19:08:02.181Z",
+  "totalDeals": 231,
   "couponDeals": 10,
-  "directAsinDeals": 195,
+  "directAsinDeals": 196,
   "cheapestPrice": 4.99,
   "stats": {
     "minPrice": 4.99,
     "maxPrice": 999,
     "byCategory": {
-      "ratones": 25,
+      "ratones": 26,
       "teclados": 33,
       "audifonos": 16,
       "monitores": 32,
-      "mandos": 36,
-      "consolas": 44,
+      "mandos": 35,
+      "consolas": 45,
       "componentes": 10,
       "pc_laptops": 1,
-      "streaming": 15,
+      "streaming": 16,
       "sillas": 17
     },
     "byPlatform": {
-      "pc": 178,
+      "pc": 179,
       "ps": 26,
-      "xbox": 17,
+      "xbox": 18,
       "switch": 29,
       "handheld": 1,
       "vr": 0
@@ -33,15 +33,14 @@
       "Redragon": 16,
       "Razer": 12,
       "Otra marca": 19,
-      "Logitech G": 26,
+      "Logitech G": 27,
       "Corsair": 13,
-      "PlayStation": 19,
       "Turtle Beach": 18,
-      "MSI": 3,
-      "Xbox": 7,
-      "GameSir": 1,
+      "PlayStation": 19,
+      "MSI": 4,
+      "Xbox": 8,
       "8BitDo": 12,
-      "HyperX": 4,
+      "HyperX": 5,
       "Glorious": 1,
       "ASUS ROG / TUF": 6,
       "Keychron": 7,
@@ -56,7 +55,7 @@
       "RESPAWN": 1,
       "AOC": 2,
       "LG UltraGear": 4,
-      "Acer": 2
+      "Acer": 1
     },
     "couponCodeCount": 3,
     "couponClipCount": 7
@@ -68,8 +67,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 15,
-      "ms": 930
+      "itemsKept": 14,
+      "ms": 1311
     },
     {
       "id": "sd_keyboard",
@@ -78,7 +77,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 830
+      "ms": 818
     },
     {
       "id": "sd_mech_kb",
@@ -87,7 +86,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 7,
-      "ms": 851
+      "ms": 866
     },
     {
       "id": "sd_headset",
@@ -96,7 +95,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 886
+      "ms": 873
     },
     {
       "id": "sd_monitor",
@@ -105,7 +104,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 1003
+      "ms": 994
     },
     {
       "id": "sd_oled",
@@ -114,7 +113,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 1103
+      "ms": 1326
     },
     {
       "id": "sd_controller",
@@ -122,8 +121,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 11,
-      "ms": 1093
+      "itemsKept": 9,
+      "ms": 948
     },
     {
       "id": "sd_ps5",
@@ -132,7 +131,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 12,
-      "ms": 979
+      "ms": 821
     },
     {
       "id": "sd_switch",
@@ -141,7 +140,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 766
+      "ms": 1049
     },
     {
       "id": "sd_xbox",
@@ -150,7 +149,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 9,
-      "ms": 744
+      "ms": 890
     },
     {
       "id": "sd_chair",
@@ -159,7 +158,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 4,
-      "ms": 642
+      "ms": 817
     },
     {
       "id": "sd_ssd",
@@ -167,8 +166,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 2,
-      "ms": 1085
+      "itemsKept": 1,
+      "ms": 962
     },
     {
       "id": "sd_razer",
@@ -177,7 +176,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 884
+      "ms": 1042
     },
     {
       "id": "sd_logitech_g",
@@ -186,7 +185,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 22,
-      "ms": 673
+      "ms": 975
     },
     {
       "id": "sd_corsair",
@@ -195,7 +194,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 893
+      "ms": 936
     },
     {
       "id": "sd_asus_rog",
@@ -204,7 +203,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 7,
-      "ms": 838
+      "ms": 849
     },
     {
       "id": "sd_steelseries",
@@ -213,7 +212,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 5,
-      "ms": 699
+      "ms": 729
     },
     {
       "id": "sd_hyperx",
@@ -221,8 +220,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 5,
-      "ms": 627
+      "itemsKept": 6,
+      "ms": 726
     },
     {
       "id": "sd_8bitdo",
@@ -231,7 +230,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 1037
+      "ms": 956
     },
     {
       "id": "sd_turtle_beach",
@@ -240,7 +239,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 21,
-      "ms": 865
+      "ms": 738
     },
     {
       "id": "sd_redragon",
@@ -249,7 +248,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 19,
-      "ms": 557
+      "ms": 627
     },
     {
       "id": "sd_keychron",
@@ -258,7 +257,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 7,
-      "ms": 785
+      "ms": 546
     },
     {
       "id": "sd_elgato",
@@ -267,7 +266,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 571
+      "ms": 630
     },
     {
       "id": "sd_coupons",
@@ -275,8 +274,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 18,
-      "ms": 859
+      "itemsKept": 16,
+      "ms": 1006
     },
     {
       "id": "dn_videogames",
@@ -285,7 +284,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 17,
-      "ms": 328
+      "ms": 699
     },
     {
       "id": "dn_monitors",
@@ -294,7 +293,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 10,
-      "ms": 370
+      "ms": 320
     },
     {
       "id": "dn_input",
@@ -303,7 +302,7 @@
       "status": 200,
       "itemsParsed": 21,
       "itemsKept": 13,
-      "ms": 263
+      "ms": 124
     }
   ],
   "deals": [
@@ -659,45 +658,6 @@
       "curatorPick": false
     },
     {
-      "id": "dealnews-1kil2c6",
-      "asin": null,
-      "hasDirectAsin": false,
-      "title": "Resident Evil 2 for PlayStation 5",
-      "brand": "PlayStation",
-      "isKnownBrand": true,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "ps"
-      ],
-      "price": 13,
-      "originalPrice": 30.23,
-      "discountPct": 57,
-      "savingsUsd": 17.23,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/s?k=Resident%20Evil%202%20for%20PlayStation%205&s=price-asc-rank",
-      "dealUrl": "https://www.dealnews.com/Resident-Evil-2-for-Play-Station-5-for-13-free-shipping-w-Prime/22462361.html?iref=rss-c191",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Resident%20Evil%202%20for%20PlayStation%205%20coupon",
-      "image": "https://d.dlnws.com/64599/1796307831-81w7dlvxvdl.jpg?h=250&w=216",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": true,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "At Amazon, Resident Evil 2 for PlayStation 5 is 57% off. The PS5 version adds a higher frame rate, ray tracing, and DualSense haptic feedback. Shipping is free for Prime ",
-      "publishedAt": "2026-12-03T14:23:57.000Z",
-      "sources": [
-        "DealNews"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "amz-B094Q1GJSD",
       "asin": "B094Q1GJSD",
       "hasDirectAsin": true,
@@ -810,6 +770,45 @@
       "rgb": false,
       "snippet": "Amazon [amazon.com] has *Ubisoft The Rogue Prince of Persia (Standard Edition, Nintendo Switch)* on sale for $21.91 - $6.96 off when you 'clip' the coupon [amazon.com] on",
       "publishedAt": "2026-12-27T11:10:17.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "amz-B0DPLL3428",
+      "asin": "B0DPLL3428",
+      "hasDirectAsin": true,
+      "title": "Shadow Labyrinth (PlayStation 5)",
+      "brand": "PlayStation",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "ps"
+      ],
+      "price": 14.95,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0DPLL3428",
+      "dealUrl": "https://slickdeals.net/f/20609010-14-95-shadow-labyrinth-playstation-5-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Shadow%20Labyrinth%20(PlayStation%205)%20at%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/1/1/7/1/5/2/7/300x300/23128971.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": false,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "My Games Direct via Amazon [amazon.com] has *Shadow Labyrinth *(PlayStation 5) for *$14.95*. *Shipping is free* with Prime or on $35+ orders. amazon.com/dp/B0DPLL3428 [am",
+      "publishedAt": "2026-12-30T18:55:46.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -1161,45 +1160,6 @@
       "rgb": false,
       "snippet": "Amazon [amazon.com] has *Loop8: Summer of Gods Celestial Edition *(Xbox One) for $29.05 - $13.07 when you 'clip' the coupon on product page = *$15.98*. *Shipping is free*",
       "publishedAt": "2026-12-28T12:41:27.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "amz-B0F489G115",
-      "asin": "B0F489G115",
-      "hasDirectAsin": true,
-      "title": "GameSir Tegenaria Lite Wired Game Controller For Switch, Android, iOS, PC (White)",
-      "brand": "GameSir",
-      "isKnownBrand": true,
-      "category": "mandos",
-      "categoryLabel": "Mandos / Controles",
-      "platforms": [
-        "pc"
-      ],
-      "price": 15.99,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0F489G115",
-      "dealUrl": "https://slickdeals.net/f/20598195-15-99-gamesir-tegenaria-lite-wired-game-controller-for-switch-android-ios-pc-white-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=GameSir%20Tegenaria%20Lite%20Wired%20Game%20Controller%20For%20Switch%2C%20Android%2C%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/1/1/7/1/5/2/7/300x300/23097945.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": false,
-      "prime": true,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "GameSir Official Store US via Amazon [amazon.com] has *GameSir Tegenaria Lite Wired Game Controller For Switch, Android, iOS, PC *(White) for *$15.99*. *Shipping is free*",
-      "publishedAt": "2026-12-28T08:55:42.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -1812,7 +1772,7 @@
       "amazonUrl": "https://www.amazon.com/dp/B0BB13V163",
       "dealUrl": "https://slickdeals.net/f/20603841-20-amazon-sonic-frontiers-nintendo-switch?utm_source=rss&utm_content=def&utm_medium=RSS2",
       "couponSearchUrl": "https://www.amazon.com/s?k=Sonic%20Frontiers%20-%20Nintendo%20Switch%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/1/2/8/0/9/4/300x300/23113176.thumb",
+      "image": "https://static.slickdealscdn.com/attachment/1/3/2/7/8/1/1/300x300/23126913.thumb",
       "coupon": {
         "hasCoupon": false,
         "type": "none",
@@ -2060,6 +2020,45 @@
       "rgb": true,
       "snippet": "Redragon Shop via Amazon [amazon.com] has *Redragon M810 Pro Max Wireless RGB Gaming Mouse w/ 12000 DPI & 8 Programmable Buttons* on sale for *$22.78*. Shipping is free w",
       "publishedAt": "2026-11-19T08:01:18.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "amz-B0FKK9RPV6",
+      "asin": "B0FKK9RPV6",
+      "hasDirectAsin": true,
+      "title": "Borderlands 4 | Standard Edition | XBOX Series X|S Digital Code",
+      "brand": "Xbox",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "xbox"
+      ],
+      "price": 23.1,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0FKK9RPV6",
+      "dealUrl": "https://slickdeals.net/f/20607636-23-10-borderlands-4-standard-edition-xbox-series-x-s-digital-code-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Borderlands%204%20Standard%20Edition%20XBOX%20Series%20X%20S%20Digital%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/1/1/7/1/5/2/7/300x300/23125179.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": false,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Amazon.com Services LLC via Amazon [amazon.com] has *Borderlands 4 | Standard Edition | XBOX Series X|S Digital Code* for *$23.10*. *Shipping is free* with Prime or on $3",
+      "publishedAt": "2026-12-30T13:02:59.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -2456,10 +2455,10 @@
       "curatorPick": false
     },
     {
-      "id": "amz-B0G88JLN1K",
-      "asin": "B0G88JLN1K",
-      "hasDirectAsin": true,
-      "title": "Mega Man Star Force Legacy Collection (Nintendo Switch)",
+      "id": "slickdeals-cwl6ia",
+      "asin": null,
+      "hasDirectAsin": false,
+      "title": "Marvel Cosmic Invasion for Nintendo Switch",
       "brand": "Nintendo",
       "isKnownBrand": true,
       "category": "consolas",
@@ -2472,10 +2471,10 @@
       "discountPct": null,
       "savingsUsd": 0,
       "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0G88JLN1K",
-      "dealUrl": "https://slickdeals.net/f/20587341-mega-man-star-force-legacy-collection-nintendo-switch-25-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Mega%20Man%20Star%20Force%20Legacy%20Collection%20(Nintendo%20Switch)%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/1/4/1/3/2/6/0/300x300/23072754.thumb",
+      "amazonUrl": "https://www.amazon.com/s?k=Marvel%20Cosmic%20Invasion%20(Nintendo%20Switch)&s=price-asc-rank",
+      "dealUrl": "https://slickdeals.net/f/20607903-marvel-cosmic-invasion-nintendo-switch-25-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Marvel%20Cosmic%20Invasion%20(Nintendo%20Switch)%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/1/4/1/3/2/6/0/300x300/23125836.thumb",
       "coupon": {
         "hasCoupon": false,
         "type": "none",
@@ -2487,10 +2486,11 @@
       "prime": true,
       "wireless": false,
       "rgb": false,
-      "snippet": "Amazon [amazon.com] has *Mega Man Star Force Legacy Collection* (Nintendo Switch) for *$24.99*. *Shipping is free* with Prime or on $35+ Amazon [ amazon.com ] has Mega Ma",
-      "publishedAt": "2026-12-25T13:36:20.000Z",
+      "snippet": "Amazon [amazon.com] has *Marvel Cosmic Invasion* (Nintendo Switch) for *$24.99*. *Shipping is free* with Prime or on $35+ Amazon [ amazon.com ] has Marvel Cosmic Invasion",
+      "publishedAt": "2026-12-30T16:42:21.000Z",
       "sources": [
-        "Slickdeals"
+        "Slickdeals",
+        "DealNews"
       ],
       "curatorPick": false
     },
@@ -2684,6 +2684,45 @@
       "rgb": false,
       "snippet": "Amazon.com has Redragon K617 HE Wired Hall-Effect Rapid Trigger Magnetic Gaming Keyboard | 8K Polling Adjustable Actuation, 61 Keys Design for More Room to Aim, Swap-Read",
       "publishedAt": "2026-11-19T12:07:32.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "amz-B0FKVQ3PR3",
+      "asin": "B0FKVQ3PR3",
+      "hasDirectAsin": true,
+      "title": "SpongeBob SquarePants: Titans of the Tide (Nintendo Switch 2)",
+      "brand": "Nintendo",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "switch"
+      ],
+      "price": 28.11,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0FKVQ3PR3",
+      "dealUrl": "https://slickdeals.net/f/20607867-spongebob-squarepants-titans-of-the-tide-nintendo-switch-2-28-11-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=SpongeBob%20SquarePants%3A%20Titans%20of%20the%20Tide%20(Nintendo%20Switch%202)%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/1/4/1/3/2/6/0/300x300/23125749.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Amazon [amazon.com] has *SpongeBob SquarePants: Titans of the Tide *(Nintendo Switch 2) for *$28.11*. *Shipping is free* with Prime or on $35+ Amazon [ amazon.com ] has S",
+      "publishedAt": "2026-12-30T14:11:50.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -3037,45 +3076,6 @@
       "rgb": false,
       "snippet": "Free shipping with Prime https://www.amazon.com/gp/product...mid=&psc=1 Steelbook Edition is also on sale for $39.99 https://www.amazon.com/gp/product...mid=&psc=1 Free s",
       "publishedAt": "2026-12-27T16:51:44.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "amz-B0HFQBKPWL",
-      "asin": "B0HFQBKPWL",
-      "hasDirectAsin": true,
-      "title": "Hela: Harmony Edition (Nintendo Switch 2)",
-      "brand": "Nintendo",
-      "isKnownBrand": true,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "switch"
-      ],
-      "price": 29.99,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0HFQBKPWL",
-      "dealUrl": "https://slickdeals.net/f/20591166-hela-harmony-edition-nintendo-switch-2-29-99-free-s-h-w-prime-or-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Hela%3A%20Harmony%20Edition%20(Nintendo%20Switch%202)%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/2/9/8/1/5/7/1/1/300x300/23082213.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": true,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Amazon.com has Hela: Harmony Edition - Nintendo Switch 2 for $29.99 Shipping is free with Prime or on $35+ orders. https://www.amazon.com/dp/B0HFQBKPWL Amazon.com has Hel",
-      "publishedAt": "2026-12-26T14:01:29.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -4218,6 +4218,45 @@
       "curatorPick": false
     },
     {
+      "id": "amz-B07GBZ4Q68",
+      "asin": "B07GBZ4Q68",
+      "hasDirectAsin": true,
+      "title": "Logitech G502 Hero Wired Gaming Mouse, Hero 25K Sensor for PC/Mac -",
+      "brand": "Logitech G",
+      "isKnownBrand": true,
+      "category": "ratones",
+      "categoryLabel": "Mouses / Ratones",
+      "platforms": [
+        "pc"
+      ],
+      "price": 40,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B07GBZ4Q68",
+      "dealUrl": "https://slickdeals.net/f/20608446-logitech-g502-hero-wired-gaming-mouse-hero-25k-sensor-for-pc-mac-40?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Logitech%20G502%20Hero%20Wired%20Gaming%20Mouse%2C%20Hero%2025K%20Sensor%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/8/3/5/6/9/0/300x300/23127528.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": false,
+      "prime": false,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Logitech G502 Hero Wired Gaming Mouse, Hero 25K Sensor for PC/Mac - $40 Amazon: https://www.amazon.com/gp/product...X0DER&th=1 BestBuy: https://www.bestbuy.com/product/l.",
+      "publishedAt": "2026-12-30T16:23:06.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "amz-B0GY5M9P2W",
       "asin": "B0GY5M9P2W",
       "hasDirectAsin": true,
@@ -4728,46 +4767,6 @@
       "curatorPick": false
     },
     {
-      "id": "amz-B07NSSPV9S",
-      "asin": "B07NSSPV9S",
-      "hasDirectAsin": true,
-      "title": "Logitech G703 LIGHTSPEED Wireless Gaming Mouse, Hero 25K Sensor",
-      "brand": "Logitech G",
-      "isKnownBrand": true,
-      "category": "ratones",
-      "categoryLabel": "Mouses / Ratones",
-      "platforms": [
-        "pc"
-      ],
-      "price": 49.99,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B07NSSPV9S",
-      "dealUrl": "https://slickdeals.net/f/20551134-logitech-g703-lightspeed-wireless-gaming-mouse-hero-25k-sensor-49-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Logitech%20G703%20LIGHTSPEED%20Wireless%20Gaming%20Mouse%2C%20Hero%2025K%20Sensor%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/2/9/0/9/7/3/8/5/300x300/22980732.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": false,
-      "wireless": true,
-      "rgb": true,
-      "snippet": "Logitech G703 LIGHTSPEED Wireless Gaming Mouse, Hero 25K Sensor - Black | Lightweight gaming mouse, PowerPlay compatible, Lightsync RGB, 95G + 10G optional, 100-25,600 DP",
-      "publishedAt": "2026-12-17T23:55:03.000Z",
-      "sources": [
-        "Slickdeals",
-        "DealNews"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "amz-B0GZ5QXRXT",
       "asin": "B0GZ5QXRXT",
       "hasDirectAsin": true,
@@ -4841,6 +4840,45 @@
       "rgb": false,
       "snippet": "This 007 First Light Specialist Edition for PS5 is $20 off at Amazon. The $50 price matches its all-time low on Amazon. The Specialist Edition is sold only at Amazon. Shi",
       "publishedAt": "2026-12-25T22:29:05.000Z",
+      "sources": [
+        "DealNews"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "dealnews-13np6ak",
+      "asin": null,
+      "hasDirectAsin": false,
+      "title": "Logitech G703 Lightspeed Wireless Gaming Mouse",
+      "brand": "Logitech G",
+      "isKnownBrand": true,
+      "category": "ratones",
+      "categoryLabel": "Mouses / Ratones",
+      "platforms": [
+        "pc"
+      ],
+      "price": 50,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/s?k=Logitech%20G703%20Lightspeed%20Wireless%20Gaming%20Mouse&s=price-asc-rank",
+      "dealUrl": "https://www.dealnews.com/Logitech-G703-Lightspeed-Wireless-Gaming-Mouse-for-50-free-shipping/22434277.html?iref=rss-c70",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Logitech%20G703%20Lightspeed%20Wireless%20Gaming%20Mouse%20coupon",
+      "image": "https://d.dlnws.com/64599/1795706989-product-trimmed.jpg?h=250&w=136",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": false,
+      "wireless": true,
+      "rgb": false,
+      "snippet": "This Logitech G703 Lightspeed wireless gaming mouse is $50, the lowest price at Amazon in the past year. Shipping is free. Buy Now at Amazon Features Wireless connection ",
+      "publishedAt": "2026-11-26T15:29:54.000Z",
       "sources": [
         "DealNews"
       ],
@@ -5258,7 +5296,7 @@
       "amazonUrl": "https://www.amazon.com/dp/B0DNTLYK6Z",
       "dealUrl": "https://slickdeals.net/f/20529273-64-99-asus-rog-pelta-wireless-gaming-headset-with-detachable-mic-black-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
       "couponSearchUrl": "https://www.amazon.com/s?k=ASUS%20ROG%20Pelta%20Tri-Mode%20Wireless%20RGB%20Gaming%20Headset%20w%2F%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/4/8/2/3/7/7/300x300/23083773.thumb",
+      "image": "https://static.slickdealscdn.com/attachment/3/6/9/5/2/8/300x300/23127816.thumb",
       "coupon": {
         "hasCoupon": false,
         "type": "none",
@@ -6060,6 +6098,45 @@
       "curatorPick": false
     },
     {
+      "id": "amz-B0FKTCPR94",
+      "asin": "B0FKTCPR94",
+      "hasDirectAsin": true,
+      "title": "[NEW] $92.99 | HyperX FlipCast XLR/USB Dynamic Streaming Microphone | 32-bit | 96kHz",
+      "brand": "HyperX",
+      "isKnownBrand": true,
+      "category": "streaming",
+      "categoryLabel": "Streaming y Captura",
+      "platforms": [
+        "pc"
+      ],
+      "price": 92.99,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0FKTCPR94",
+      "dealUrl": "https://slickdeals.net/f/20607576-new-92-99-hyperx-flipcast-xlr-usb-dynamic-streaming-microphone-32-bit-96khz-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=%5BNEW%5D%20HyperX%20FlipCast%20XLR%2FUSB%20Dynamic%20Streaming%20Microphone%2032-bit%2096kHz%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/1/1/7/1/5/2/7/300x300/23125104.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": false,
+      "prime": false,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Amazon [amazon.com] has *HyperX FlipCast XLR/USB Dynamic Streaming Microphone | 32-bit | 96kHz* for *$92.99*. *Shipping is free*. amazon.com/dp/B0FKTCPR94 [amazon.com] Pl",
+      "publishedAt": "2026-12-30T12:37:23.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "amz-B0CYGC6TDV",
       "asin": "B0CYGC6TDV",
       "hasDirectAsin": true,
@@ -6093,6 +6170,45 @@
       "rgb": false,
       "snippet": "25% off black version, 20% off all others. Lowest price on Amazon for more than a year. https://www.amazon.com/dp/B0CYGC6...title&th=1 25% off black version, 20% off all ",
       "publishedAt": "2026-10-06T16:36:14.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "amz-B0FWSSNJ39",
+      "asin": "B0FWSSNJ39",
+      "hasDirectAsin": true,
+      "title": "MSI A850GLS MLG Edition, Fully Modular Compact Gaming 850W Power Supply, 80+ Gold, ATX 3.1 & PCIe 5.1",
+      "brand": "MSI",
+      "isKnownBrand": true,
+      "category": "componentes",
+      "categoryLabel": "Componentes y SSD",
+      "platforms": [
+        "pc"
+      ],
+      "price": 99,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0FWSSNJ39",
+      "dealUrl": "https://slickdeals.net/f/20607579-99-msi-a850gls-mlg-edition-fully-modular-compact-gaming-850w-power-supply-80-gold-atx-3-1-pcie-5-1-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=MSI%20A850GLS%20MLG%20Edition%2C%20Fully%20Modular%20Compact%20Gaming%20850W%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/1/1/7/1/5/2/7/300x300/23125116.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": false,
+      "prime": false,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Amazon [amazon.com] has *MSI A850GLS MLG Edition, Fully Modular Compact Gaming 850W Power Supply, 80+ Gold, ATX 3.1 & PCIe 5.1* for *$99*. *Shipping is free*. amazon.com/",
+      "publishedAt": "2026-12-30T12:38:24.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -8598,45 +8714,6 @@
       "rgb": false,
       "snippet": "Amazon [amazon.com] has *Logitech G RS50 Direct Drive Racing Wheel & RS Pedal SE (Hall Effect) Bundle* on sale for *$499.98*. *Shipping is free*. *Compiled From Merchant'",
       "publishedAt": "2026-12-14T04:06:57.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "amz-B0FRN8GDKR",
-      "asin": "B0FRN8GDKR",
-      "hasDirectAsin": true,
-      "title": "Acer Aspire Go 15: 15.6\" FHD IPS Touch, i5-13420H, 16GB DDR5, 1TB SSD",
-      "brand": "Acer",
-      "isKnownBrand": true,
-      "category": "componentes",
-      "categoryLabel": "Componentes y SSD",
-      "platforms": [
-        "pc"
-      ],
-      "price": 549.99,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0FRN8GDKR",
-      "dealUrl": "https://slickdeals.net/f/20600172-acer-aspire-go-15-15-6-fhd-ips-touch-i5-13420h-16gb-ddr5-1tb-ssd-549-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Acer%20Aspire%20Go%2015%3A%2015.6%22%20FHD%20IPS%20Touch%2C%20i5-13420H%2C%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/2/6/8/0/6/1/2/1/300x300/23103816.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": false,
-      "prime": false,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Available at: * Acer via eBay [ebay.com] * Acer via Target [target.com] * Acer_Authorized via Amazon [amazon.com] Acer Aspire Go 15 AI Ready 15.6\" Intel Core i5-13420H 13",
-      "publishedAt": "2026-12-28T18:25:37.000Z",
       "sources": [
         "Slickdeals"
       ],
