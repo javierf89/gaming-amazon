@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T22:35:40.050Z",
-  "totalDeals": 231,
+  "updatedAt": "2026-12-30T03:16:43.212Z",
+  "totalDeals": 230,
   "couponDeals": 10,
   "directAsinDeals": 196,
   "cheapestPrice": 4.99,
@@ -13,7 +13,7 @@
       "audifonos": 16,
       "monitores": 32,
       "mandos": 36,
-      "consolas": 45,
+      "consolas": 44,
       "componentes": 10,
       "pc_laptops": 1,
       "streaming": 15,
@@ -23,13 +23,13 @@
       "pc": 179,
       "ps": 26,
       "xbox": 17,
-      "switch": 30,
+      "switch": 29,
       "handheld": 1,
       "vr": 0
     },
     "byBrand": {
       "Logitech": 7,
-      "Nintendo": 21,
+      "Nintendo": 20,
       "Redragon": 16,
       "Razer": 12,
       "Otra marca": 19,
@@ -70,7 +70,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 1099
+      "ms": 1002
     },
     {
       "id": "sd_keyboard",
@@ -79,7 +79,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 959
+      "ms": 898
     },
     {
       "id": "sd_mech_kb",
@@ -88,7 +88,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 7,
-      "ms": 1019
+      "ms": 947
     },
     {
       "id": "sd_headset",
@@ -97,7 +97,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 997
+      "ms": 902
     },
     {
       "id": "sd_monitor",
@@ -106,7 +106,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 950
+      "ms": 1133
     },
     {
       "id": "sd_oled",
@@ -115,7 +115,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 1087
+      "ms": 1109
     },
     {
       "id": "sd_controller",
@@ -124,7 +124,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 1014
+      "ms": 965
     },
     {
       "id": "sd_ps5",
@@ -133,7 +133,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 848
+      "ms": 1036
     },
     {
       "id": "sd_switch",
@@ -142,7 +142,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 899
+      "ms": 796
     },
     {
       "id": "sd_xbox",
@@ -151,7 +151,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 9,
-      "ms": 968
+      "ms": 783
     },
     {
       "id": "sd_chair",
@@ -160,7 +160,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 4,
-      "ms": 785
+      "ms": 880
     },
     {
       "id": "sd_ssd",
@@ -169,7 +169,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 2,
-      "ms": 1104
+      "ms": 928
     },
     {
       "id": "sd_razer",
@@ -178,7 +178,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 781
+      "ms": 709
     },
     {
       "id": "sd_logitech_g",
@@ -187,7 +187,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 22,
-      "ms": 990
+      "ms": 661
     },
     {
       "id": "sd_corsair",
@@ -196,7 +196,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 961
+      "ms": 871
     },
     {
       "id": "sd_asus_rog",
@@ -205,7 +205,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 7,
-      "ms": 842
+      "ms": 876
     },
     {
       "id": "sd_steelseries",
@@ -214,7 +214,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 5,
-      "ms": 812
+      "ms": 791
     },
     {
       "id": "sd_hyperx",
@@ -223,7 +223,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 5,
-      "ms": 928
+      "ms": 659
     },
     {
       "id": "sd_8bitdo",
@@ -232,7 +232,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 800
+      "ms": 937
     },
     {
       "id": "sd_turtle_beach",
@@ -241,7 +241,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 21,
-      "ms": 872
+      "ms": 616
     },
     {
       "id": "sd_redragon",
@@ -250,7 +250,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 19,
-      "ms": 668
+      "ms": 535
     },
     {
       "id": "sd_keychron",
@@ -259,7 +259,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 7,
-      "ms": 699
+      "ms": 714
     },
     {
       "id": "sd_elgato",
@@ -268,7 +268,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 663
+      "ms": 493
     },
     {
       "id": "sd_coupons",
@@ -276,17 +276,17 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 20,
-      "ms": 986
+      "itemsKept": 19,
+      "ms": 1088
     },
     {
       "id": "dn_videogames",
       "label": "DN Videojuegos Amazon",
       "ok": true,
       "status": 200,
-      "itemsParsed": 21,
-      "itemsKept": 18,
-      "ms": 446
+      "itemsParsed": 20,
+      "itemsKept": 17,
+      "ms": 961
     },
     {
       "id": "dn_monitors",
@@ -295,7 +295,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 10,
-      "ms": 299
+      "ms": 258
     },
     {
       "id": "dn_input",
@@ -304,7 +304,7 @@
       "status": 200,
       "itemsParsed": 21,
       "itemsKept": 13,
-      "ms": 325
+      "ms": 522
     }
   ],
   "deals": [
@@ -1755,6 +1755,45 @@
       "curatorPick": false
     },
     {
+      "id": "dealnews-1ywc91s",
+      "asin": null,
+      "hasDirectAsin": false,
+      "title": "It Takes Two for PlayStation 4",
+      "brand": "PlayStation",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "ps"
+      ],
+      "price": 20,
+      "originalPrice": 40,
+      "discountPct": 50,
+      "savingsUsd": 20,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/s?k=It%20Takes%20Two%20for%20PlayStation%204&s=price-asc-rank",
+      "dealUrl": "https://www.dealnews.com/It-Takes-Two-for-Play-Station-4-for-20-free-shipping-w-Prime/22548793.html?iref=rss-c191",
+      "couponSearchUrl": "https://www.amazon.com/s?k=It%20Takes%20Two%20for%20PlayStation%204%20coupon",
+      "image": "https://d.dlnws.com/64599/1798567062-61fhtviuirl.jpg?h=250&w=201",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "At Amazon, It Takes Two for PS4 is 50% off, which matches the lowest we've seen at Amazon in the past year. Your purchase gets you both the PS4 version and the enhanced P",
+      "publishedAt": "2026-12-29T17:57:48.000Z",
+      "sources": [
+        "DealNews"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "amz-B0BB13V163",
       "asin": "B0BB13V163",
       "hasDirectAsin": true,
@@ -1947,45 +1986,6 @@
       "publishedAt": "2026-12-18T15:12:07.000Z",
       "sources": [
         "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "dealnews-srui9s",
-      "asin": null,
-      "hasDirectAsin": false,
-      "title": "Just Dance Decades of Hits Limited Edition for Nintendo Switch",
-      "brand": "Nintendo",
-      "isKnownBrand": true,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "switch"
-      ],
-      "price": 20,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/s?k=Just%20Dance%20Decades%20of%20Hits%20Limited%20Edition%20for%20Nintendo&s=price-asc-rank",
-      "dealUrl": "https://www.dealnews.com/products/Ubisoft/Just-Dance-Decades-of-Hits-Limited-Edition-for-Nintendo-Switch/524411.html?iref=rss-c191",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Just%20Dance%20Decades%20of%20Hits%20Limited%20Edition%20for%20Nintendo%20coupon",
-      "image": "https://d.dlnws.com/64599/1796724400-81fxluexpbl.jpg?h=250&w=154",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": true,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "At Amazon, get Just Dance Decades of Hits Limited Edition for Nintendo Switch for $20. It's the best price we could find by $3. Shipping is free for Prime members. Buy No",
-      "publishedAt": "2026-12-08T10:06:46.000Z",
-      "sources": [
-        "DealNews"
       ],
       "curatorPick": false
     },
@@ -4452,45 +4452,6 @@
       "publishedAt": "2026-12-15T00:58:19.000Z",
       "sources": [
         "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "dealnews-1193e08",
-      "asin": null,
-      "hasDirectAsin": false,
-      "title": "Ys Memoire: The Oath in Felghana PlayStation 5",
-      "brand": "PlayStation",
-      "isKnownBrand": true,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "ps"
-      ],
-      "price": 45.49,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/s?k=Ys%20Memoire%3A%20The%20Oath%20in%20Felghana%20PlayStation%205&s=price-asc-rank",
-      "dealUrl": "https://www.dealnews.com/s313/Amazon/22545824.html?iref=rss-c191",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Ys%20Memoire%3A%20The%20Oath%20in%20Felghana%20PlayStation%205%20coupon",
-      "image": "https://d.dlnws.com/64599/1798486261-draftworks_img_20c48g9o5vmcbnkkaih.jpeg?h=250&w=217",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": false,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Fans of classic action RPGs will appreciate this remade entry in the long-running Ys series, which pairs fast-paced combat with a soundtrack the franchise is known for. B",
-      "publishedAt": "2026-12-28T19:31:12.000Z",
-      "sources": [
-        "DealNews"
       ],
       "curatorPick": false
     },
