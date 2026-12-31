@@ -1,44 +1,44 @@
 {
-  "updatedAt": "2026-12-31T07:44:21.736Z",
+  "updatedAt": "2026-12-31T16:01:48.366Z",
   "totalDeals": 236,
-  "couponDeals": 10,
-  "directAsinDeals": 199,
-  "cheapestPrice": 4.99,
+  "couponDeals": 9,
+  "directAsinDeals": 197,
+  "cheapestPrice": 6.99,
   "stats": {
-    "minPrice": 4.99,
+    "minPrice": 6.99,
     "maxPrice": 2753,
     "byCategory": {
       "ratones": 27,
-      "teclados": 33,
+      "teclados": 32,
       "audifonos": 16,
-      "monitores": 32,
+      "monitores": 31,
       "mandos": 35,
-      "consolas": 47,
+      "consolas": 50,
       "componentes": 11,
       "pc_laptops": 2,
       "streaming": 16,
-      "sillas": 17
+      "sillas": 16
     },
     "byPlatform": {
-      "pc": 185,
+      "pc": 184,
       "ps": 25,
-      "xbox": 18,
-      "switch": 29,
+      "xbox": 19,
+      "switch": 30,
       "handheld": 1,
       "vr": 0
     },
     "byBrand": {
-      "Logitech": 6,
-      "Nintendo": 20,
+      "Nintendo": 21,
       "Redragon": 16,
-      "Razer": 13,
-      "Otra marca": 23,
+      "Razer": 12,
+      "Otra marca": 24,
       "Logitech G": 26,
       "Corsair": 14,
       "Turtle Beach": 18,
       "PlayStation": 18,
+      "Logitech": 5,
       "MSI": 4,
-      "Xbox": 8,
+      "Xbox": 9,
       "8BitDo": 12,
       "HyperX": 5,
       "Glorious": 1,
@@ -47,7 +47,6 @@
       "Elgato": 9,
       "Gigabyte / AORUS": 1,
       "Samsung": 11,
-      "Alienware / Dell": 2,
       "SteelSeries": 4,
       "GTPLAYER": 1,
       "SCUF": 1,
@@ -55,10 +54,11 @@
       "RESPAWN": 1,
       "AOC": 2,
       "LG UltraGear": 4,
-      "Acer": 1
+      "Acer": 1,
+      "Alienware / Dell": 1
     },
     "couponCodeCount": 3,
-    "couponClipCount": 7
+    "couponClipCount": 6
   },
   "sources": [
     {
@@ -68,7 +68,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 1076
+      "ms": 1408
     },
     {
       "id": "sd_keyboard",
@@ -77,7 +77,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 1092
+      "ms": 963
     },
     {
       "id": "sd_mech_kb",
@@ -86,7 +86,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 5,
-      "ms": 1364
+      "ms": 1018
     },
     {
       "id": "sd_headset",
@@ -95,7 +95,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 1082
+      "ms": 1083
     },
     {
       "id": "sd_monitor",
@@ -103,8 +103,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 13,
-      "ms": 1371
+      "itemsKept": 12,
+      "ms": 1352
     },
     {
       "id": "sd_oled",
@@ -112,8 +112,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 13,
-      "ms": 1201
+      "itemsKept": 12,
+      "ms": 1021
     },
     {
       "id": "sd_controller",
@@ -121,8 +121,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 9,
-      "ms": 1190
+      "itemsKept": 8,
+      "ms": 1044
     },
     {
       "id": "sd_ps5",
@@ -131,7 +131,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 12,
-      "ms": 1044
+      "ms": 1026
     },
     {
       "id": "sd_switch",
@@ -139,8 +139,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 14,
-      "ms": 944
+      "itemsKept": 15,
+      "ms": 921
     },
     {
       "id": "sd_xbox",
@@ -149,7 +149,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 9,
-      "ms": 879
+      "ms": 840
     },
     {
       "id": "sd_chair",
@@ -158,7 +158,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 4,
-      "ms": 858
+      "ms": 768
     },
     {
       "id": "sd_ssd",
@@ -167,7 +167,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 3,
-      "ms": 1250
+      "ms": 1067
     },
     {
       "id": "sd_razer",
@@ -176,7 +176,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 14,
-      "ms": 885
+      "ms": 1169
     },
     {
       "id": "sd_logitech_g",
@@ -185,7 +185,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 22,
-      "ms": 827
+      "ms": 682
     },
     {
       "id": "sd_corsair",
@@ -194,7 +194,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 874
+      "ms": 924
     },
     {
       "id": "sd_asus_rog",
@@ -202,8 +202,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 7,
-      "ms": 881
+      "itemsKept": 6,
+      "ms": 789
     },
     {
       "id": "sd_steelseries",
@@ -212,7 +212,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 5,
-      "ms": 724
+      "ms": 788
     },
     {
       "id": "sd_hyperx",
@@ -221,7 +221,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 6,
-      "ms": 861
+      "ms": 920
     },
     {
       "id": "sd_8bitdo",
@@ -230,7 +230,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 815
+      "ms": 1401
     },
     {
       "id": "sd_turtle_beach",
@@ -239,7 +239,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 21,
-      "ms": 788
+      "ms": 929
     },
     {
       "id": "sd_redragon",
@@ -248,7 +248,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 19,
-      "ms": 590
+      "ms": 584
     },
     {
       "id": "sd_keychron",
@@ -257,7 +257,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 7,
-      "ms": 696
+      "ms": 577
     },
     {
       "id": "sd_elgato",
@@ -266,7 +266,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 686
+      "ms": 618
     },
     {
       "id": "sd_coupons",
@@ -275,15 +275,15 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 16,
-      "ms": 951
+      "ms": 1051
     },
     {
       "id": "dn_videogames",
       "label": "DN Videojuegos Amazon",
       "ok": true,
       "status": 200,
-      "itemsParsed": 23,
-      "itemsKept": 20,
+      "itemsParsed": 25,
+      "itemsKept": 22,
       "ms": 829
     },
     {
@@ -293,7 +293,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 10,
-      "ms": 611
+      "ms": 251
     },
     {
       "id": "dn_input",
@@ -302,49 +302,10 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 14,
-      "ms": 699
+      "ms": 327
     }
   ],
   "deals": [
-    {
-      "id": "amz-B0BHMLWH3Z",
-      "asin": "B0BHMLWH3Z",
-      "hasDirectAsin": true,
-      "title": "Logitech G240 Cloth Gaming Mouse Pad, Non-Slip Mouse Mat - Black",
-      "brand": "Logitech",
-      "isKnownBrand": true,
-      "category": "sillas",
-      "categoryLabel": "Sillas y Setup",
-      "platforms": [
-        "pc"
-      ],
-      "price": 4.99,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0BHMLWH3Z",
-      "dealUrl": "https://slickdeals.net/f/20553186-logitech-g240-cloth-gaming-mouse-pad-non-slip-mouse-mat-black-4-99-free-s-h-w-prime-or-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Logitech%20G240%20Cloth%20Gaming%20Mouse%20Pad%2C%20Non-Slip%20Mouse%20Mat%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/2/9/8/1/5/7/1/1/300x300/22986252.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": true,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Amazon.com has Logitech G240 Cloth Gaming Mouse Pad, Non-Slip Mouse Mat - Black | Mousepad is optimized for gaming sensors with moderate surface friction, consistent surf",
-      "publishedAt": "2026-12-18T10:06:31.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
     {
       "id": "amz-B0F256HXCQ",
       "asin": "B0F256HXCQ",
@@ -714,9 +675,9 @@
       "savingsUsd": 16.64,
       "currency": "USD",
       "amazonUrl": "https://www.amazon.com/dp/B094Q1GJSD",
-      "dealUrl": "https://slickdeals.net/f/20587179-razer-deathadder-essential-wired-optical-gaming-mouse-mercury-white-13-79-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "dealUrl": "https://slickdeals.net/f/20611626-razer-deathadder-essential-wired-optical-gaming-mouse-mercury-white-13-79-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
       "couponSearchUrl": "https://www.amazon.com/s?k=Razer%20DeathAdder%20Essential%20Wired%20Optical%20Gaming%20Mouse%20(Mercury%20White)%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/1/4/1/3/2/6/0/300x300/23072403.thumb",
+      "image": "https://static.slickdealscdn.com/attachment/1/4/1/3/2/6/0/300x300/23135943.thumb",
       "coupon": {
         "hasCoupon": false,
         "type": "none",
@@ -729,7 +690,7 @@
       "wireless": false,
       "rgb": false,
       "snippet": "Amazon [amazon.com] has *Razer DeathAdder Essential Wired Optical Gaming Mouse *(Mercury White) for *$13.79*. *Shipping is free* with Prime or on $35+ Amazon [ amazon.com",
-      "publishedAt": "2026-12-25T12:44:12.000Z",
+      "publishedAt": "2026-12-31T13:00:07.000Z",
       "sources": [
         "Slickdeals",
         "DealNews"
@@ -770,45 +731,6 @@
       "rgb": false,
       "snippet": "Amazon [amazon.com] has *Turtle Beach PlayTrek Hard Shell Slim Carrying Case for Nintendo Switch 2 w/ 12 Game Card Holder (Charcoal Black)* on sale for *$13.99*. Shipping",
       "publishedAt": "2026-11-29T08:05:08.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "amz-B0GKHLQTWC",
-      "asin": "B0GKHLQTWC",
-      "hasDirectAsin": true,
-      "title": "Ubisoft The Rogue Prince of Persia (Standard Edition, Nintendo Switch)",
-      "brand": "Nintendo",
-      "isKnownBrand": true,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "switch"
-      ],
-      "price": 14.95,
-      "originalPrice": 21.91,
-      "discountPct": 32,
-      "savingsUsd": 6.96,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0GKHLQTWC",
-      "dealUrl": "https://slickdeals.net/f/20594589-ubisoft-the-rogue-prince-of-persia-standard-edition-nintendo-switch-14-95-w-coupon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Ubisoft%20The%20Rogue%20Prince%20of%20Persia%20(Standard%20Edition%2C%20Nintendo%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/23089680.thumb",
-      "coupon": {
-        "hasCoupon": true,
-        "type": "clip",
-        "code": null,
-        "label": "Cupón $6.96 OFF",
-        "instructions": "Activa la casilla del cupón en la página del producto en Amazon."
-      },
-      "freeShipping": false,
-      "prime": true,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Amazon [amazon.com] has *Ubisoft The Rogue Prince of Persia (Standard Edition, Nintendo Switch)* on sale for $21.91 - $6.96 off when you 'clip' the coupon [amazon.com] on",
-      "publishedAt": "2026-12-27T11:10:17.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -1636,6 +1558,45 @@
       "curatorPick": false
     },
     {
+      "id": "amz-B0GKHFVYYX",
+      "asin": "B0GKHFVYYX",
+      "hasDirectAsin": true,
+      "title": "Disney Afternoon Collection (Nintendo Switch)",
+      "brand": "Nintendo",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "switch"
+      ],
+      "price": 19.99,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0GKHFVYYX",
+      "dealUrl": "https://slickdeals.net/f/20611374-disney-afternoon-collection-nintendo-switch-19-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Disney%20Afternoon%20Collection%20(Nintendo%20Switch)%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/23135355.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": false,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Amazon [amazon.com] has *Disney Afternoon Collection (Nintendo Switch)* for *$19.99*. *Shipping is free* w/ Prime or on $35+ orders. That's about the same price as the re",
+      "publishedAt": "2026-12-31T10:03:07.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "amz-B0G3B4JP19",
       "asin": "B0G3B4JP19",
       "hasDirectAsin": true,
@@ -1909,45 +1870,6 @@
       "curatorPick": false
     },
     {
-      "id": "amz-B0CMC3C3Z9",
-      "asin": "B0CMC3C3Z9",
-      "hasDirectAsin": true,
-      "title": "Silent Hill 2 (PS5)",
-      "brand": "PlayStation",
-      "isKnownBrand": true,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "ps"
-      ],
-      "price": 20,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0CMC3C3Z9",
-      "dealUrl": "https://slickdeals.net/f/20587311-silent-hill-2-ps5-20-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Silent%20Hill%202%20(PS5)%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/1/4/1/3/2/6/0/300x300/23072685.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": true,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Amazon [amazon.com] has *Silent Hill 2* (PS5) for *$19.93*. *Shipping is free* with Prime or on $35+ Amazon [ amazon.com ] has Silent Hill 2 (PS5) for $19.93 . Shipping i",
-      "publishedAt": "2026-12-25T13:29:39.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "amz-B0BHMN52LY",
       "asin": "B0BHMN52LY",
       "hasDirectAsin": true,
@@ -2020,6 +1942,45 @@
       "rgb": false,
       "snippet": "Amazon [amazon.com] has *Turtle Beach PlayTrek Hard Shell Travel Case for Nintendo Switch 2 / Switch OLED (Glow-in-the-Dark Koopa Troop)* for *$20.00*. Shipping is free w",
       "publishedAt": "2026-11-29T17:51:39.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "amz-B0D7DB4X4Q",
+      "asin": "B0D7DB4X4Q",
+      "hasDirectAsin": true,
+      "title": "The Smurfs: Dreams (Nintendo Switch)",
+      "brand": "Nintendo",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "switch"
+      ],
+      "price": 21.62,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0D7DB4X4Q",
+      "dealUrl": "https://slickdeals.net/f/20611698-the-smurfs-dreams-nintendo-switch-21-62-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=The%20Smurfs%3A%20Dreams%20(Nintendo%20Switch)%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/1/4/1/3/2/6/0/300x300/23136129.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Amazon [amazon.com] has *The Smurfs: Dreams* (Nintendo Switch) for *$21.62*. *Shipping is free* with Prime or on $35+ Amazon [ amazon.com ] has The Smurfs: Dreams (Ninten",
+      "publishedAt": "2026-12-31T13:20:43.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -2299,6 +2260,45 @@
       "curatorPick": false
     },
     {
+      "id": "amz-B0FMM8K5BC",
+      "asin": "B0FMM8K5BC",
+      "hasDirectAsin": true,
+      "title": "The House of the Dead 2 Remake: Infect Edition (Nintendo Switch)",
+      "brand": "Nintendo",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "switch"
+      ],
+      "price": 24.59,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0FMM8K5BC",
+      "dealUrl": "https://slickdeals.net/f/20611665-the-house-of-the-dead-2-remake-infect-edition-nintendo-switch-24-59-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=The%20House%20of%20the%20Dead%202%20Remake%3A%20Infect%20Edition%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/1/4/1/3/2/6/0/300x300/23136069.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Amazon [amazon.com] has *The House of the Dead 2 Remake: Infect Edition* (Nintendo Switch) for *$24.59*. *Shipping is free* with Prime or on $35+ Amazon [ amazon.com ] ha",
+      "publishedAt": "2026-12-31T13:13:35.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "amz-B0DRM949PC",
       "asin": "B0DRM949PC",
       "hasDirectAsin": true,
@@ -2396,7 +2396,7 @@
       "amazonUrl": "https://www.amazon.com/dp/B0F666K47N",
       "dealUrl": "https://slickdeals.net/f/20601348-raidou-remastered-the-mystery-of-the-soulless-army-launch-edition-nintendo-switch-2raidou-remastered-the-mystery-of-the-soulless-army-launch-edition-switch-2-24-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
       "couponSearchUrl": "https://www.amazon.com/s?k=Raidou%3A%20Remastered%20%E2%80%93%20The%20Mystery%20of%20the%20Soulless%20Army%20coupon",
-      "image": null,
+      "image": "https://static.slickdealscdn.com/attachment/3/0/2/2/8/9/3/1/300x300/23135334.thumb",
       "coupon": {
         "hasCoupon": false,
         "type": "none",
@@ -3671,45 +3671,6 @@
       "curatorPick": false
     },
     {
-      "id": "amz-B0FRDBF81V",
-      "asin": "B0FRDBF81V",
-      "hasDirectAsin": true,
-      "title": "HORI HORIPAD Turbo Eevee Cottage Core Controller for Nintendo Switch 2",
-      "brand": "Nintendo",
-      "isKnownBrand": true,
-      "category": "mandos",
-      "categoryLabel": "Mandos / Controles",
-      "platforms": [
-        "switch"
-      ],
-      "price": 30.03,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0FRDBF81V",
-      "dealUrl": "https://slickdeals.net/f/20593626-30-03-hori-horipad-turbo-eevee-cottage-core-controller-for-nintendo-switch-2-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=HORI%20HORIPAD%20Turbo%20Eevee%20Cottage%20Core%20Controller%20for%20Nintendo%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/2/9/8/1/5/7/1/1/300x300/23087133.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": false,
-      "prime": true,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Amazon.com has HORI HORIPAD Turbo (Eevee Cottage Core) for Nintendo Switch 2 - Officially Licensed by Nintendo and The Pokemon Company International for $30.03. Shipping ",
-      "publishedAt": "2026-12-27T05:24:00.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "amz-B07ZRK316Q",
       "asin": "B07ZRK316Q",
       "hasDirectAsin": true,
@@ -3745,6 +3706,45 @@
       "publishedAt": "2026-09-30T23:45:02.000Z",
       "sources": [
         "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "dealnews-1whhje0",
+      "asin": null,
+      "hasDirectAsin": false,
+      "title": "Assassin's Creed Shadows Limited Edition for Xbox Series X",
+      "brand": "Xbox",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "xbox"
+      ],
+      "price": 32.35,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/s?k=Assassin's%20Creed%20Shadows%20Limited%20Edition%20for%20Xbox%20Series%20X&s=price-asc-rank",
+      "dealUrl": "https://www.dealnews.com/s313/Amazon/22553429.html?iref=rss-c191",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Assassin's%20Creed%20Shadows%20Limited%20Edition%20for%20Xbox%20Series%20X%20coupon",
+      "image": "https://d.dlnws.com/64599/1798701353-draftworks_img_glclj884fkkibjfdnlg.jpeg?h=250&w=184",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Set in feudal Japan with dual protagonists, this one's worth a look if you're into open-world historical action games with stealth and samurai combat options, and it's cu",
+      "publishedAt": "2026-12-31T07:16:04.000Z",
+      "sources": [
+        "DealNews"
       ],
       "curatorPick": false
     },
@@ -4768,6 +4768,45 @@
       "curatorPick": false
     },
     {
+      "id": "dealnews-1kv9iav",
+      "asin": null,
+      "hasDirectAsin": false,
+      "title": "ACA NEOGEO Selection Vol. 1",
+      "brand": "Otra marca",
+      "isKnownBrand": false,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "pc"
+      ],
+      "price": 49.99,
+      "originalPrice": 53,
+      "discountPct": 6,
+      "savingsUsd": 3.01,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/s?k=ACA%20NEOGEO%20Selection%20Vol.%201&s=price-asc-rank",
+      "dealUrl": "https://www.dealnews.com/s313/Amazon/22553491.html?iref=rss-c191",
+      "couponSearchUrl": "https://www.amazon.com/s?k=ACA%20NEOGEO%20Selection%20Vol.%201%20coupon",
+      "image": "https://d.dlnws.com/64599/1798706739-draftworks_img_4glpp7i5objn5bbllag.jpeg?h=250&w=155",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": false,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "This bundle packs multiple classic NEOGEO arcade titles into one collection, which suits anyone who grew up on that hardware or wants a stack of retro games without hunti",
+      "publishedAt": "2026-12-31T08:45:49.000Z",
+      "sources": [
+        "DealNews"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "amz-B0D1CRTJ8J",
       "asin": "B0D1CRTJ8J",
       "hasDirectAsin": true,
@@ -5367,13 +5406,13 @@
       "platforms": [
         "pc"
       ],
-      "price": 64.99,
+      "price": 65,
       "originalPrice": null,
       "discountPct": null,
       "savingsUsd": 0,
       "currency": "USD",
       "amazonUrl": "https://www.amazon.com/dp/B0DNTLYK6Z",
-      "dealUrl": "https://slickdeals.net/f/20529273-64-99-asus-rog-pelta-wireless-gaming-headset-with-detachable-mic-black-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "dealUrl": "https://slickdeals.net/f/20586978-asus-rog-pelta-tri-mode-wireless-rgb-gaming-headset-w-detachable-mic-black-65-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
       "couponSearchUrl": "https://www.amazon.com/s?k=ASUS%20ROG%20Pelta%20Tri-Mode%20Wireless%20RGB%20Gaming%20Headset%20w%2F%20coupon",
       "image": "https://static.slickdealscdn.com/attachment/3/6/9/5/2/8/300x300/23127816.thumb",
       "coupon": {
@@ -6724,45 +6763,6 @@
       "curatorPick": false
     },
     {
-      "id": "amz-B0GGRKQ494",
-      "asin": "B0GGRKQ494",
-      "hasDirectAsin": true,
-      "title": "Dell 27 240Hz Gaming Monitor - SE2726HG - 27-inch FHD (1920x1080) Display, in-Plane Switching (IPS) Technology, AMD FreeSync Premium, 2X HDMI, DisplayPort 1.4, Tilt",
-      "brand": "Alienware / Dell",
-      "isKnownBrand": true,
-      "category": "monitores",
-      "categoryLabel": "Monitores",
-      "platforms": [
-        "pc"
-      ],
-      "price": 119.99,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0GGRKQ494",
-      "dealUrl": "https://slickdeals.net/f/20584311-dell-27-240hz-gaming-monitor-se2726hg-27-inch-fhd-1920x1080-display-in-plane-switching-ips-technology-amd-freesync-premium-2x-hdmi-displayport-1-4-tilt-119-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Dell%2027%20240Hz%20Gaming%20Monitor%20-%20SE2726HG%20-%2027-inch%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/6/2/0/0/0/9/300x300/23065557.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": false,
-      "prime": false,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Amazon has Dell 27 240Hz Gaming Monitor - SE2726HG - 27-inch FHD (1920x1080) Display, in-Plane Switching (IPS) Technology for $119.99 https://www.amazon.com/dp/B0GGRKQ494",
-      "publishedAt": "2026-12-24T17:40:00.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "amz-B0D45RN3KZ",
       "asin": "B0D45RN3KZ",
       "hasDirectAsin": true,
@@ -7148,45 +7148,6 @@
       "rgb": false,
       "snippet": "Logitech G PRO X2 SUPERSTRIKE Wireless Gaming Mouse - Black/White | Customizable Rapid Trigger Magnetic Analog Switches, Adjustable Click Haptics, 61g Lightweight, USB-C,",
       "publishedAt": "2026-12-27T21:14:09.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "amz-B0FRPGVP9G",
-      "asin": "B0FRPGVP9G",
-      "hasDirectAsin": true,
-      "title": "Razer Huntsman V3 Pro TKL 8KHz Analog Optical Gaming Keyboard, Black",
-      "brand": "Razer",
-      "isKnownBrand": true,
-      "category": "teclados",
-      "categoryLabel": "Teclados",
-      "platforms": [
-        "pc"
-      ],
-      "price": 129.99,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0FRPGVP9G",
-      "dealUrl": "https://slickdeals.net/f/20514540-129-99-razer-huntsman-v3-pro-tkl-8khz-analog-optical-gaming-keyboard-black-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Razer%20Huntsman%20V3%20Pro%20TKL%208KHz%20Analog%20Optical%20Gaming%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/2/9/8/1/5/7/1/1/300x300/22887405.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": false,
-      "prime": false,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Amazon.com has Razer Huntsman V3 Pro TKL 8KHz Analog Optical Gaming Keyboard, Black | Analog Optical Switches Gen 2, 8KHz Polling, Razer Snap Tap, Rapid Trigger, Adjustab",
-      "publishedAt": "2026-12-11T10:30:13.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -8402,6 +8363,46 @@
       "rgb": false,
       "snippet": "https://www.amazon.com/Logitech-R...07PFB72NL/ https://www.amazon.com/Logitech-R...07PFB72NL/",
       "publishedAt": "2026-12-24T14:52:31.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "amz-B01M1L2NRL",
+      "asin": "B01M1L2NRL",
+      "hasDirectAsin": true,
+      "title": "Thrustmaster T300RS GT Force Feedback Racing Wheel & 3-Pedal Set (PS5/PC)",
+      "brand": "PlayStation",
+      "isKnownBrand": true,
+      "category": "mandos",
+      "categoryLabel": "Mandos / Controles",
+      "platforms": [
+        "ps",
+        "pc"
+      ],
+      "price": 299.99,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B01M1L2NRL",
+      "dealUrl": "https://slickdeals.net/f/20611668-thrustmaster-t300rs-gt-force-feedback-racing-wheel-3-pedal-set-ps5-pc-299-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Thrustmaster%20T300RS%20GT%20Force%20Feedback%20Racing%20Wheel%20%26%203-Pedal%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/3/6/0/4/2/3/2/7/300x300/23136084.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": false,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "*Amazon* has *Thrustmaster T300RS GT Force Feedback Racing Wheel & 3-Pedal Set (PS5/PC)* for *$299.99*. Shipping is free. Thrustmaster T300RS GT Force Feedback Racing Whe",
+      "publishedAt": "2026-12-31T13:14:55.000Z",
       "sources": [
         "Slickdeals"
       ],
