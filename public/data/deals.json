@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-31T16:01:48.366Z",
-  "totalDeals": 236,
-  "couponDeals": 9,
-  "directAsinDeals": 197,
+  "updatedAt": "2026-12-31T22:29:50.458Z",
+  "totalDeals": 233,
+  "couponDeals": 8,
+  "directAsinDeals": 193,
   "cheapestPrice": 6.99,
   "stats": {
     "minPrice": 6.99,
     "maxPrice": 2753,
     "byCategory": {
-      "ratones": 27,
+      "ratones": 25,
       "teclados": 32,
-      "audifonos": 16,
+      "audifonos": 15,
       "monitores": 31,
       "mandos": 35,
       "consolas": 50,
@@ -20,25 +20,25 @@
       "sillas": 16
     },
     "byPlatform": {
-      "pc": 184,
+      "pc": 183,
       "ps": 25,
-      "xbox": 19,
-      "switch": 30,
+      "xbox": 18,
+      "switch": 29,
       "handheld": 1,
       "vr": 0
     },
     "byBrand": {
-      "Nintendo": 21,
+      "Nintendo": 20,
       "Redragon": 16,
-      "Razer": 12,
-      "Otra marca": 24,
-      "Logitech G": 26,
+      "Razer": 10,
+      "Otra marca": 25,
+      "Logitech G": 25,
       "Corsair": 14,
       "Turtle Beach": 18,
-      "PlayStation": 18,
+      "PlayStation": 19,
       "Logitech": 5,
       "MSI": 4,
-      "Xbox": 9,
+      "Xbox": 8,
       "8BitDo": 12,
       "HyperX": 5,
       "Glorious": 1,
@@ -58,7 +58,7 @@
       "Alienware / Dell": 1
     },
     "couponCodeCount": 3,
-    "couponClipCount": 6
+    "couponClipCount": 5
   },
   "sources": [
     {
@@ -68,7 +68,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 1408
+      "ms": 975
     },
     {
       "id": "sd_keyboard",
@@ -77,7 +77,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 963
+      "ms": 1251
     },
     {
       "id": "sd_mech_kb",
@@ -86,7 +86,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 5,
-      "ms": 1018
+      "ms": 1027
     },
     {
       "id": "sd_headset",
@@ -95,7 +95,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 1083
+      "ms": 1124
     },
     {
       "id": "sd_monitor",
@@ -104,7 +104,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 12,
-      "ms": 1352
+      "ms": 1154
     },
     {
       "id": "sd_oled",
@@ -113,7 +113,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 12,
-      "ms": 1021
+      "ms": 1111
     },
     {
       "id": "sd_controller",
@@ -122,7 +122,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 8,
-      "ms": 1044
+      "ms": 1147
     },
     {
       "id": "sd_ps5",
@@ -131,7 +131,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 12,
-      "ms": 1026
+      "ms": 985
     },
     {
       "id": "sd_switch",
@@ -139,8 +139,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 15,
-      "ms": 921
+      "itemsKept": 14,
+      "ms": 983
     },
     {
       "id": "sd_xbox",
@@ -148,8 +148,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 9,
-      "ms": 840
+      "itemsKept": 8,
+      "ms": 884
     },
     {
       "id": "sd_chair",
@@ -158,7 +158,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 4,
-      "ms": 768
+      "ms": 831
     },
     {
       "id": "sd_ssd",
@@ -167,7 +167,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 3,
-      "ms": 1067
+      "ms": 1052
     },
     {
       "id": "sd_razer",
@@ -175,8 +175,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 14,
-      "ms": 1169
+      "itemsKept": 12,
+      "ms": 1054
     },
     {
       "id": "sd_logitech_g",
@@ -185,7 +185,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 22,
-      "ms": 682
+      "ms": 786
     },
     {
       "id": "sd_corsair",
@@ -194,7 +194,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 924
+      "ms": 991
     },
     {
       "id": "sd_asus_rog",
@@ -203,7 +203,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 6,
-      "ms": 789
+      "ms": 863
     },
     {
       "id": "sd_steelseries",
@@ -212,7 +212,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 5,
-      "ms": 788
+      "ms": 798
     },
     {
       "id": "sd_hyperx",
@@ -221,7 +221,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 6,
-      "ms": 920
+      "ms": 895
     },
     {
       "id": "sd_8bitdo",
@@ -230,7 +230,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 1401
+      "ms": 998
     },
     {
       "id": "sd_turtle_beach",
@@ -239,7 +239,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 21,
-      "ms": 929
+      "ms": 736
     },
     {
       "id": "sd_redragon",
@@ -248,7 +248,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 19,
-      "ms": 584
+      "ms": 656
     },
     {
       "id": "sd_keychron",
@@ -257,7 +257,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 7,
-      "ms": 577
+      "ms": 690
     },
     {
       "id": "sd_elgato",
@@ -266,7 +266,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 618
+      "ms": 816
     },
     {
       "id": "sd_coupons",
@@ -274,17 +274,17 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 16,
-      "ms": 1051
+      "itemsKept": 14,
+      "ms": 1108
     },
     {
       "id": "dn_videogames",
       "label": "DN Videojuegos Amazon",
       "ok": true,
       "status": 200,
-      "itemsParsed": 25,
-      "itemsKept": 22,
-      "ms": 829
+      "itemsParsed": 27,
+      "itemsKept": 24,
+      "ms": 550
     },
     {
       "id": "dn_monitors",
@@ -293,7 +293,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 10,
-      "ms": 251
+      "ms": 235
     },
     {
       "id": "dn_input",
@@ -301,8 +301,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 20,
-      "itemsKept": 14,
-      "ms": 327
+      "itemsKept": 13,
+      "ms": 211
     }
   ],
   "deals": [
@@ -619,6 +619,45 @@
       "curatorPick": false
     },
     {
+      "id": "dealnews-1k4nadi",
+      "asin": null,
+      "hasDirectAsin": false,
+      "title": "Just Sing!",
+      "brand": "Otra marca",
+      "isKnownBrand": false,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "pc"
+      ],
+      "price": 12.02,
+      "originalPrice": 12.89,
+      "discountPct": 7,
+      "savingsUsd": 0.87,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/s?k=Just%20Sing!&s=price-asc-rank",
+      "dealUrl": "https://www.dealnews.com/s313/Amazon/22554048.html?iref=rss-c191",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Just%20Sing!%20coupon",
+      "image": "https://d.dlnws.com/64599/1798735557-draftworks_img_ijrdhkf225nvebfnjdd.jpeg?h=250&w=250",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Update: The price has dropped to $12.02 since this was originally published. Karaoke fans without a console will like this one since it skips the hardware entirely and ru",
+      "publishedAt": "2026-12-31T16:46:08.000Z",
+      "sources": [
+        "DealNews"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "amz-B01798VS4C",
       "asin": "B01798VS4C",
       "hasDirectAsin": true,
@@ -690,7 +729,7 @@
       "wireless": false,
       "rgb": false,
       "snippet": "Amazon [amazon.com] has *Razer DeathAdder Essential Wired Optical Gaming Mouse *(Mercury White) for *$13.79*. *Shipping is free* with Prime or on $35+ Amazon [ amazon.com",
-      "publishedAt": "2026-12-31T13:00:07.000Z",
+      "publishedAt": "2026-12-31T17:02:04.000Z",
       "sources": [
         "Slickdeals",
         "DealNews"
@@ -2534,45 +2573,6 @@
       "curatorPick": false
     },
     {
-      "id": "amz-B0H63KL3LR",
-      "asin": "B0H63KL3LR",
-      "hasDirectAsin": true,
-      "title": "Grime II: Definitive Edition - Xbox Series X",
-      "brand": "Xbox",
-      "isKnownBrand": true,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "xbox"
-      ],
-      "price": 26.99,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0H63KL3LR",
-      "dealUrl": "https://slickdeals.net/f/20594835-grime-ii-definitive-edition-xbox-series-x-26-99-free-s-h-w-prime-or-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Grime%20II%3A%20Definitive%20Edition%20-%20Xbox%20Series%20X%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/2/9/8/1/5/7/1/1/300x300/23090085.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": true,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Amazon.com has Grime II: Definitive Edition - Xbox Series X for $26.99. Shipping is free with Prime or on $35+ orders. https://www.amazon.com/dp/B0H63KL3LR Amazon.com has",
-      "publishedAt": "2026-12-27T13:06:21.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "dealnews-hraht1",
       "asin": null,
       "hasDirectAsin": false,
@@ -2647,6 +2647,45 @@
       "publishedAt": "2026-11-19T19:22:02.000Z",
       "sources": [
         "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "dealnews-1u1oxs8",
+      "asin": null,
+      "hasDirectAsin": false,
+      "title": "Ghostblade",
+      "brand": "Otra marca",
+      "isKnownBrand": false,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "pc"
+      ],
+      "price": 27.99,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/s?k=Ghostblade&s=price-asc-rank",
+      "dealUrl": "https://www.dealnews.com/s313/Amazon/22551692.html?iref=rss-c191",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Ghostblade%20coupon",
+      "image": "https://d.dlnws.com/64599/1798671668-draftworks_img_g9opmdpfsbun5ifffpe.jpeg?h=250&w=177",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Update: The price has dropped to $27.99 since this was originally published. For gamers who want a lightweight mouse with honeycomb shell construction for faster, less fa",
+      "publishedAt": "2026-12-30T23:01:19.000Z",
+      "sources": [
+        "DealNews"
       ],
       "curatorPick": false
     },
@@ -2740,13 +2779,13 @@
       "platforms": [
         "switch"
       ],
-      "price": 28.11,
+      "price": 28.1,
       "originalPrice": null,
       "discountPct": null,
       "savingsUsd": 0,
       "currency": "USD",
       "amazonUrl": "https://www.amazon.com/dp/B0FKVQ3PR3",
-      "dealUrl": "https://slickdeals.net/f/20607867-spongebob-squarepants-titans-of-the-tide-nintendo-switch-2-28-11-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "dealUrl": "https://slickdeals.net/f/20607867-spongebob-squarepants-titans-of-the-tide-nintendo-switch-2-28-10?utm_source=rss&utm_content=def&utm_medium=RSS2",
       "couponSearchUrl": "https://www.amazon.com/s?k=SpongeBob%20SquarePants%3A%20Titans%20of%20the%20Tide%20(Nintendo%20Switch%202)%20coupon",
       "image": "https://static.slickdealscdn.com/attachment/1/4/1/3/2/6/0/300x300/23125749.thumb",
       "coupon": {
@@ -2756,7 +2795,7 @@
         "label": null,
         "instructions": null
       },
-      "freeShipping": true,
+      "freeShipping": false,
       "prime": true,
       "wireless": false,
       "rgb": false,
@@ -2764,45 +2803,6 @@
       "publishedAt": "2026-12-30T14:11:50.000Z",
       "sources": [
         "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "dealnews-1u1oxs8",
-      "asin": null,
-      "hasDirectAsin": false,
-      "title": "Ghostblade",
-      "brand": "Otra marca",
-      "isKnownBrand": false,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "pc"
-      ],
-      "price": 28.84,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/s?k=Ghostblade&s=price-asc-rank",
-      "dealUrl": "https://www.dealnews.com/s313/Amazon/22551692.html?iref=rss-c191",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Ghostblade%20coupon",
-      "image": "https://d.dlnws.com/64599/1798671668-draftworks_img_g9opmdpfsbun5ifffpe.jpeg?h=250&w=177",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": true,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "For gamers who want a lightweight mouse with honeycomb shell construction for faster, less fatiguing swipes, this one runs $3.15 under the usual list price. Buy Now at Am",
-      "publishedAt": "2026-12-30T23:01:19.000Z",
-      "sources": [
-        "DealNews"
       ],
       "curatorPick": false
     },
@@ -2843,45 +2843,6 @@
       "sources": [
         "Slickdeals",
         "DealNews"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "amz-B0CXH14PPD",
-      "asin": "B0CXH14PPD",
-      "hasDirectAsin": true,
-      "title": "Razer BlackShark V2 X Wired PlayStation Gaming Headset, Black -",
-      "brand": "Razer",
-      "isKnownBrand": true,
-      "category": "audifonos",
-      "categoryLabel": "Headsets / Audio",
-      "platforms": [
-        "ps"
-      ],
-      "price": 28.99,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0CXH14PPD",
-      "dealUrl": "https://slickdeals.net/f/20532288-razer-blackshark-v2-x-wired-playstation-gaming-headset-black-28-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Razer%20BlackShark%20V2%20X%20Wired%20PlayStation%20Gaming%20Headset%2C%20Black%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/2/3/8/5/4/6/4/0/300x300/22931082.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": false,
-      "prime": false,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "https://www.amazon.com/dp/B0CXH14PPD https://www.amazon.com/dp/B0CXH14PPD",
-      "publishedAt": "2026-12-14T20:53:10.000Z",
-      "sources": [
-        "Slickdeals"
       ],
       "curatorPick": false
     },
@@ -3115,45 +3076,6 @@
       "rgb": false,
       "snippet": "Amazon [amazon.com] has *OCTOPATH TRAVELER 0 *(Nintendo Switch 2) for *$29.99*. *Shipping is free* with Prime or on $35+ orders. * Nintendo Switch 2 [amazon.com] * PlaySt",
       "publishedAt": "2026-12-27T22:37:10.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "amz-B0HHG6DYHY",
-      "asin": "B0HHG6DYHY",
-      "hasDirectAsin": true,
-      "title": "Metaphor: ReFantazio Launch Edition (Nintendo Switch 2) - $29.99 @ Amazon",
-      "brand": "Nintendo",
-      "isKnownBrand": true,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "switch"
-      ],
-      "price": 29.99,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0HHG6DYHY",
-      "dealUrl": "https://slickdeals.net/f/20595561-metaphor-refantazio-launch-edition-nintendo-switch-2-29-99-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Metaphor%3A%20ReFantazio%20Launch%20Edition%20(Nintendo%20Switch%202)%20-%20%40%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/9/4/6/5/6/8/300x300/23091258.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": true,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Free shipping with Prime https://www.amazon.com/gp/product...mid=&psc=1 Steelbook Edition is also on sale for $39.99 https://www.amazon.com/gp/product...mid=&psc=1 Free s",
-      "publishedAt": "2026-12-27T16:51:44.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -3945,6 +3867,45 @@
       "curatorPick": false
     },
     {
+      "id": "dealnews-1c0xso4",
+      "asin": null,
+      "hasDirectAsin": false,
+      "title": "High On Life PlayStation 5",
+      "brand": "PlayStation",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "ps"
+      ],
+      "price": 35.89,
+      "originalPrice": 40,
+      "discountPct": 10,
+      "savingsUsd": 4.11,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/s?k=High%20On%20Life%20PlayStation%205&s=price-asc-rank",
+      "dealUrl": "https://www.dealnews.com/s313/Amazon/22554037.html?iref=rss-c191",
+      "couponSearchUrl": "https://www.amazon.com/s?k=High%20On%20Life%20PlayStation%205%20coupon",
+      "image": "https://d.dlnws.com/64599/1798734655-draftworks_img_fg6cd0554q738cbndnp.jpeg?h=250&w=171",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": false,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Update: The price has changed to $35.89 since this was originally published. This first-person shooter from the creators of Rick and Morty leans heavily on comedic writin",
+      "publishedAt": "2026-12-31T16:31:08.000Z",
+      "sources": [
+        "DealNews"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "amz-B00PN9S6JU",
       "asin": "B00PN9S6JU",
       "hasDirectAsin": true,
@@ -4415,46 +4376,6 @@
       "curatorPick": false
     },
     {
-      "id": "amz-B0DR8S2DQY",
-      "asin": "B0DR8S2DQY",
-      "hasDirectAsin": true,
-      "title": "[Prime] 8Bitdo Ultimate 2 Wireless Controller for PC, Apple, Steam & Android, White",
-      "brand": "8BitDo",
-      "isKnownBrand": true,
-      "category": "mandos",
-      "categoryLabel": "Mandos / Controles",
-      "platforms": [
-        "pc"
-      ],
-      "price": 43.49,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0DR8S2DQY",
-      "dealUrl": "https://slickdeals.net/f/20514666-43-49-prime-8bitdo-ultimate-2-wireless-controller-for-pc-apple-steam-android-white-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=%5BPrime%5D%208Bitdo%20Ultimate%202%20Wireless%20Controller%20for%20PC%2C%20Apple%2C%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/2/9/8/1/5/7/1/1/300x300/22887657.thumb",
-      "coupon": {
-        "hasCoupon": true,
-        "type": "clip",
-        "code": null,
-        "label": "Cupón en página",
-        "instructions": "Activa la casilla del cupón en la página del producto en Amazon."
-      },
-      "freeShipping": true,
-      "prime": true,
-      "wireless": true,
-      "rgb": false,
-      "snippet": "Amazon.com has 8Bitdo Ultimate 2 Wireless Controller for PC, Apple, Steam & Android, White, TMR Joysticks, Hall/Tactile Triggers, 8Speed 2.4G, 1000Hz Polling Rate, Motion",
-      "publishedAt": "2026-12-11T11:00:51.000Z",
-      "sources": [
-        "Slickdeals",
-        "DealNews"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "amz-B0GTYV7BG5",
       "asin": "B0GTYV7BG5",
       "hasDirectAsin": true,
@@ -4488,6 +4409,45 @@
       "rgb": false,
       "snippet": "Amazon.com has 8Bitdo Ultimate 2 Wireless Controller for PC, Apple, Steam & Android, White | TMR Joysticks, Hall/Tactile Triggers, 8Speed 2.4G, 1000Hz Polling Rate, Motio",
       "publishedAt": "2026-12-20T08:35:54.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "amz-B0DR8S2DQY",
+      "asin": "B0DR8S2DQY",
+      "hasDirectAsin": true,
+      "title": "[Prime] 8Bitdo Ultimate 2 Wireless Controller for PC, Apple, Steam & Android, White",
+      "brand": "8BitDo",
+      "isKnownBrand": true,
+      "category": "mandos",
+      "categoryLabel": "Mandos / Controles",
+      "platforms": [
+        "pc"
+      ],
+      "price": 43.49,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0DR8S2DQY",
+      "dealUrl": "https://slickdeals.net/f/20514666-43-49-prime-8bitdo-ultimate-2-wireless-controller-for-pc-apple-steam-android-white-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=%5BPrime%5D%208Bitdo%20Ultimate%202%20Wireless%20Controller%20for%20PC%2C%20Apple%2C%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/2/9/8/1/5/7/1/1/300x300/22887657.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": false,
+      "prime": true,
+      "wireless": true,
+      "rgb": false,
+      "snippet": "Amazon.com has 8Bitdo Ultimate 2 Wireless Controller for PC, Apple, Steam & Android, White, TMR Joysticks, Hall/Tactile Triggers, 8Speed 2.4G, 1000Hz Polling Rate, Motion",
+      "publishedAt": "2026-12-11T11:00:51.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -4958,45 +4918,6 @@
       "rgb": false,
       "snippet": "This 007 First Light Specialist Edition for PS5 is $20 off at Amazon. The $50 price matches its all-time low on Amazon. The Specialist Edition is sold only at Amazon. Shi",
       "publishedAt": "2026-12-25T22:29:05.000Z",
-      "sources": [
-        "DealNews"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "dealnews-13np6ak",
-      "asin": null,
-      "hasDirectAsin": false,
-      "title": "Logitech G703 Lightspeed Wireless Gaming Mouse",
-      "brand": "Logitech G",
-      "isKnownBrand": true,
-      "category": "ratones",
-      "categoryLabel": "Mouses / Ratones",
-      "platforms": [
-        "pc"
-      ],
-      "price": 50,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/s?k=Logitech%20G703%20Lightspeed%20Wireless%20Gaming%20Mouse&s=price-asc-rank",
-      "dealUrl": "https://www.dealnews.com/Logitech-G703-Lightspeed-Wireless-Gaming-Mouse-for-50-free-shipping/22434277.html?iref=rss-c70",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Logitech%20G703%20Lightspeed%20Wireless%20Gaming%20Mouse%20coupon",
-      "image": "https://d.dlnws.com/64599/1795706989-product-trimmed.jpg?h=250&w=136",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": false,
-      "wireless": true,
-      "rgb": false,
-      "snippet": "This Logitech G703 Lightspeed wireless gaming mouse is $50, the lowest price at Amazon in the past year. Shipping is free. Buy Now at Amazon Features Wireless connection ",
-      "publishedAt": "2026-11-26T15:29:54.000Z",
       "sources": [
         "DealNews"
       ],
@@ -6327,45 +6248,6 @@
       "rgb": false,
       "snippet": "Amazon [amazon.com] has *MSI A850GLS MLG Edition, Fully Modular Compact Gaming 850W Power Supply, 80+ Gold, ATX 3.1 & PCIe 5.1* for *$99*. *Shipping is free*. amazon.com/",
       "publishedAt": "2026-12-30T12:38:24.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "amz-B0CW25XR5S",
-      "asin": "B0CW25XR5S",
-      "hasDirectAsin": true,
-      "title": "Razer Viper V3 Pro Wireless Gaming Mouse, White",
-      "brand": "Razer",
-      "isKnownBrand": true,
-      "category": "ratones",
-      "categoryLabel": "Mouses / Ratones",
-      "platforms": [
-        "pc"
-      ],
-      "price": 99,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0CW25XR5S",
-      "dealUrl": "https://slickdeals.net/f/20525628-99-00-razer-viper-v3-pro-wireless-gaming-mouse-white?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Razer%20Viper%20V3%20Pro%20Wireless%20Gaming%20Mouse%2C%20White%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/8/6/7/1/9/300x300/22914282.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": false,
-      "prime": false,
-      "wireless": true,
-      "rgb": false,
-      "snippet": "Amazon.com [amazon.com] has *Razer - Viper V3 Pro Ultra Lightweight Optical Gaming Mouse with 95 Hour Battery Life - 8k Polling Rate - Wireless - White* on sale for *$99.",
-      "publishedAt": "2026-12-13T16:59:11.000Z",
       "sources": [
         "Slickdeals"
       ],
