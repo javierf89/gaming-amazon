@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-31T00:54:50.929Z",
-  "totalDeals": 235,
+  "updatedAt": "2026-12-31T07:44:21.736Z",
+  "totalDeals": 236,
   "couponDeals": 10,
-  "directAsinDeals": 200,
+  "directAsinDeals": 199,
   "cheapestPrice": 4.99,
   "stats": {
     "minPrice": 4.99,
     "maxPrice": 2753,
     "byCategory": {
       "ratones": 27,
-      "teclados": 34,
+      "teclados": 33,
       "audifonos": 16,
       "monitores": 32,
       "mandos": 35,
-      "consolas": 45,
+      "consolas": 47,
       "componentes": 11,
       "pc_laptops": 2,
       "streaming": 16,
       "sillas": 17
     },
     "byPlatform": {
-      "pc": 184,
+      "pc": 185,
       "ps": 25,
       "xbox": 18,
       "switch": 29,
@@ -32,8 +32,8 @@
       "Nintendo": 20,
       "Redragon": 16,
       "Razer": 13,
-      "Otra marca": 21,
-      "Logitech G": 27,
+      "Otra marca": 23,
+      "Logitech G": 26,
       "Corsair": 14,
       "Turtle Beach": 18,
       "PlayStation": 18,
@@ -68,7 +68,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 1196
+      "ms": 1076
     },
     {
       "id": "sd_keyboard",
@@ -77,7 +77,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 878
+      "ms": 1092
     },
     {
       "id": "sd_mech_kb",
@@ -85,8 +85,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 6,
-      "ms": 904
+      "itemsKept": 5,
+      "ms": 1364
     },
     {
       "id": "sd_headset",
@@ -95,7 +95,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 1056
+      "ms": 1082
     },
     {
       "id": "sd_monitor",
@@ -104,7 +104,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 913
+      "ms": 1371
     },
     {
       "id": "sd_oled",
@@ -113,7 +113,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 964
+      "ms": 1201
     },
     {
       "id": "sd_controller",
@@ -122,7 +122,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 9,
-      "ms": 1263
+      "ms": 1190
     },
     {
       "id": "sd_ps5",
@@ -131,7 +131,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 12,
-      "ms": 1140
+      "ms": 1044
     },
     {
       "id": "sd_switch",
@@ -140,7 +140,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 14,
-      "ms": 953
+      "ms": 944
     },
     {
       "id": "sd_xbox",
@@ -149,7 +149,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 9,
-      "ms": 835
+      "ms": 879
     },
     {
       "id": "sd_chair",
@@ -158,7 +158,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 4,
-      "ms": 710
+      "ms": 858
     },
     {
       "id": "sd_ssd",
@@ -167,7 +167,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 3,
-      "ms": 1026
+      "ms": 1250
     },
     {
       "id": "sd_razer",
@@ -176,7 +176,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 14,
-      "ms": 949
+      "ms": 885
     },
     {
       "id": "sd_logitech_g",
@@ -185,7 +185,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 22,
-      "ms": 765
+      "ms": 827
     },
     {
       "id": "sd_corsair",
@@ -194,7 +194,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 872
+      "ms": 874
     },
     {
       "id": "sd_asus_rog",
@@ -203,7 +203,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 7,
-      "ms": 849
+      "ms": 881
     },
     {
       "id": "sd_steelseries",
@@ -212,7 +212,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 5,
-      "ms": 1100
+      "ms": 724
     },
     {
       "id": "sd_hyperx",
@@ -221,7 +221,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 6,
-      "ms": 752
+      "ms": 861
     },
     {
       "id": "sd_8bitdo",
@@ -230,7 +230,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 832
+      "ms": 815
     },
     {
       "id": "sd_turtle_beach",
@@ -239,7 +239,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 21,
-      "ms": 706
+      "ms": 788
     },
     {
       "id": "sd_redragon",
@@ -248,7 +248,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 19,
-      "ms": 632
+      "ms": 590
     },
     {
       "id": "sd_keychron",
@@ -257,7 +257,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 7,
-      "ms": 664
+      "ms": 696
     },
     {
       "id": "sd_elgato",
@@ -266,7 +266,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 627
+      "ms": 686
     },
     {
       "id": "sd_coupons",
@@ -275,16 +275,16 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 16,
-      "ms": 1021
+      "ms": 951
     },
     {
       "id": "dn_videogames",
       "label": "DN Videojuegos Amazon",
       "ok": true,
       "status": 200,
-      "itemsParsed": 21,
-      "itemsKept": 18,
-      "ms": 702
+      "itemsParsed": 23,
+      "itemsKept": 20,
+      "ms": 829
     },
     {
       "id": "dn_monitors",
@@ -293,16 +293,16 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 10,
-      "ms": 157
+      "ms": 611
     },
     {
       "id": "dn_input",
       "label": "DN Periféricos Amazon",
       "ok": true,
       "status": 200,
-      "itemsParsed": 21,
-      "itemsKept": 13,
-      "ms": 203
+      "itemsParsed": 20,
+      "itemsKept": 14,
+      "ms": 699
     }
   ],
   "deals": [
@@ -459,6 +459,45 @@
       "publishedAt": "2026-12-25T11:20:47.000Z",
       "sources": [
         "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "dealnews-16nsei4",
+      "asin": null,
+      "hasDirectAsin": false,
+      "title": "Kung Fu 2",
+      "brand": "Otra marca",
+      "isKnownBrand": false,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "pc"
+      ],
+      "price": 7.42,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/s?k=Kung%20Fu%202&s=price-asc-rank",
+      "dealUrl": "https://www.dealnews.com/s313/Amazon/22551687.html?iref=rss-c191",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Kung%20Fu%202%20coupon",
+      "image": "https://d.dlnws.com/64599/1798671645-draftworks_img_m6qv8atp2e848klabla.jpeg?h=250&w=174",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Fans of the first installment will want this for picking up the story where it left off, with the same blend of martial arts choreography and character drama that made th",
+      "publishedAt": "2026-12-30T23:00:56.000Z",
+      "sources": [
+        "DealNews"
       ],
       "curatorPick": false
     },
@@ -1010,45 +1049,6 @@
       "curatorPick": false
     },
     {
-      "id": "dealnews-15syoz8",
-      "asin": null,
-      "hasDirectAsin": false,
-      "title": "Heystop Joy-Con Grip & Steering Wheel 4-Pack for Nintendo Switch 2",
-      "brand": "Nintendo",
-      "isKnownBrand": true,
-      "category": "mandos",
-      "categoryLabel": "Mandos / Controles",
-      "platforms": [
-        "switch"
-      ],
-      "price": 15,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/s?k=Heystop%20Joy-Con%20Grip%20%26%20Steering%20Wheel%204-Pack%20for%20Nintendo&s=price-asc-rank",
-      "dealUrl": "https://www.dealnews.com/Heystop-Joy-Con-Grip-Steering-Wheel-4-Pack-for-Nintendo-Switch-2-for-15-free-shipping-w-Prime/22545596.html?iref=rss-c191",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Heystop%20Joy-Con%20Grip%20%26%20Steering%20Wheel%204-Pack%20for%20Nintendo%20coupon",
-      "image": "https://d.dlnws.com/64599/1798477255-61errzuqnkl.jpg?h=250&w=250",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": true,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "This HEYSTOP Nintendo Switch 2 accessory set is $5 off, matching the lowest price from any seller on Amazon over the past year. The pack covers two players with two Joy-C",
-      "publishedAt": "2026-12-28T17:01:40.000Z",
-      "sources": [
-        "DealNews"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "amz-B09FDCBW6W",
       "asin": "B09FDCBW6W",
       "hasDirectAsin": true,
@@ -1162,6 +1162,45 @@
       "publishedAt": "2026-12-28T12:41:27.000Z",
       "sources": [
         "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "dealnews-1j5hd11",
+      "asin": null,
+      "hasDirectAsin": false,
+      "title": "Heystop Joy-Con Grip & Steering Wheel 4-Pack for Nintendo Switch 2",
+      "brand": "Nintendo",
+      "isKnownBrand": true,
+      "category": "mandos",
+      "categoryLabel": "Mandos / Controles",
+      "platforms": [
+        "switch"
+      ],
+      "price": 15.99,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/s?k=Heystop%20Joy-Con%20Grip%20%26%20Steering%20Wheel%204-Pack%20for%20Nintendo&s=price-asc-rank",
+      "dealUrl": "https://www.dealnews.com/Heystop-Joy-Con-Grip-Steering-Wheel-4-Pack-for-Nintendo-Switch-2-for-16-free-shipping-w-Prime/22545596.html?iref=rss-c191",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Heystop%20Joy-Con%20Grip%20%26%20Steering%20Wheel%204-Pack%20for%20Nintendo%20coupon",
+      "image": "https://d.dlnws.com/64599/1798477255-61errzuqnkl.jpg?h=250&w=250",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Update: The price has changed to $15.99 since this was originally published. This HEYSTOP Nintendo Switch 2 accessory set is $5 off, matching the lowest price from any se",
+      "publishedAt": "2026-12-28T17:01:40.000Z",
+      "sources": [
+        "DealNews"
       ],
       "curatorPick": false
     },
@@ -2725,6 +2764,45 @@
       "publishedAt": "2026-12-30T14:11:50.000Z",
       "sources": [
         "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "dealnews-1u1oxs8",
+      "asin": null,
+      "hasDirectAsin": false,
+      "title": "Ghostblade",
+      "brand": "Otra marca",
+      "isKnownBrand": false,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "pc"
+      ],
+      "price": 28.84,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/s?k=Ghostblade&s=price-asc-rank",
+      "dealUrl": "https://www.dealnews.com/s313/Amazon/22551692.html?iref=rss-c191",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Ghostblade%20coupon",
+      "image": "https://d.dlnws.com/64599/1798671668-draftworks_img_g9opmdpfsbun5ifffpe.jpeg?h=250&w=177",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "For gamers who want a lightweight mouse with honeycomb shell construction for faster, less fatiguing swipes, this one runs $3.15 under the usual list price. Buy Now at Am",
+      "publishedAt": "2026-12-30T23:01:19.000Z",
+      "sources": [
+        "DealNews"
       ],
       "curatorPick": false
     },
@@ -5592,45 +5670,6 @@
       "curatorPick": false
     },
     {
-      "id": "amz-B0D1DN9GR2",
-      "asin": "B0D1DN9GR2",
-      "hasDirectAsin": true,
-      "title": "Logitech G515 LIGHTSPEED TKL Wireless Mechanical Tactile Keyboard, Brown Switches, White",
-      "brand": "Logitech G",
-      "isKnownBrand": true,
-      "category": "teclados",
-      "categoryLabel": "Teclados",
-      "platforms": [
-        "pc"
-      ],
-      "price": 74.99,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0D1DN9GR2",
-      "dealUrl": "https://slickdeals.net/f/20591577-74-99-logitech-g515-lightspeed-tkl-wireless-mechanical-tactile-keyboard-brown-switches-white?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Logitech%20G515%20LIGHTSPEED%20TKL%20Wireless%20Mechanical%20Tactile%20Keyboard%2C%20Brown%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/8/6/7/1/9/300x300/23083230.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": false,
-      "prime": false,
-      "wireless": true,
-      "rgb": false,
-      "snippet": "Amazon.com [amazon.com] has *Logitech G515 LIGHTSPEED TKL Wireless Gaming Keyboard (White, Tactile)* on sale for *$74.99*. Amazon.com [ amazon.com ] has Logitech G515 LIG",
-      "publishedAt": "2026-12-26T15:53:48.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "amz-B0G3FRBM2Y",
       "asin": "B0G3FRBM2Y",
       "hasDirectAsin": true,
@@ -8015,6 +8054,46 @@
       "curatorPick": false
     },
     {
+      "id": "amz-B07RL8H55Z",
+      "asin": "B07RL8H55Z",
+      "hasDirectAsin": true,
+      "title": "Elgato Stream Deck XL 32-Key Studio Controller",
+      "brand": "Elgato",
+      "isKnownBrand": true,
+      "category": "streaming",
+      "categoryLabel": "Streaming y Captura",
+      "platforms": [
+        "pc"
+      ],
+      "price": 199.99,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B07RL8H55Z",
+      "dealUrl": "https://slickdeals.net/f/20341683-elgato-stream-deck-xl-advanced-studio-controller-32-keys-instantly-trigger-unlimited-actions-powerful-integrations-visual-feedback-199-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Elgato%20Stream%20Deck%20XL%20Advanced%20Studio%20Controller%2C%2032%20Keys%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/1/1/1/4/0/3/1/6/300x300/22446963.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": false,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Elgato Stream Deck XL Advanced Studio Controller, 32 Keys [amazon.com] $199.99 Instantly trigger unlimited actions, Powerful integrations, Visual feedback, Custom icon pa",
+      "publishedAt": "2026-12-30T22:40:56.000Z",
+      "sources": [
+        "Slickdeals",
+        "DealNews"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "amz-B0FDMJ8VVV",
       "asin": "B0FDMJ8VVV",
       "hasDirectAsin": true,
@@ -8049,45 +8128,6 @@
       "rgb": false,
       "snippet": "Turtle Beach VelocityOne Race KD3 Direct Drive Force Feedback Racing Wheel & Pedals for Xbox Series ... [amazon.com] $199.99 Turtle Beach VelocityOne Race KD3 Direct Driv",
       "publishedAt": "2026-11-27T11:24:42.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "amz-B07RL8H55Z",
-      "asin": "B07RL8H55Z",
-      "hasDirectAsin": true,
-      "title": "Elgato Stream Deck XL Advanced Studio Controller, 32 Keys | Instantly trigger unlimited actions, Powerful integrations, Visual feedback",
-      "brand": "Elgato",
-      "isKnownBrand": true,
-      "category": "streaming",
-      "categoryLabel": "Streaming y Captura",
-      "platforms": [
-        "pc"
-      ],
-      "price": 199.99,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B07RL8H55Z",
-      "dealUrl": "https://slickdeals.net/f/20341683-elgato-stream-deck-xl-advanced-studio-controller-32-keys-instantly-trigger-unlimited-actions-powerful-integrations-visual-feedback-199-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Elgato%20Stream%20Deck%20XL%20Advanced%20Studio%20Controller%2C%2032%20Keys%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/1/1/1/4/0/3/1/6/300x300/22446963.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": false,
-      "prime": false,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Elgato Stream Deck XL Advanced Studio Controller, 32 Keys [amazon.com] $199.99 Instantly trigger unlimited actions, Powerful integrations, Visual feedback, Custom icon pa",
-      "publishedAt": "2026-11-19T09:44:31.000Z",
       "sources": [
         "Slickdeals"
       ],
