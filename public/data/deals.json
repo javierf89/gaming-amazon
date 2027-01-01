@@ -1,29 +1,29 @@
 {
-  "updatedAt": "2027-01-01T03:33:39.340Z",
-  "totalDeals": 232,
-  "couponDeals": 8,
-  "directAsinDeals": 193,
+  "updatedAt": "2027-01-01T12:14:47.809Z",
+  "totalDeals": 233,
+  "couponDeals": 9,
+  "directAsinDeals": 197,
   "cheapestPrice": 6.99,
   "stats": {
     "minPrice": 6.99,
     "maxPrice": 2753,
     "byCategory": {
       "ratones": 25,
-      "teclados": 33,
+      "teclados": 32,
       "audifonos": 15,
-      "monitores": 31,
-      "mandos": 35,
+      "monitores": 32,
+      "mandos": 34,
       "consolas": 48,
-      "componentes": 11,
+      "componentes": 13,
       "pc_laptops": 2,
       "streaming": 16,
       "sillas": 16
     },
     "byPlatform": {
-      "pc": 181,
-      "ps": 25,
-      "xbox": 19,
-      "switch": 29,
+      "pc": 182,
+      "ps": 26,
+      "xbox": 18,
+      "switch": 30,
       "handheld": 1,
       "vr": 0
     },
@@ -31,18 +31,18 @@
       "Nintendo": 20,
       "Redragon": 16,
       "Razer": 10,
-      "Otra marca": 23,
+      "Otra marca": 22,
       "Logitech G": 25,
       "Corsair": 14,
       "Turtle Beach": 18,
-      "PlayStation": 19,
+      "PlayStation": 20,
       "Logitech": 5,
       "MSI": 4,
-      "Xbox": 9,
+      "Xbox": 8,
       "8BitDo": 12,
       "HyperX": 5,
       "Glorious": 1,
-      "ASUS ROG / TUF": 7,
+      "ASUS ROG / TUF": 8,
       "Keychron": 7,
       "Elgato": 9,
       "Gigabyte / AORUS": 1,
@@ -50,15 +50,15 @@
       "SteelSeries": 4,
       "GTPLAYER": 1,
       "SCUF": 1,
+      "LG UltraGear": 5,
       "Goplus": 1,
       "RESPAWN": 1,
       "AOC": 2,
-      "LG UltraGear": 4,
       "Acer": 1,
       "Alienware / Dell": 1
     },
     "couponCodeCount": 3,
-    "couponClipCount": 5
+    "couponClipCount": 6
   },
   "sources": [
     {
@@ -68,7 +68,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 1290
+      "ms": 1146
     },
     {
       "id": "sd_keyboard",
@@ -77,7 +77,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 1083
+      "ms": 931
     },
     {
       "id": "sd_mech_kb",
@@ -86,7 +86,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 5,
-      "ms": 1091
+      "ms": 1039
     },
     {
       "id": "sd_headset",
@@ -95,7 +95,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 1115
+      "ms": 1073
     },
     {
       "id": "sd_monitor",
@@ -104,7 +104,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 12,
-      "ms": 1150
+      "ms": 873
     },
     {
       "id": "sd_oled",
@@ -113,7 +113,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 12,
-      "ms": 1309
+      "ms": 1100
     },
     {
       "id": "sd_controller",
@@ -121,8 +121,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 8,
-      "ms": 1051
+      "itemsKept": 7,
+      "ms": 1143
     },
     {
       "id": "sd_ps5",
@@ -130,8 +130,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 12,
-      "ms": 1031
+      "itemsKept": 14,
+      "ms": 1091
     },
     {
       "id": "sd_switch",
@@ -139,8 +139,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 14,
-      "ms": 1133
+      "itemsKept": 15,
+      "ms": 1053
     },
     {
       "id": "sd_xbox",
@@ -149,7 +149,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 8,
-      "ms": 979
+      "ms": 961
     },
     {
       "id": "sd_chair",
@@ -158,7 +158,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 4,
-      "ms": 1000
+      "ms": 976
     },
     {
       "id": "sd_ssd",
@@ -166,8 +166,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 3,
-      "ms": 1072
+      "itemsKept": 4,
+      "ms": 1033
     },
     {
       "id": "sd_razer",
@@ -176,7 +176,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 12,
-      "ms": 983
+      "ms": 982
     },
     {
       "id": "sd_logitech_g",
@@ -185,7 +185,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 22,
-      "ms": 885
+      "ms": 774
     },
     {
       "id": "sd_corsair",
@@ -194,7 +194,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 1015
+      "ms": 972
     },
     {
       "id": "sd_asus_rog",
@@ -203,7 +203,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 6,
-      "ms": 1378
+      "ms": 1021
     },
     {
       "id": "sd_steelseries",
@@ -212,7 +212,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 5,
-      "ms": 851
+      "ms": 873
     },
     {
       "id": "sd_hyperx",
@@ -221,7 +221,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 6,
-      "ms": 853
+      "ms": 906
     },
     {
       "id": "sd_8bitdo",
@@ -230,7 +230,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 902
+      "ms": 914
     },
     {
       "id": "sd_turtle_beach",
@@ -239,7 +239,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 21,
-      "ms": 760
+      "ms": 811
     },
     {
       "id": "sd_redragon",
@@ -248,7 +248,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 19,
-      "ms": 1041
+      "ms": 753
     },
     {
       "id": "sd_keychron",
@@ -257,7 +257,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 7,
-      "ms": 934
+      "ms": 773
     },
     {
       "id": "sd_elgato",
@@ -266,7 +266,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 729
+      "ms": 656
     },
     {
       "id": "sd_coupons",
@@ -274,17 +274,17 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 14,
-      "ms": 1096
+      "itemsKept": 13,
+      "ms": 1070
     },
     {
       "id": "dn_videogames",
       "label": "DN Videojuegos Amazon",
       "ok": true,
       "status": 200,
-      "itemsParsed": 25,
-      "itemsKept": 22,
-      "ms": 727
+      "itemsParsed": 23,
+      "itemsKept": 20,
+      "ms": 713
     },
     {
       "id": "dn_monitors",
@@ -293,16 +293,16 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 10,
-      "ms": 426
+      "ms": 230
     },
     {
       "id": "dn_input",
       "label": "DN Periféricos Amazon",
       "ok": true,
       "status": 200,
-      "itemsParsed": 21,
-      "itemsKept": 14,
-      "ms": 428
+      "itemsParsed": 20,
+      "itemsKept": 13,
+      "ms": 362
     }
   ],
   "deals": [
@@ -1167,6 +1167,45 @@
       "curatorPick": false
     },
     {
+      "id": "amz-B0HCJ2FB7M",
+      "asin": "B0HCJ2FB7M",
+      "hasDirectAsin": true,
+      "title": "Prime Members: ORICO Magnetic M.2 NVMe SSD Enclosure w/ PD 100W Charging Port & 10Gbps Transfer",
+      "brand": "Otra marca",
+      "isKnownBrand": false,
+      "category": "componentes",
+      "categoryLabel": "Componentes y SSD",
+      "platforms": [
+        "pc"
+      ],
+      "price": 16.23,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0HCJ2FB7M",
+      "dealUrl": "https://slickdeals.net/f/20615253-prime-members-orico-magnetic-m-2-nvme-ssd-enclosure-w-pd-100w-charging-port-10gbps-transfer-16-23-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Prime%20Members%3A%20ORICO%20Magnetic%20M.2%20NVMe%20SSD%20Enclosure%20w%2F%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/4/0/4/0/3/4/4/300x300/23145594.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "ORICO Direct US Store via Amazon [amazon.com] has for *Prime Members*: *ORICO Magnetic M.2 NVMe SSD Enclosure w/ PD 100W Charging Port & 10Gbps Transfer (AP42P)* on sale ",
+      "publishedAt": "2027-01-01T10:03:19.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "amz-B0FMRP3D1M",
       "asin": "B0FMRP3D1M",
       "hasDirectAsin": true,
@@ -1402,10 +1441,10 @@
       "curatorPick": false
     },
     {
-      "id": "dealnews-1bc7rdv",
-      "asin": null,
-      "hasDirectAsin": false,
-      "title": "Hori Piranha Plant Camera for Nintendo Switch 2",
+      "id": "amz-B0F3YXTMPF",
+      "asin": "B0F3YXTMPF",
+      "hasDirectAsin": true,
+      "title": "RDS Game Traveler Deluxe Licensed Travel Case for Nintendo Switch / Switch 2 / OLED (NS230)",
       "brand": "Nintendo",
       "isKnownBrand": true,
       "category": "consolas",
@@ -1413,15 +1452,15 @@
       "platforms": [
         "switch"
       ],
-      "price": 19,
+      "price": 18.99,
       "originalPrice": null,
       "discountPct": null,
       "savingsUsd": 0,
       "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/s?k=Hori%20Piranha%20Plant%20Camera%20for%20Nintendo%20Switch%202&s=price-asc-rank",
-      "dealUrl": "https://www.dealnews.com/Hori-Piranha-Plant-Camera-for-Nintendo-Switch-2-for-19-free-shipping-w-Prime/22548417.html?iref=rss-c191",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Hori%20Piranha%20Plant%20Camera%20for%20Nintendo%20Switch%202%20coupon",
-      "image": "https://d.dlnws.com/64599/1798550372-61bqinej9ql.jpg?h=250&w=250",
+      "amazonUrl": "https://www.amazon.com/dp/B0F3YXTMPF",
+      "dealUrl": "https://slickdeals.net/f/20615064-rds-game-traveler-deluxe-licensed-travel-case-for-nintendo-switch-switch-2-oled-ns230-18-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=RDS%20Game%20Traveler%20Deluxe%20Licensed%20Travel%20Case%20for%20Nintendo%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/23144562.thumb",
       "coupon": {
         "hasCoupon": false,
         "type": "none",
@@ -1429,14 +1468,14 @@
         "label": null,
         "instructions": null
       },
-      "freeShipping": true,
+      "freeShipping": false,
       "prime": true,
       "wireless": false,
       "rgb": false,
-      "snippet": "At $19, this Hori Piranha Plant camera matches its all-time low price at Amazon. (It is $21 off its regular price.) It has a flexible neck and a mouth that can open and c",
-      "publishedAt": "2026-12-29T13:19:38.000Z",
+      "snippet": "Amazon [amazon.com] has *RDS Game Traveler Deluxe Licensed Travel Case for Nintendo Switch / Switch 2 / OLED (NS230, Black)* for *$18.99*. *Shipping is free* w/ Prime or ",
+      "publishedAt": "2027-01-01T09:14:25.000Z",
       "sources": [
-        "DealNews"
+        "Slickdeals"
       ],
       "curatorPick": false
     },
@@ -1519,6 +1558,85 @@
       "curatorPick": false
     },
     {
+      "id": "amz-B0D4B6TLW6",
+      "asin": "B0D4B6TLW6",
+      "hasDirectAsin": true,
+      "title": "Assassin's Creed Shadows Standard Edition for PS5",
+      "brand": "PlayStation",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "ps"
+      ],
+      "price": 19.99,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0D4B6TLW6",
+      "dealUrl": "https://slickdeals.net/f/20615184-assassin-s-creed-shadows-standard-edition-for-ps5-19-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Assassin's%20Creed%20Shadows%20Standard%20Edition%20for%20PS5%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/23145321.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": false,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Amazon [amazon.com] has *Assassin's Creed Shadows Standard Edition for PS5* for *$19.99*. *Shipping is free* w/ Prime or on $35+ orders. That's about the same price as a ",
+      "publishedAt": "2027-01-01T09:30:19.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "amz-B0FJYHNRRY",
+      "asin": "B0FJYHNRRY",
+      "hasDirectAsin": true,
+      "title": "Hello Kitty Island Adventure (Nintendo Switch or PS5)",
+      "brand": "PlayStation",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "ps",
+        "switch"
+      ],
+      "price": 19.99,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0FJYHNRRY",
+      "dealUrl": "https://slickdeals.net/f/20615085-hello-kitty-island-adventure-nintendo-switch-or-ps5-19-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Hello%20Kitty%20Island%20Adventure%20(Nintendo%20Switch%20or%20PS5)%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/23144643.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": false,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Amazon [amazon.com] has *Hello Kitty Island Adventure (Nintendo Switch, Standard Edition)* for *$19.99*. *Shipping is free* w/ Prime or on $35+ orders. That's about the s",
+      "publishedAt": "2027-01-01T09:16:16.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "amz-B0GKHFVYYX",
       "asin": "B0GKHFVYYX",
       "hasDirectAsin": true,
@@ -1552,84 +1670,6 @@
       "rgb": false,
       "snippet": "Amazon [amazon.com] has *Disney Afternoon Collection (Nintendo Switch)* for *$19.99*. *Shipping is free* w/ Prime or on $35+ orders. That's about the same price as the re",
       "publishedAt": "2026-12-31T10:03:07.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "amz-B0G3B4JP19",
-      "asin": "B0G3B4JP19",
-      "hasDirectAsin": true,
-      "title": "Star Wars: Dark Forces Remaster (Nintendo Switch) - $19.99 @ Amazon",
-      "brand": "Nintendo",
-      "isKnownBrand": true,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "switch"
-      ],
-      "price": 19.99,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0G3B4JP19",
-      "dealUrl": "https://slickdeals.net/f/20597151-star-wars-dark-forces-remaster-nintendo-switch-19-99-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Star%20Wars%3A%20Dark%20Forces%20Remaster%20(Nintendo%20Switch)%20-%20%40%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/9/4/6/5/6/8/300x300/23095248.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": true,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Free shipping with Prime https://www.amazon.com/gp/product...mid=&psc=1 Free shipping with Prime https://www.amazon.com/gp/product...mid=& psc=1",
-      "publishedAt": "2026-12-28T02:46:26.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "amz-B0F65YTY6B",
-      "asin": "B0F65YTY6B",
-      "hasDirectAsin": true,
-      "title": "$19.99 AMAZON Puyo Puyo Tetris 2S - Nintendo Switch 2",
-      "brand": "Nintendo",
-      "isKnownBrand": true,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "switch"
-      ],
-      "price": 19.99,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0F65YTY6B",
-      "dealUrl": "https://slickdeals.net/f/20596140-19-99-amazon-puyo-puyo-tetris-2s-nintendo-switch-2?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Puyo%20Puyo%20Tetris%202S%20-%20Nintendo%20Switch%202%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/1/2/8/0/9/4/300x300/23092650.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": false,
-      "prime": false,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "https://www.amazon.com/dp/B0F65YTY6B?lv https://www.amazon.com/dp/B0F65YTY6B?lv",
-      "publishedAt": "2026-12-27T20:36:04.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -1870,6 +1910,45 @@
       "curatorPick": false
     },
     {
+      "id": "dealnews-srui9s",
+      "asin": null,
+      "hasDirectAsin": false,
+      "title": "Just Dance Decades of Hits Limited Edition for Nintendo Switch",
+      "brand": "Nintendo",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "switch"
+      ],
+      "price": 20,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/s?k=Just%20Dance%20Decades%20of%20Hits%20Limited%20Edition%20for%20Nintendo&s=price-asc-rank",
+      "dealUrl": "https://www.dealnews.com/products/Ubisoft/Just-Dance-Decades-of-Hits-Limited-Edition-for-Nintendo-Switch/524411.html?iref=rss-c191",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Just%20Dance%20Decades%20of%20Hits%20Limited%20Edition%20for%20Nintendo%20coupon",
+      "image": "https://d.dlnws.com/64599/1796724400-81fxluexpbl.jpg?h=250&w=154",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "At Amazon, get Just Dance Decades of Hits Limited Edition for Nintendo Switch for $20. It's the best price we could find by $3. Shipping is free for Prime members. Buy No",
+      "publishedAt": "2026-12-08T10:06:46.000Z",
+      "sources": [
+        "DealNews"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "amz-B0GMGKPBMG",
       "asin": "B0GMGKPBMG",
       "hasDirectAsin": true,
@@ -2026,6 +2105,45 @@
       "curatorPick": false
     },
     {
+      "id": "amz-B0GZ4K5NBQ",
+      "asin": "B0GZ4K5NBQ",
+      "hasDirectAsin": true,
+      "title": "[AC] $23.99 | Hello Kitty Party Land Day 1 Edition (Nintendo Switch 2)",
+      "brand": "Nintendo",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "switch"
+      ],
+      "price": 23.99,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0GZ4K5NBQ",
+      "dealUrl": "https://slickdeals.net/f/20614953-ac-23-99-hello-kitty-party-land-day-1-edition-nintendo-switch-2-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=%5BAC%5D%20Hello%20Kitty%20Party%20Land%20Day%201%20Edition%20(Nintendo%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/1/1/7/1/5/2/7/300x300/23144268.thumb",
+      "coupon": {
+        "hasCoupon": true,
+        "type": "clip",
+        "code": null,
+        "label": "Cupón en página",
+        "instructions": "Activa la casilla del cupón en la página del producto en Amazon."
+      },
+      "freeShipping": false,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Amazon [amazon.com] has *Hello Kitty Party Land Day 1 Edition *(Nintendo Switch 2) for $29.99 - $6.00 when you 'clip' the coupon on product page = *$23.99*. *Shipping is ",
+      "publishedAt": "2027-01-01T08:22:34.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "amz-B00P5AMT7M",
       "asin": "B00P5AMT7M",
       "hasDirectAsin": true,
@@ -2137,45 +2255,6 @@
       "rgb": false,
       "snippet": "Redragon Official via Amazon [amazon.com] has for *Prime Members*: *Redragon K671 Wired Red Switch Mechanical Gaming Keyboard w/ PBT Keycaps* on sale for *$23.99*. *Shipp",
       "publishedAt": "2026-10-07T17:50:35.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "amz-B0F65ZBSXY",
-      "asin": "B0F65ZBSXY",
-      "hasDirectAsin": true,
-      "title": "Yakuza 0: Director’s Cut (Nintendo Switch 2 Game-Key Card)",
-      "brand": "Nintendo",
-      "isKnownBrand": true,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "switch"
-      ],
-      "price": 24.03,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0F65ZBSXY",
-      "dealUrl": "https://slickdeals.net/f/20599029-yakuza-0-director-s-cut-nintendo-switch-2-game-key-card-24-03-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Yakuza%200%3A%20Director%E2%80%99s%20Cut%20(Nintendo%20Switch%202%20Game-Key%20Card)%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/1/4/1/3/2/6/0/300x300/23100066.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": true,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Amazon [amazon.com] has *Yakuza 0: Director's Cut *(Nintendo Switch 2 Game-Key Card) for *$24.03*. *Shipping is free* with Prime or on $35+ Amazon [ amazon.com ] has Yaku",
-      "publishedAt": "2026-12-28T14:15:15.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -2495,6 +2574,45 @@
       "curatorPick": false
     },
     {
+      "id": "dealnews-c8kodl",
+      "asin": null,
+      "hasDirectAsin": false,
+      "title": "PJ Masks Power Heroes: Mighty Alliance Xbox Game",
+      "brand": "Xbox",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "xbox"
+      ],
+      "price": 26.52,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/s?k=PJ%20Masks%20Power%20Heroes%3A%20Mighty%20Alliance%20Xbox%20Game&s=price-asc-rank",
+      "dealUrl": "https://www.dealnews.com/s313/Amazon/22554366.html?iref=rss-c191",
+      "couponSearchUrl": "https://www.amazon.com/s?k=PJ%20Masks%20Power%20Heroes%3A%20Mighty%20Alliance%20Xbox%20Game%20coupon",
+      "image": "https://d.dlnws.com/64599/1798749967-draftworks_img_vqj0b6rint6v7hgafpo.jpeg?h=250&w=184",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Update: The price has dropped to $26.52 since this was originally published. Young PJ Masks fans will get the most out of this one, especially kids who already know the c",
+      "publishedAt": "2026-12-31T20:46:17.000Z",
+      "sources": [
+        "DealNews"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "dealnews-hraht1",
       "asin": null,
       "hasDirectAsin": false,
@@ -2569,45 +2687,6 @@
       "publishedAt": "2026-11-19T19:22:02.000Z",
       "sources": [
         "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "dealnews-c8kodl",
-      "asin": null,
-      "hasDirectAsin": false,
-      "title": "PJ Masks Power Heroes: Mighty Alliance Xbox Game",
-      "brand": "Xbox",
-      "isKnownBrand": true,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "xbox"
-      ],
-      "price": 27.61,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/s?k=PJ%20Masks%20Power%20Heroes%3A%20Mighty%20Alliance%20Xbox%20Game&s=price-asc-rank",
-      "dealUrl": "https://www.dealnews.com/s313/Amazon/22554366.html?iref=rss-c191",
-      "couponSearchUrl": "https://www.amazon.com/s?k=PJ%20Masks%20Power%20Heroes%3A%20Mighty%20Alliance%20Xbox%20Game%20coupon",
-      "image": "https://d.dlnws.com/64599/1798749967-draftworks_img_vqj0b6rint6v7hgafpo.jpeg?h=250&w=184",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": true,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Young PJ Masks fans will get the most out of this one, especially kids who already know the characters and want to team up with friends in co-op missions. Buy Now at Amaz",
-      "publishedAt": "2026-12-31T20:46:17.000Z",
-      "sources": [
-        "DealNews"
       ],
       "curatorPick": false
     },
@@ -2848,6 +2927,45 @@
       "curatorPick": false
     },
     {
+      "id": "amz-B0HJ6Z12K2",
+      "asin": "B0HJ6Z12K2",
+      "hasDirectAsin": true,
+      "title": "Modern Sonic Collection (Nintendo Switch)",
+      "brand": "Nintendo",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "switch"
+      ],
+      "price": 29.97,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0HJ6Z12K2",
+      "dealUrl": "https://slickdeals.net/f/20615235-modern-sonic-collection-nintendo-switch-29-97-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Modern%20Sonic%20Collection%20(Nintendo%20Switch)%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/4/0/4/0/3/4/4/300x300/23145528.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Amazon [amazon.com] has *Modern Sonic Collection (Switch)* on sale for *$29.97*. Shipping is free w/ Prime or on orders $35+. * *Includes:* * Sonic Forces (Nintendo Switc",
+      "publishedAt": "2027-01-01T09:56:42.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "amz-B0H8ND688Y",
       "asin": "B0H8ND688Y",
       "hasDirectAsin": true,
@@ -2959,45 +3077,6 @@
       "rgb": false,
       "snippet": "MyGolfGuru via Amazon [amazon.com] has *VGN S99 99-Key Tri-Mode Wireless Mechanical Gaming Keyboard (Various)* on sale for $59.99 - 50% off w/ code S99V98 = *$29.99*. *Sh",
       "publishedAt": "2026-12-28T19:40:02.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "amz-B0FKNKZBSS",
-      "asin": "B0FKNKZBSS",
-      "hasDirectAsin": true,
-      "title": "OCTOPATH TRAVELER 0 (Nintendo Switch 2)",
-      "brand": "Nintendo",
-      "isKnownBrand": true,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "switch"
-      ],
-      "price": 29.99,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0FKNKZBSS",
-      "dealUrl": "https://slickdeals.net/f/20596521-29-99-octopath-traveler-0-nintendo-switch-2-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=OCTOPATH%20TRAVELER%200%20(Nintendo%20Switch%202)%20at%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/1/1/7/1/5/2/7/300x300/23093544.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": false,
-      "prime": true,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Amazon [amazon.com] has *OCTOPATH TRAVELER 0 *(Nintendo Switch 2) for *$29.99*. *Shipping is free* with Prime or on $35+ orders. * Nintendo Switch 2 [amazon.com] * PlaySt",
-      "publishedAt": "2026-12-27T22:37:10.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -3550,45 +3629,6 @@
       "publishedAt": "2026-09-30T23:45:02.000Z",
       "sources": [
         "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "dealnews-1whhje0",
-      "asin": null,
-      "hasDirectAsin": false,
-      "title": "Assassin's Creed Shadows Limited Edition for Xbox Series X",
-      "brand": "Xbox",
-      "isKnownBrand": true,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "xbox"
-      ],
-      "price": 32.35,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/s?k=Assassin's%20Creed%20Shadows%20Limited%20Edition%20for%20Xbox%20Series%20X&s=price-asc-rank",
-      "dealUrl": "https://www.dealnews.com/s313/Amazon/22553429.html?iref=rss-c191",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Assassin's%20Creed%20Shadows%20Limited%20Edition%20for%20Xbox%20Series%20X%20coupon",
-      "image": "https://d.dlnws.com/64599/1798701353-draftworks_img_glclj884fkkibjfdnlg.jpeg?h=250&w=184",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": true,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Set in feudal Japan with dual protagonists, this one's worth a look if you're into open-world historical action games with stealth and samurai combat options, and it's cu",
-      "publishedAt": "2026-12-31T07:16:04.000Z",
-      "sources": [
-        "DealNews"
       ],
       "curatorPick": false
     },
@@ -4259,6 +4299,45 @@
       "curatorPick": false
     },
     {
+      "id": "amz-B0G6QNXFG8",
+      "asin": "B0G6QNXFG8",
+      "hasDirectAsin": true,
+      "title": "LEGO Batman: Legacy of the Dark Knight - Nintendo Switch 2 (Various Options)",
+      "brand": "Nintendo",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "switch"
+      ],
+      "price": 41.99,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0G6QNXFG8",
+      "dealUrl": "https://slickdeals.net/f/20615049-lego-batman-legacy-of-the-dark-knight-nintendo-switch-2-various-options-41-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=LEGO%20Batman%3A%20Legacy%20of%20the%20Dark%20Knight%20-%20Nintendo%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/23144511.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": false,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Amazon [amazon.com] has *LEGO Batman: Legacy of the Dark Knight - Nintendo Switch 2 (Standard Edition)* for *$41.99*. *Shipping is free* w/ Prime or on $35+ orders. That'",
+      "publishedAt": "2027-01-01T09:11:10.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "dealnews-13zplue",
       "asin": null,
       "hasDirectAsin": false,
@@ -4646,45 +4725,6 @@
       "publishedAt": "2026-12-26T10:42:25.000Z",
       "sources": [
         "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "dealnews-1kv9iav",
-      "asin": null,
-      "hasDirectAsin": false,
-      "title": "ACA NEOGEO Selection Vol. 1",
-      "brand": "Otra marca",
-      "isKnownBrand": false,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "pc"
-      ],
-      "price": 49.99,
-      "originalPrice": 53,
-      "discountPct": 6,
-      "savingsUsd": 3.01,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/s?k=ACA%20NEOGEO%20Selection%20Vol.%201&s=price-asc-rank",
-      "dealUrl": "https://www.dealnews.com/s313/Amazon/22553491.html?iref=rss-c191",
-      "couponSearchUrl": "https://www.amazon.com/s?k=ACA%20NEOGEO%20Selection%20Vol.%201%20coupon",
-      "image": "https://d.dlnws.com/64599/1798706739-draftworks_img_4glpp7i5objn5bbllag.jpeg?h=250&w=155",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": false,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "This bundle packs multiple classic NEOGEO arcade titles into one collection, which suits anyone who grew up on that hardware or wants a stack of retro games without hunti",
-      "publishedAt": "2026-12-31T08:45:49.000Z",
-      "sources": [
-        "DealNews"
       ],
       "curatorPick": false
     },
@@ -6724,45 +6764,6 @@
       "curatorPick": false
     },
     {
-      "id": "dealnews-jphlyh",
-      "asin": null,
-      "hasDirectAsin": false,
-      "title": "GravaStar Mercury K1 75% Wireless Mechanical Gaming Keyboard",
-      "brand": "Otra marca",
-      "isKnownBrand": false,
-      "category": "teclados",
-      "categoryLabel": "Teclados",
-      "platforms": [
-        "pc"
-      ],
-      "price": 125.95,
-      "originalPrice": 149.95,
-      "discountPct": 16,
-      "savingsUsd": 24,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/s?k=GravaStar%20Mercury%20K1%2075%25%20Wireless%20Mechanical%20Gaming%20Keyboard&s=price-asc-rank",
-      "dealUrl": "https://www.dealnews.com/s313/Amazon/22556100.html?iref=rss-c70",
-      "couponSearchUrl": "https://www.amazon.com/s?k=GravaStar%20Mercury%20K1%2075%25%20Wireless%20Mechanical%20Gaming%20Keyboard%20coupon",
-      "image": "https://d.dlnws.com/64599/1798772993-draftworks_img_bgpp7e29ltsd9accdmn.jpeg?h=250&w=250",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": false,
-      "wireless": true,
-      "rgb": false,
-      "snippet": "Gamers who want a keyboard that looks as distinctive as it types will appreciate the Mercury K1's sci-fi-inspired design paired with hot-swappable mechanical switches, an",
-      "publishedAt": "2027-01-01T03:10:00.000Z",
-      "sources": [
-        "DealNews"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "amz-B0DB1XBRBK",
       "asin": "B0DB1XBRBK",
       "hasDirectAsin": true,
@@ -6796,45 +6797,6 @@
       "rgb": false,
       "snippet": "The price is also the same on Best Buy and BH Photo. These are normally $219-249. The Clicky version is now 129.00 https://www.amazon.com/dp/B0DB1XB...title&th=1 The pric",
       "publishedAt": "2026-12-21T18:00:07.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "amz-B0DSQQ1P8D",
-      "asin": "B0DSQQ1P8D",
-      "hasDirectAsin": true,
-      "title": "Amazon *Open Box Like New* PlayStation DualSense Edge Wireless Controller - Midnight Black",
-      "brand": "PlayStation",
-      "isKnownBrand": true,
-      "category": "mandos",
-      "categoryLabel": "Mandos / Controles",
-      "platforms": [
-        "ps"
-      ],
-      "price": 129.35,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0DSQQ1P8D",
-      "dealUrl": "https://slickdeals.net/f/20563404-amazon-open-box-like-new-playstation-dualsense-edge-wireless-controller-midnight-black-129-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Open%20Box%20Like%20New%20PlayStation%20DualSense%20Edge%20Wireless%20Controller%20coupon",
-      "image": null,
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": false,
-      "prime": false,
-      "wireless": true,
-      "rgb": false,
-      "snippet": "Used but a good price for a like new open box. https://www.amazon.com/gp/product...53NWQ&th=1 Used but a good price for a like new open box. https://www.amazon.com/gp/pro",
-      "publishedAt": "2026-12-20T14:35:04.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -7226,6 +7188,45 @@
       "rgb": true,
       "snippet": "Amazon has the Keychron P6 Ultra 8K on sale for those looking for a wireless, hot-swappable, full-sized, mechanical keyboard with RGB backlighting, aluminum frame, and/or",
       "publishedAt": "2026-09-07T23:22:05.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "amz-B0F8PR49WV",
+      "asin": "B0F8PR49WV",
+      "hasDirectAsin": true,
+      "title": "ASUS Z790 MAX Gaming WIFI7 Intel Z790 (LGA 1700) ATX Motherboard",
+      "brand": "ASUS ROG / TUF",
+      "isKnownBrand": true,
+      "category": "componentes",
+      "categoryLabel": "Componentes y SSD",
+      "platforms": [
+        "pc"
+      ],
+      "price": 149.99,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0F8PR49WV",
+      "dealUrl": "https://slickdeals.net/f/20614923-149-99-asus-z790-max-gaming-wifi7-intel-z790-lga-1700-atx-motherboard-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=ASUS%20Z790%20MAX%20Gaming%20WIFI7%20Intel%20Z790%20(LGA%201700)%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/1/1/7/1/5/2/7/300x300/23144196.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": false,
+      "prime": false,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Amazon [amazon.com] has *ASUS Z790 MAX Gaming WIFI7 Intel Z790 *(LGA 1700) ATX Motherboard for *$149.99*. *Shipping is free*. amazon.com/dp/B0F8PR49WV [amazon.com] Please",
+      "publishedAt": "2027-01-01T08:16:02.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -7657,6 +7658,45 @@
       "rgb": true,
       "snippet": "https://www.bestbuy.com/product/s...J3GTVPQWWX Also available at amazon https://www.amazon.com/SteelSerie...154&sr=1-1 https://www.bestbuy.com/product/s...J3GTVPQWWX Also",
       "publishedAt": "2026-12-25T11:58:33.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "amz-B0FLLKY158",
+      "asin": "B0FLLKY158",
+      "hasDirectAsin": true,
+      "title": "LG UltraGear 32G600A-B 32\" QHD 180Hz Curved Gaming Monitor",
+      "brand": "LG UltraGear",
+      "isKnownBrand": true,
+      "category": "monitores",
+      "categoryLabel": "Monitores",
+      "platforms": [
+        "pc"
+      ],
+      "price": 179,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0FLLKY158",
+      "dealUrl": "https://slickdeals.net/f/20615178-lg-ultragear-32g600a-b-32-qhd-180hz-curved-gaming-monitor-179-00?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=LG%20UltraGear%2032G600A-B%2032%22%20QHD%20180Hz%20Curved%20Gaming%20Monitor%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/23145294.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": false,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Amazon [amazon.com] has *LG UltraGear 32G600A-B 32\" QHD 180Hz Curved Gaming Monitor* for *$179.00*. *Shipping is free* w/ Prime or on $35+ orders. That's about the same p",
+      "publishedAt": "2027-01-01T09:29:52.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -8928,7 +8968,7 @@
       "platforms": [
         "pc"
       ],
-      "price": 769.26,
+      "price": 745.99,
       "originalPrice": null,
       "discountPct": null,
       "savingsUsd": 0,
@@ -8948,7 +8988,7 @@
       "prime": false,
       "wireless": false,
       "rgb": false,
-      "snippet": "Update: The price has dropped to $769.26 since this was originally published. Samsung's 49\" Odyssey OLED G9 gaming monitor is $500 off at Amazon. That puts it $122 below ",
+      "snippet": "Update: The price has dropped to $745.99 since this was originally published. Samsung's 49\" Odyssey OLED G9 gaming monitor is $500 off at Amazon. That puts it $122 below ",
       "publishedAt": "2026-12-27T15:14:10.000Z",
       "sources": [
         "DealNews"
