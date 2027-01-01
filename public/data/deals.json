@@ -1,61 +1,62 @@
 {
-  "updatedAt": "2027-01-01T12:14:47.809Z",
-  "totalDeals": 233,
+  "updatedAt": "2027-01-01T20:41:59.186Z",
+  "totalDeals": 224,
   "couponDeals": 9,
-  "directAsinDeals": 197,
+  "directAsinDeals": 188,
   "cheapestPrice": 6.99,
   "stats": {
     "minPrice": 6.99,
-    "maxPrice": 2753,
+    "maxPrice": 4499.99,
     "byCategory": {
-      "ratones": 25,
+      "ratones": 24,
       "teclados": 32,
       "audifonos": 15,
-      "monitores": 32,
+      "monitores": 29,
       "mandos": 34,
-      "consolas": 48,
-      "componentes": 13,
+      "consolas": 46,
+      "componentes": 11,
       "pc_laptops": 2,
       "streaming": 16,
-      "sillas": 16
+      "sillas": 15
     },
     "byPlatform": {
-      "pc": 182,
-      "ps": 26,
+      "pc": 173,
+      "ps": 27,
       "xbox": 18,
-      "switch": 30,
+      "switch": 29,
       "handheld": 1,
       "vr": 0
     },
     "byBrand": {
-      "Nintendo": 20,
+      "Nintendo": 19,
       "Redragon": 16,
       "Razer": 10,
-      "Otra marca": 22,
-      "Logitech G": 25,
+      "Otra marca": 17,
+      "Logitech G": 24,
       "Corsair": 14,
+      "PlayStation": 21,
       "Turtle Beach": 18,
-      "PlayStation": 20,
-      "Logitech": 5,
       "MSI": 4,
       "Xbox": 8,
       "8BitDo": 12,
       "HyperX": 5,
+      "Logitech": 4,
       "Glorious": 1,
       "ASUS ROG / TUF": 8,
       "Keychron": 7,
       "Elgato": 9,
       "Gigabyte / AORUS": 1,
-      "Samsung": 11,
+      "Samsung": 10,
       "SteelSeries": 4,
       "GTPLAYER": 1,
       "SCUF": 1,
-      "LG UltraGear": 5,
+      "LG UltraGear": 3,
       "Goplus": 1,
       "RESPAWN": 1,
       "AOC": 2,
       "Acer": 1,
-      "Alienware / Dell": 1
+      "Alienware / Dell": 1,
+      "AMD": 1
     },
     "couponCodeCount": 3,
     "couponClipCount": 6
@@ -68,7 +69,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 1146
+      "ms": 792
     },
     {
       "id": "sd_keyboard",
@@ -76,8 +77,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 13,
-      "ms": 931
+      "itemsKept": 12,
+      "ms": 720
     },
     {
       "id": "sd_mech_kb",
@@ -85,8 +86,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 5,
-      "ms": 1039
+      "itemsKept": 4,
+      "ms": 798
     },
     {
       "id": "sd_headset",
@@ -95,7 +96,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 1073
+      "ms": 740
     },
     {
       "id": "sd_monitor",
@@ -103,8 +104,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 12,
-      "ms": 873
+      "itemsKept": 11,
+      "ms": 730
     },
     {
       "id": "sd_oled",
@@ -112,8 +113,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 12,
-      "ms": 1100
+      "itemsKept": 11,
+      "ms": 828
     },
     {
       "id": "sd_controller",
@@ -122,7 +123,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 7,
-      "ms": 1143
+      "ms": 766
     },
     {
       "id": "sd_ps5",
@@ -130,8 +131,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 14,
-      "ms": 1091
+      "itemsKept": 13,
+      "ms": 761
     },
     {
       "id": "sd_switch",
@@ -139,8 +140,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 15,
-      "ms": 1053
+      "itemsKept": 14,
+      "ms": 700
     },
     {
       "id": "sd_xbox",
@@ -148,8 +149,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 8,
-      "ms": 961
+      "itemsKept": 7,
+      "ms": 688
     },
     {
       "id": "sd_chair",
@@ -158,7 +159,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 4,
-      "ms": 976
+      "ms": 683
     },
     {
       "id": "sd_ssd",
@@ -166,8 +167,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 4,
-      "ms": 1033
+      "itemsKept": 3,
+      "ms": 797
     },
     {
       "id": "sd_razer",
@@ -175,8 +176,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 12,
-      "ms": 982
+      "itemsKept": 13,
+      "ms": 650
     },
     {
       "id": "sd_logitech_g",
@@ -185,7 +186,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 22,
-      "ms": 774
+      "ms": 565
     },
     {
       "id": "sd_corsair",
@@ -194,7 +195,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 972
+      "ms": 756
     },
     {
       "id": "sd_asus_rog",
@@ -203,7 +204,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 6,
-      "ms": 1021
+      "ms": 634
     },
     {
       "id": "sd_steelseries",
@@ -211,8 +212,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 5,
-      "ms": 873
+      "itemsKept": 4,
+      "ms": 767
     },
     {
       "id": "sd_hyperx",
@@ -221,7 +222,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 6,
-      "ms": 906
+      "ms": 860
     },
     {
       "id": "sd_8bitdo",
@@ -230,7 +231,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 914
+      "ms": 633
     },
     {
       "id": "sd_turtle_beach",
@@ -239,7 +240,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 21,
-      "ms": 811
+      "ms": 605
     },
     {
       "id": "sd_redragon",
@@ -248,7 +249,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 19,
-      "ms": 753
+      "ms": 541
     },
     {
       "id": "sd_keychron",
@@ -257,7 +258,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 7,
-      "ms": 773
+      "ms": 525
     },
     {
       "id": "sd_elgato",
@@ -266,7 +267,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 656
+      "ms": 446
     },
     {
       "id": "sd_coupons",
@@ -275,16 +276,16 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 1070
+      "ms": 1023
     },
     {
       "id": "dn_videogames",
       "label": "DN Videojuegos Amazon",
       "ok": true,
       "status": 200,
-      "itemsParsed": 23,
+      "itemsParsed": 24,
       "itemsKept": 20,
-      "ms": 713
+      "ms": 721
     },
     {
       "id": "dn_monitors",
@@ -293,7 +294,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 10,
-      "ms": 230
+      "ms": 548
     },
     {
       "id": "dn_input",
@@ -302,7 +303,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 13,
-      "ms": 362
+      "ms": 536
     }
   ],
   "deals": [
@@ -580,45 +581,6 @@
       "curatorPick": false
     },
     {
-      "id": "dealnews-1k4nadi",
-      "asin": null,
-      "hasDirectAsin": false,
-      "title": "Just Sing!",
-      "brand": "Otra marca",
-      "isKnownBrand": false,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "pc"
-      ],
-      "price": 12.02,
-      "originalPrice": 12.89,
-      "discountPct": 7,
-      "savingsUsd": 0.87,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/s?k=Just%20Sing!&s=price-asc-rank",
-      "dealUrl": "https://www.dealnews.com/s313/Amazon/22554048.html?iref=rss-c191",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Just%20Sing!%20coupon",
-      "image": "https://d.dlnws.com/64599/1798735557-draftworks_img_ijrdhkf225nvebfnjdd.jpeg?h=250&w=250",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": true,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Update: The price has dropped to $12.02 since this was originally published. Karaoke fans without a console will like this one since it skips the hardware entirely and ru",
-      "publishedAt": "2026-12-31T16:46:08.000Z",
-      "sources": [
-        "DealNews"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "amz-B01798VS4C",
       "asin": "B01798VS4C",
       "hasDirectAsin": true,
@@ -658,6 +620,45 @@
       "curatorPick": false
     },
     {
+      "id": "dealnews-1kil2c6",
+      "asin": null,
+      "hasDirectAsin": false,
+      "title": "Resident Evil 2 for PlayStation 5",
+      "brand": "PlayStation",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "ps"
+      ],
+      "price": 13,
+      "originalPrice": 30.23,
+      "discountPct": 57,
+      "savingsUsd": 17.23,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/s?k=Resident%20Evil%202%20for%20PlayStation%205&s=price-asc-rank",
+      "dealUrl": "https://www.dealnews.com/Resident-Evil-2-for-Play-Station-5-for-13-free-shipping-w-Prime/22462361.html?iref=rss-c191",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Resident%20Evil%202%20for%20PlayStation%205%20coupon",
+      "image": "https://d.dlnws.com/64599/1796307831-81w7dlvxvdl.jpg?h=250&w=216",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "At Amazon, Resident Evil 2 for PlayStation 5 is 57% off. The PS5 version adds a higher frame rate, ray tracing, and DualSense haptic feedback. Shipping is free for Prime ",
+      "publishedAt": "2026-12-03T14:23:57.000Z",
+      "sources": [
+        "DealNews"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "amz-B094Q1GJSD",
       "asin": "B094Q1GJSD",
       "hasDirectAsin": true,
@@ -675,9 +676,9 @@
       "savingsUsd": 16.64,
       "currency": "USD",
       "amazonUrl": "https://www.amazon.com/dp/B094Q1GJSD",
-      "dealUrl": "https://slickdeals.net/f/20611626-razer-deathadder-essential-wired-optical-gaming-mouse-mercury-white-13-79-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "dealUrl": "https://slickdeals.net/f/20616198-razer-deathadder-essential-wired-optical-gaming-mouse-mercury-white-13-79-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
       "couponSearchUrl": "https://www.amazon.com/s?k=Razer%20DeathAdder%20Essential%20Wired%20Optical%20Gaming%20Mouse%20(Mercury%20White)%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/1/4/1/3/2/6/0/300x300/23135943.thumb",
+      "image": "https://static.slickdealscdn.com/attachment/1/4/1/3/2/6/0/300x300/23148003.thumb",
       "coupon": {
         "hasCoupon": false,
         "type": "none",
@@ -690,7 +691,7 @@
       "wireless": false,
       "rgb": false,
       "snippet": "Amazon [amazon.com] has *Razer DeathAdder Essential Wired Optical Gaming Mouse *(Mercury White) for *$13.79*. *Shipping is free* with Prime or on $35+ Amazon [ amazon.com",
-      "publishedAt": "2026-12-31T17:02:04.000Z",
+      "publishedAt": "2027-01-01T15:12:35.000Z",
       "sources": [
         "Slickdeals",
         "DealNews"
@@ -770,45 +771,6 @@
       "rgb": false,
       "snippet": "Amazon [amazon.com] has *Sonic Frontiers (PS5)* on sale for *$14.99*. Shipping is free w/ Prime or on orders $35+. Amazon [ amazon.com ] has Sonic Frontiers (PS5) on sale",
       "publishedAt": "2026-12-27T08:19:06.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "amz-B0BHMKVF1P",
-      "asin": "B0BHMKVF1P",
-      "hasDirectAsin": true,
-      "title": "Logitech G640 Large Cloth Gaming Mouse Pad, Non-Slip Mouse Mat - Black, 15.8L x 18.1W inches",
-      "brand": "Logitech",
-      "isKnownBrand": true,
-      "category": "sillas",
-      "categoryLabel": "Sillas y Setup",
-      "platforms": [
-        "pc"
-      ],
-      "price": 14.99,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0BHMKVF1P",
-      "dealUrl": "https://slickdeals.net/f/20554806-14-99-logitech-g640-large-cloth-gaming-mouse-pad-non-slip-mouse-mat-black-15-8l-x-18-1w-inches-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Logitech%20G640%20Large%20Cloth%20Gaming%20Mouse%20Pad%2C%20Non-Slip%20Mouse%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/2/9/8/1/5/7/1/1/300x300/22990947.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": false,
-      "prime": true,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Amazon.com has Logitech G640 Large Cloth Gaming Mouse Pad, Non-Slip Mouse Mat - Black | Mousepad is optimized for gaming sensors with moderate surface friction, consisten",
-      "publishedAt": "2026-12-18T15:10:43.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -2417,45 +2379,6 @@
       "curatorPick": false
     },
     {
-      "id": "amz-B0F666K47N",
-      "asin": "B0F666K47N",
-      "hasDirectAsin": true,
-      "title": "Raidou: Remastered – The Mystery of the Soulless Army Launch Edition - Nintendo Switch 2Raidou: Remastered – The Mystery of the Soulless Army Launch Edition - Switch 2",
-      "brand": "Nintendo",
-      "isKnownBrand": true,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "switch"
-      ],
-      "price": 24.99,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0F666K47N",
-      "dealUrl": "https://slickdeals.net/f/20601348-raidou-remastered-the-mystery-of-the-soulless-army-launch-edition-nintendo-switch-2raidou-remastered-the-mystery-of-the-soulless-army-launch-edition-switch-2-24-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Raidou%3A%20Remastered%20%E2%80%93%20The%20Mystery%20of%20the%20Soulless%20Army%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/3/0/2/2/8/9/3/1/300x300/23135334.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": false,
-      "prime": false,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "https://www.amazon.com/dp/B0F666K47N https://www.amazon.com/dp/B0F666K47N",
-      "publishedAt": "2026-12-29T00:21:15.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "amz-B0F9B79WBR",
       "asin": "B0F9B79WBR",
       "hasDirectAsin": true,
@@ -2585,7 +2508,7 @@
       "platforms": [
         "xbox"
       ],
-      "price": 26.52,
+      "price": 26.23,
       "originalPrice": null,
       "discountPct": null,
       "savingsUsd": 0,
@@ -2605,7 +2528,7 @@
       "prime": true,
       "wireless": false,
       "rgb": false,
-      "snippet": "Update: The price has dropped to $26.52 since this was originally published. Young PJ Masks fans will get the most out of this one, especially kids who already know the c",
+      "snippet": "Update: The price has dropped to $26.23 since this was originally published. Young PJ Masks fans will get the most out of this one, especially kids who already know the c",
       "publishedAt": "2026-12-31T20:46:17.000Z",
       "sources": [
         "DealNews"
@@ -2882,45 +2805,6 @@
       "rgb": false,
       "snippet": "*Amazon* [amazon.com] has *Turtle Beach Atlas 200 Wired Gaming Headset w/ Flip-to-Mute Mic (White)* on sale for *$29*. Shipping is free w/ Prime or on orders $35+. *Compi",
       "publishedAt": "2026-11-25T21:57:37.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "amz-B0CB3HWPZD",
-      "asin": "B0CB3HWPZD",
-      "hasDirectAsin": true,
-      "title": "Amazon - DOCKCASE Pocket M.2 2230 NVMe SSD Enclosure (Black) -",
-      "brand": "Otra marca",
-      "isKnownBrand": false,
-      "category": "componentes",
-      "categoryLabel": "Componentes y SSD",
-      "platforms": [
-        "pc"
-      ],
-      "price": 29.24,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0CB3HWPZD",
-      "dealUrl": "https://slickdeals.net/f/20604753-amazon-dockcase-pocket-m-2-2230-nvme-ssd-enclosure-black-29-24?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=-%20DOCKCASE%20Pocket%20M.2%202230%20NVMe%20SSD%20Enclosure%20-%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/2/8/9/8/9/5/2/300x300/23116293.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": false,
-      "prime": false,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Amazon has DOCKCASE Pocket M.2 2230 NVMe SSD Enclosure,Support 3s PLP Prevents Write Data Loss,USB 3.2 Gen 2 Type-C (10 Gbps), fits NVMe PCIe, Exclusive to Size 2230,Supp",
-      "publishedAt": "2026-12-29T18:58:50.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -3829,45 +3713,6 @@
       "curatorPick": false
     },
     {
-      "id": "dealnews-1c0xso4",
-      "asin": null,
-      "hasDirectAsin": false,
-      "title": "High On Life PlayStation 5",
-      "brand": "PlayStation",
-      "isKnownBrand": true,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "ps"
-      ],
-      "price": 35.96,
-      "originalPrice": 40,
-      "discountPct": 10,
-      "savingsUsd": 4.04,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/s?k=High%20On%20Life%20PlayStation%205&s=price-asc-rank",
-      "dealUrl": "https://www.dealnews.com/s313/Amazon/22554037.html?iref=rss-c191",
-      "couponSearchUrl": "https://www.amazon.com/s?k=High%20On%20Life%20PlayStation%205%20coupon",
-      "image": "https://d.dlnws.com/64599/1798734655-draftworks_img_fg6cd0554q738cbndnp.jpeg?h=250&w=171",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": false,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Update: The price has changed to $35.96 since this was originally published. This first-person shooter from the creators of Rick and Morty leans heavily on comedic writin",
-      "publishedAt": "2026-12-31T16:31:08.000Z",
-      "sources": [
-        "DealNews"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "amz-B00PN9S6JU",
       "asin": "B00PN9S6JU",
       "hasDirectAsin": true,
@@ -3982,6 +3827,84 @@
       "publishedAt": "2026-12-21T20:33:30.000Z",
       "sources": [
         "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "dealnews-1xc3cpc",
+      "asin": null,
+      "hasDirectAsin": false,
+      "title": "Anima Gate of Memories I and II Remaster PlayStation 5",
+      "brand": "PlayStation",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "ps"
+      ],
+      "price": 39.99,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/s?k=Anima%20Gate%20of%20Memories%20I%20and%20II%20Remaster%20PlayStation&s=price-asc-rank",
+      "dealUrl": "https://www.dealnews.com/s313/Amazon/22556866.html?iref=rss-c191",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Anima%20Gate%20of%20Memories%20I%20and%20II%20Remaster%20PlayStation%20coupon",
+      "image": "https://d.dlnws.com/64599/1798814748-draftworks_img_vsvea2ttv6aj3lebgho.jpeg?h=250&w=171",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": false,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Fans of action RPGs with a deep character-switching combat system will find plenty to dig into here, since both entries let you swap between two playable characters mid-f",
+      "publishedAt": "2027-01-01T14:45:58.000Z",
+      "sources": [
+        "DealNews"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "dealnews-5p7wlq",
+      "asin": null,
+      "hasDirectAsin": false,
+      "title": "Martha Is Dead PlayStation 5",
+      "brand": "PlayStation",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "ps"
+      ],
+      "price": 39.99,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/s?k=Martha%20Is%20Dead%20PlayStation%205&s=price-asc-rank",
+      "dealUrl": "https://www.dealnews.com/s313/Amazon/22556666.html?iref=rss-c191",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Martha%20Is%20Dead%20PlayStation%205%20coupon",
+      "image": "https://d.dlnws.com/64599/1798805779-draftworks_img_bomt8mdi169nddpldbk.jpeg?h=250&w=250",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": false,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Worth a look if you're into slow-burn psychological horror rather than jump scares, since the story leans on wartime Italy's unsettling atmosphere and folklore to get und",
+      "publishedAt": "2027-01-01T12:16:30.000Z",
+      "sources": [
+        "DealNews"
       ],
       "curatorPick": false
     },
@@ -4684,45 +4607,6 @@
       "rgb": true,
       "snippet": "Use promocode 1N7T009R at checkout for discount. * Hot-Swappable Pre-Lubed Linear Switches, Zero-Delay Tri-Mode, 11-Layer Dampening, Creamy Keyboard with Thocky Sound, 88",
       "publishedAt": "2026-12-29T14:13:45.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "amz-B0H3X9XS4Z",
-      "asin": "B0H3X9XS4Z",
-      "hasDirectAsin": true,
-      "title": "The Blood Of Dawnwalker - PS5 (Physical)",
-      "brand": "PlayStation",
-      "isKnownBrand": true,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "ps"
-      ],
-      "price": 48,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0H3X9XS4Z",
-      "dealUrl": "https://slickdeals.net/f/20590881-the-blood-of-dawnwalker-ps5-physical-48?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=The%20Blood%20Of%20Dawnwalker%20-%20PS5%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/2/7/7/2/6/4/6/300x300/23081946.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": false,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Free shipping available https://www.amazon.com/dp/B0H3X9XS4Z Free shipping available https://www.amazon.com/dp/B0H3X9XS4Z",
-      "publishedAt": "2026-12-26T10:42:25.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -6529,45 +6413,6 @@
       "curatorPick": false
     },
     {
-      "id": "amz-B0D8MYCLN2",
-      "asin": "B0D8MYCLN2",
-      "hasDirectAsin": true,
-      "title": "Logitech G502 X Wired Gaming Mouse & G515 TKL Wired Compact Gaming Keyboard Bundle (White)",
-      "brand": "Logitech G",
-      "isKnownBrand": true,
-      "category": "ratones",
-      "categoryLabel": "Mouses / Ratones",
-      "platforms": [
-        "pc"
-      ],
-      "price": 114.98,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0D8MYCLN2",
-      "dealUrl": "https://slickdeals.net/f/20530536-logitech-g502-x-wired-gaming-mouse-g515-tkl-wired-compact-gaming-keyboard-bundle-white-114-98-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Logitech%20G502%20X%20Wired%20Gaming%20Mouse%20%26%20G515%20TKL%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/1/7/2/2/9/6/4/300x300/22926222.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": false,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Amazon [amazon.com] has *Logitech G502 X Wired Gaming Mouse & G515 TKL Wired Compact Gaming Keyboard Bundle (White)* on sale for *$114.98*. *Shipping is free*. Amazon [ a",
-      "publishedAt": "2026-12-14T15:43:57.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "amz-B0FFXZ9XQ4",
       "asin": "B0FFXZ9XQ4",
       "hasDirectAsin": true,
@@ -7077,45 +6922,6 @@
       "curatorPick": false
     },
     {
-      "id": "amz-B0F2T9J4GY",
-      "asin": "B0F2T9J4GY",
-      "hasDirectAsin": true,
-      "title": "SANSUI 27 Inch WQHD 2560X1440 Curved Gaming Monitor 170Hz MPRT HDMI2.0, DP1.4,Freesync,Curved 1500R,10 Bit, 4000:1 Contrast Ratio,132% sRGB,HDR(ES-G27C1Q DP Cable Incl.)",
-      "brand": "Otra marca",
-      "isKnownBrand": false,
-      "category": "monitores",
-      "categoryLabel": "Monitores",
-      "platforms": [
-        "pc"
-      ],
-      "price": 139.99,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0F2T9J4GY",
-      "dealUrl": "https://slickdeals.net/f/20592276-sansui-27-inch-wqhd-2560x1440-curved-gaming-monitor-170hz-mprt-hdmi2-0-dp1-4-freesync-curved-1500r-10-bit-4000-1-contrast-ratio-132-srgb-hdr-es-g27c1q-dp-cable-incl-139-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=SANSUI%2027%20Inch%20WQHD%202560X1440%20Curved%20Gaming%20Monitor%20170Hz%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/6/2/0/0/0/9/300x300/23084391.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": false,
-      "prime": false,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Amazon has SANSUI 27 Inch WQHD 2560X1440 Curved Gaming Monitor for $139.99 https://www.amazon.com/dp/B0F2T9J4GY? Amazon has SANSUI 27 Inch WQHD 2560X1440 Curved Gaming Mo",
-      "publishedAt": "2026-12-26T20:36:09.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "amz-B0DGQMDKH3",
       "asin": "B0DGQMDKH3",
       "hasDirectAsin": true,
@@ -7469,45 +7275,6 @@
       "curatorPick": false
     },
     {
-      "id": "amz-B0G1DZ7WN8",
-      "asin": "B0G1DZ7WN8",
-      "hasDirectAsin": true,
-      "title": "Samsung 27” Odyssey G5 (G50F) Series QHD Gaming Monitor 180Hz Refresh Rate, Fast IPS Panel, HDR10, NVIDIA G-Sync Compatible, AMD FreeSync™ (LS27FG502ENXZA)",
-      "brand": "Samsung",
-      "isKnownBrand": true,
-      "category": "monitores",
-      "categoryLabel": "Monitores",
-      "platforms": [
-        "pc"
-      ],
-      "price": 159.99,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0G1DZ7WN8",
-      "dealUrl": "https://slickdeals.net/f/20592252-samsung-27-odyssey-g5-g50f-series-qhd-gaming-monitor-180hz-refresh-rate-fast-ips-panel-hdr10-nvidia-g-sync-compatible-amd-freesync-ls27fg502enxza-159-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Samsung%2027%E2%80%9D%20Odyssey%20G5%20(G50F)%20Series%20QHD%20Gaming%20Monitor%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/6/2/0/0/0/9/300x300/23084352.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": false,
-      "prime": false,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Amazon has Samsung 27” Odyssey G5 (G50F) Series QHD Gaming Monitor for $159.99 https://www.amazon.com/dp/B0G1DZ7WN8? Amazon has Samsung 27\" Odyssey G5 (G50F) Series QHD G",
-      "publishedAt": "2026-12-26T20:30:23.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "amz-B0HGR8VZT6",
       "asin": "B0HGR8VZT6",
       "hasDirectAsin": true,
@@ -7628,7 +7395,7 @@
       "id": "amz-B0D4RKYZJ5",
       "asin": "B0D4RKYZJ5",
       "hasDirectAsin": true,
-      "title": "SteelSeries Apex Pro Gen 3 OmniPoint 3.0 RGB Gaming Keyboard w/ Adjustable Actuation & Rapid Trigger",
+      "title": "$161.99 SteelSeries Apex Pro Gen 3 Full Size Wired Magnetic Hall Effect OmniPoint Adjustable Gaming Keyboard with Rapid Tap - Black",
       "brand": "SteelSeries",
       "isKnownBrand": true,
       "category": "teclados",
@@ -7655,7 +7422,7 @@
       "freeShipping": false,
       "prime": false,
       "wireless": false,
-      "rgb": true,
+      "rgb": false,
       "snippet": "https://www.bestbuy.com/product/s...J3GTVPQWWX Also available at amazon https://www.amazon.com/SteelSerie...154&sr=1-1 https://www.bestbuy.com/product/s...J3GTVPQWWX Also",
       "publishedAt": "2026-12-25T11:58:33.000Z",
       "sources": [
@@ -8450,45 +8217,6 @@
       "curatorPick": false
     },
     {
-      "id": "dealnews-qha0ga",
-      "asin": null,
-      "hasDirectAsin": false,
-      "title": "Arcade Classics WWE Ultra Series Arcade Machine",
-      "brand": "Otra marca",
-      "isKnownBrand": false,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "pc"
-      ],
-      "price": 300,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/s?k=Arcade%20Classics%20WWE%20Ultra%20Series%20Arcade%20Machine&s=price-asc-rank",
-      "dealUrl": "https://www.dealnews.com/Arcade-Classics-WWE-Ultra-Series-Arcade-Machine-for-300-free-shipping/22512041.html?iref=rss-c191",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Arcade%20Classics%20WWE%20Ultra%20Series%20Arcade%20Machine%20coupon",
-      "image": "https://d.dlnws.com/64599/1797498646-product-trimmed.jpg?h=250&w=122",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": false,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "This Arcade Classics WWE Ultra Series arcade machine is $250 off at $300. That's the all-time low at Amazon and the best deal now by $50. The cabinet has a 17\" screen, du",
-      "publishedAt": "2026-12-17T09:10:53.000Z",
-      "sources": [
-        "DealNews"
-      ],
-      "curatorPick": true
-    },
-    {
       "id": "amz-B0GF7XJ5QS",
       "asin": "B0GF7XJ5QS",
       "hasDirectAsin": true,
@@ -8779,9 +8507,9 @@
       "savingsUsd": 0,
       "currency": "USD",
       "amazonUrl": "https://www.amazon.com/dp/B0F6724X5N",
-      "dealUrl": "https://slickdeals.net/f/20594172-alienware-34-aw3425dw-3440x1440-240hz-qd-oled-curved-gaming-monitor-559-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Alienware%2034%22%20AW3425DW%203440x1440%20240Hz%20QD-OLED%20Curved%20Gaming%20Monitor%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/23088417.thumb",
+      "dealUrl": "https://slickdeals.net/f/20615577-559-99-34-alienware-aw3425dw-240hz-3440x1440-ultrawide-qd-oled-curved-gaming-monitor-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=34%22%20Alienware%20AW3425DW%20240Hz%203440x1440%20Ultrawide%20QD-OLED%20Curved%20Gaming%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/1/1/7/1/5/2/7/300x300/23146455.thumb",
       "coupon": {
         "hasCoupon": false,
         "type": "none",
@@ -8793,8 +8521,8 @@
       "prime": true,
       "wireless": false,
       "rgb": false,
-      "snippet": "Amazon [amazon.com] has *Alienware 34\" AW3425DW 3440x1440 240Hz QD-OLED Curved Gaming Monitor* for *$559.99*. *Shipping is free* w/ Prime or on $35+ orders. That's about ",
-      "publishedAt": "2026-12-27T08:04:26.000Z",
+      "snippet": "Amazon [amazon.com] has *34\" Alienware AW3425DW 240Hz 3440x1440 Ultrawide QD-OLED Curved Gaming Monitor* for *$559.99*. *Shipping is free*. *** Previous *🔥Frontpage Deal",
+      "publishedAt": "2027-01-01T13:00:21.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -8875,45 +8603,6 @@
       "publishedAt": "2026-11-30T10:18:44.000Z",
       "sources": [
         "DealNews"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "amz-B0GJD8BTS3",
-      "asin": "B0GJD8BTS3",
-      "hasDirectAsin": true,
-      "title": "Sandisk Optimus GX PRO 850X 4TB NVMe SSD, PCIe 4.0, M.2 2280 | Up to 7,300MB/s Read Speeds, Up to 6,600MB/s Write Speeds, Internal Solid State Drive - SDSP81400TAN",
-      "brand": "Otra marca",
-      "isKnownBrand": false,
-      "category": "componentes",
-      "categoryLabel": "Componentes y SSD",
-      "platforms": [
-        "pc"
-      ],
-      "price": 699.99,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0GJD8BTS3",
-      "dealUrl": "https://slickdeals.net/f/20609826-sandisk-optimus-gx-pro-850x-4tb-nvme-ssd-pcie-4-0-m-2-2280-up-to-7-300mb-s-read-speeds-up-to-6-600mb-s-write-speeds-internal-solid-state-drive-sdsp81400tan-699-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Sandisk%20Optimus%20GX%20PRO%20850X%204TB%20NVMe%20SSD%2C%20PCIe%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/1/1/1/4/0/3/1/6/300x300/23131263.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": false,
-      "prime": false,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Sandisk Optimus GX PRO 850X 4TB NVMe SSD, PCIe 4.0, M.2 2280 | Up to 7,300MB/s Read Speeds, Up to 6,600MB/s Write Speeds, Internal Solid State Drive - SDSP81400TAN [amazo",
-      "publishedAt": "2026-12-30T23:13:21.000Z",
-      "sources": [
-        "Slickdeals"
       ],
       "curatorPick": false
     },
@@ -9230,45 +8919,6 @@
       "curatorPick": false
     },
     {
-      "id": "amz-B0F15C7JL2",
-      "asin": "B0F15C7JL2",
-      "hasDirectAsin": true,
-      "title": "LG 39GX90SA-W 39-inch Ultragear WQHD (3440 x 1440) OLED Curved Gaming Monitor 240Hz, 1ms, NVIDIA G-Sync Compatible",
-      "brand": "LG UltraGear",
-      "isKnownBrand": true,
-      "category": "monitores",
-      "categoryLabel": "Monitores",
-      "platforms": [
-        "pc"
-      ],
-      "price": 899.99,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0F15C7JL2",
-      "dealUrl": "https://slickdeals.net/f/20530062-lg-39gx90sa-w-39-inch-ultragear-wqhd-3440-x-1440-oled-curved-gaming-monitor-240hz-1ms-nvidia-g-sync-compatible-899-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=LG%2039GX90SA-W%2039-inch%20Ultragear%20WQHD%20(3440%20x%201440)%20OLED%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/1/1/1/4/0/3/1/6/300x300/22924998.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": false,
-      "prime": false,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "LG 39GX90SA-W 39-inch Ultragear WQHD (3440 x 1440) OLED Curved Gaming Monitor 240Hz, 1ms, NVIDIA G-Sync Compatible, AMD FreeSync Premium, VESA DisplayHDR True Black 400, ",
-      "publishedAt": "2026-12-14T14:38:38.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "dealnews-t35lze",
       "asin": null,
       "hasDirectAsin": false,
@@ -9347,45 +8997,6 @@
       "curatorPick": false
     },
     {
-      "id": "amz-B0GVPBVRPP",
-      "asin": "B0GVPBVRPP",
-      "hasDirectAsin": true,
-      "title": "LG 39GX950B-B 39\" OLED 5K2K Dual-Mode (WUHD 165Hz/WFHD 330Hz) Curved Gaming Monitor",
-      "brand": "LG UltraGear",
-      "isKnownBrand": true,
-      "category": "monitores",
-      "categoryLabel": "Monitores",
-      "platforms": [
-        "pc"
-      ],
-      "price": 999,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0GVPBVRPP",
-      "dealUrl": "https://slickdeals.net/f/20529576-lg-39gx950b-b-39-oled-5k2k-dual-mode-wuhd-165hz-wfhd-330hz-curved-gaming-monitor-999?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=LG%2039GX950B-B%2039%22%20OLED%205K2K%20Dual-Mode%20(WUHD%20165Hz%2FWFHD%20330Hz)%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/1/6/0/1/6/4/7/5/300x300/22923207.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": false,
-      "prime": false,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "LG 39GX950B-B 39-inch Ultragear evo 5K2K OLED 165Hz Curved Gaming Monitor Dual-Mode (WUHD 165Hz/WFHD 330Hz), 0.03ms, NVIDIA G-Sync & FreeSync Premium Pro, DisplayHDR True",
-      "publishedAt": "2026-12-14T13:25:41.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "amz-B0FLBJZMWH",
       "asin": "B0FLBJZMWH",
       "hasDirectAsin": true,
@@ -9419,6 +9030,45 @@
       "rgb": false,
       "snippet": "ROG NUC (2025) Gaming Mini PC with Intel® Core™ Ultra 9 (Series 2) ARL-HX CPU, NVIDIA® GeForce RTX™ 5070 MobileGPU, 32GB DDR5 RAM, 2TB NVMe SSD, Thunderbolt™ 4, Triple-Fa",
       "publishedAt": "2026-12-31T00:30:44.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "amz-B0HNMKWJRQ",
+      "asin": "B0HNMKWJRQ",
+      "hasDirectAsin": true,
+      "title": "NIMO Laptop: 16\" QHD+ 165Hz IPS, Ryzen AI Max+ 395, 128GB LPDDR5x, 4TB SSD, Win 11 Pro",
+      "brand": "AMD",
+      "isKnownBrand": true,
+      "category": "monitores",
+      "categoryLabel": "Monitores",
+      "platforms": [
+        "pc"
+      ],
+      "price": 4499.99,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0HNMKWJRQ",
+      "dealUrl": "https://slickdeals.net/f/20616267-nimo-laptop-16-qhd-165hz-ips-ryzen-ai-max-395-128gb-lpddr5x-4tb-ssd-win-11-pro-4499-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=NIMO%20Laptop%3A%2016%22%20QHD%2B%20165Hz%20IPS%2C%20Ryzen%20AI%20Max%2B%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/2/6/8/0/6/1/2/1/300x300/23148198.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": false,
+      "prime": false,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Amazon.com: NIMO 2026 New 16\" Ryzen AI Max+ 395 128GB LPDDR5x RAM Laptop | 4TB SSD Radeon 8060S Graphics 126 Tops AI Performance 230W DC 165HZ 99WH Battery 2.5K Display f",
+      "publishedAt": "2027-01-01T15:29:13.000Z",
       "sources": [
         "Slickdeals"
       ],
