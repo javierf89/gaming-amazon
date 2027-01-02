@@ -1,53 +1,53 @@
 {
-  "updatedAt": "2027-01-02T08:51:00.742Z",
-  "totalDeals": 224,
-  "couponDeals": 10,
+  "updatedAt": "2027-01-02T15:59:32.136Z",
+  "totalDeals": 226,
+  "couponDeals": 12,
   "directAsinDeals": 186,
   "cheapestPrice": 6.99,
   "stats": {
     "minPrice": 6.99,
     "maxPrice": 4499.99,
     "byCategory": {
-      "ratones": 24,
+      "ratones": 25,
       "teclados": 32,
       "audifonos": 16,
-      "monitores": 29,
-      "mandos": 34,
+      "monitores": 30,
+      "mandos": 35,
       "consolas": 46,
-      "componentes": 10,
+      "componentes": 11,
       "pc_laptops": 2,
       "streaming": 16,
-      "sillas": 15
+      "sillas": 13
     },
     "byPlatform": {
-      "pc": 173,
-      "ps": 26,
-      "xbox": 18,
-      "switch": 28,
+      "pc": 175,
+      "ps": 25,
+      "xbox": 19,
+      "switch": 29,
       "handheld": 1,
       "vr": 1
     },
     "byBrand": {
       "Redragon": 16,
       "Razer": 10,
-      "Otra marca": 18,
-      "Nintendo": 18,
+      "Otra marca": 19,
+      "Nintendo": 19,
       "Logitech G": 24,
       "Corsair": 14,
-      "PlayStation": 20,
+      "PlayStation": 19,
       "Turtle Beach": 18,
       "Xbox": 9,
       "8BitDo": 12,
       "Meta Quest": 1,
       "HyperX": 5,
-      "Logitech": 4,
       "Glorious": 1,
-      "ASUS ROG / TUF": 8,
+      "ASUS ROG / TUF": 9,
+      "Logitech": 3,
       "Keychron": 7,
       "MSI": 3,
       "Elgato": 9,
       "Gigabyte / AORUS": 1,
-      "Samsung": 10,
+      "Samsung": 11,
       "SteelSeries": 4,
       "GTPLAYER": 1,
       "SCUF": 1,
@@ -60,7 +60,7 @@
       "AMD": 1
     },
     "couponCodeCount": 3,
-    "couponClipCount": 7
+    "couponClipCount": 9
   },
   "sources": [
     {
@@ -70,7 +70,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 926
+      "ms": 1022
     },
     {
       "id": "sd_keyboard",
@@ -79,7 +79,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 12,
-      "ms": 943
+      "ms": 967
     },
     {
       "id": "sd_mech_kb",
@@ -87,8 +87,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 4,
-      "ms": 846
+      "itemsKept": 3,
+      "ms": 1048
     },
     {
       "id": "sd_headset",
@@ -97,7 +97,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 936
+      "ms": 1028
     },
     {
       "id": "sd_monitor",
@@ -106,7 +106,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 884
+      "ms": 956
     },
     {
       "id": "sd_oled",
@@ -115,7 +115,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 828
+      "ms": 1016
     },
     {
       "id": "sd_controller",
@@ -124,7 +124,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 6,
-      "ms": 925
+      "ms": 1064
     },
     {
       "id": "sd_ps5",
@@ -133,7 +133,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 893
+      "ms": 1079
     },
     {
       "id": "sd_switch",
@@ -142,7 +142,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 913
+      "ms": 851
     },
     {
       "id": "sd_xbox",
@@ -151,7 +151,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 7,
-      "ms": 782
+      "ms": 860
     },
     {
       "id": "sd_chair",
@@ -160,7 +160,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 4,
-      "ms": 802
+      "ms": 753
     },
     {
       "id": "sd_ssd",
@@ -168,8 +168,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 1,
-      "ms": 1067
+      "itemsKept": 2,
+      "ms": 1035
     },
     {
       "id": "sd_razer",
@@ -178,7 +178,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 973
+      "ms": 853
     },
     {
       "id": "sd_logitech_g",
@@ -187,7 +187,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 22,
-      "ms": 667
+      "ms": 738
     },
     {
       "id": "sd_corsair",
@@ -196,7 +196,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 995
+      "ms": 965
     },
     {
       "id": "sd_asus_rog",
@@ -204,8 +204,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 6,
-      "ms": 785
+      "itemsKept": 7,
+      "ms": 863
     },
     {
       "id": "sd_steelseries",
@@ -214,7 +214,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 4,
-      "ms": 745
+      "ms": 726
     },
     {
       "id": "sd_hyperx",
@@ -223,7 +223,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 6,
-      "ms": 749
+      "ms": 808
     },
     {
       "id": "sd_8bitdo",
@@ -232,7 +232,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 737
+      "ms": 803
     },
     {
       "id": "sd_turtle_beach",
@@ -241,7 +241,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 21,
-      "ms": 937
+      "ms": 712
     },
     {
       "id": "sd_redragon",
@@ -250,7 +250,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 19,
-      "ms": 588
+      "ms": 613
     },
     {
       "id": "sd_keychron",
@@ -259,7 +259,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 7,
-      "ms": 580
+      "ms": 754
     },
     {
       "id": "sd_elgato",
@@ -268,7 +268,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 772
+      "ms": 925
     },
     {
       "id": "sd_coupons",
@@ -277,7 +277,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 14,
-      "ms": 1026
+      "ms": 919
     },
     {
       "id": "dn_videogames",
@@ -285,8 +285,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 26,
-      "itemsKept": 21,
-      "ms": 761
+      "itemsKept": 22,
+      "ms": 414
     },
     {
       "id": "dn_monitors",
@@ -294,8 +294,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 20,
-      "itemsKept": 10,
-      "ms": 334
+      "itemsKept": 11,
+      "ms": 179
     },
     {
       "id": "dn_input",
@@ -304,7 +304,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 14,
-      "ms": 455
+      "ms": 428
     }
   ],
   "deals": [
@@ -426,6 +426,45 @@
       "curatorPick": false
     },
     {
+      "id": "dealnews-12j8ft8",
+      "asin": null,
+      "hasDirectAsin": false,
+      "title": "MightySkins Nintendo Switch Pro Controller Vinyl Decal",
+      "brand": "Nintendo",
+      "isKnownBrand": true,
+      "category": "mandos",
+      "categoryLabel": "Mandos / Controles",
+      "platforms": [
+        "switch"
+      ],
+      "price": 9.18,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/s?k=MightySkins%20Nintendo%20Switch%20Pro%20Controller%20Vinyl%20Decal&s=price-asc-rank",
+      "dealUrl": "https://www.dealnews.com/s313/Amazon/22559418.html?iref=rss-c191",
+      "couponSearchUrl": "https://www.amazon.com/s?k=MightySkins%20Nintendo%20Switch%20Pro%20Controller%20Vinyl%20Decal%20coupon",
+      "image": "https://d.dlnws.com/64599/1798887648-draftworks_img_kg0a1kgtt99scmbblba.jpeg?h=250&w=250",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Swapping out a plain controller for a patterned vinyl skin is a simple way to personalize your setup without affecting grip or button response, and it's worth a look if y",
+      "publishedAt": "2027-01-02T11:00:59.000Z",
+      "sources": [
+        "DealNews"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "dealnews-1fv9xy2",
       "asin": null,
       "hasDirectAsin": false,
@@ -459,6 +498,45 @@
       "rgb": false,
       "snippet": "This FYOUNG Switch 2 case is 47% off at Amazon. The $9 price matches the lowest new price Keepa has tracked. The set includes a hard shell, one tempered glass screen prot",
       "publishedAt": "2026-12-28T19:51:45.000Z",
+      "sources": [
+        "DealNews"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "dealnews-73fwj0",
+      "asin": null,
+      "hasDirectAsin": false,
+      "title": "Stanley Climbfall",
+      "brand": "Otra marca",
+      "isKnownBrand": false,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "pc"
+      ],
+      "price": 9.97,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/s?k=Stanley%20Climbfall&s=price-asc-rank",
+      "dealUrl": "https://www.dealnews.com/s313/Amazon/22559445.html?iref=rss-c191",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Stanley%20Climbfall%20coupon",
+      "image": "https://d.dlnws.com/64599/1798889439-draftworks_img_rktider6nlu78boeimi.jpeg?h=250&w=250",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Update: The price has dropped to $9.97 since this was originally published. Outdoor enthusiasts who need a drink to survive a hike will appreciate the insulated build, wh",
+      "publishedAt": "2027-01-02T11:30:50.000Z",
       "sources": [
         "DealNews"
       ],
@@ -504,6 +582,45 @@
       "curatorPick": false
     },
     {
+      "id": "amz-B0HK5X9NGM",
+      "asin": "B0HK5X9NGM",
+      "hasDirectAsin": true,
+      "title": "[AC] $11.97 | Rudolph the Red-Nosed Reindeer: Holiday Play Edition (Nintendo Switch)",
+      "brand": "Nintendo",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "switch"
+      ],
+      "price": 11.97,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0HK5X9NGM",
+      "dealUrl": "https://slickdeals.net/f/20619633-ac-11-97-rudolph-the-red-nosed-reindeer-holiday-play-edition-nintendo-switch-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=%5BAC%5D%20Rudolph%20the%20Red-Nosed%20Reindeer%3A%20Holiday%20Play%20Edition%20(Nintendo%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/1/1/7/1/5/2/7/300x300/23155293.thumb",
+      "coupon": {
+        "hasCoupon": true,
+        "type": "clip",
+        "code": null,
+        "label": "Cupón en página",
+        "instructions": "Activa la casilla del cupón en la página del producto en Amazon."
+      },
+      "freeShipping": false,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Amazon [amazon.com] has *Rudolph the Red-Nosed Reindeer: Holiday Play Edition *(Nintendo Switch) for $19.97 - $8.00 when you 'clip' the coupon on product page = *$11.97*.",
+      "publishedAt": "2027-01-02T13:38:22.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "amz-B0D686GBBL",
       "asin": "B0D686GBBL",
       "hasDirectAsin": true,
@@ -537,45 +654,6 @@
       "rgb": false,
       "snippet": "Amazon [amazon.com] has *RIG 300 PRO Universal Multiplatform Wired Gaming Headset (Cosmic Purple)* for *$11.99*. *Shipping is free* w/ Prime or on $35+ orders. Wired gami",
       "publishedAt": "2027-01-02T05:28:23.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "amz-B0D9MKC8YY",
-      "asin": "B0D9MKC8YY",
-      "hasDirectAsin": true,
-      "title": "Barbie Project Friendship (Nintendo Switch)",
-      "brand": "Nintendo",
-      "isKnownBrand": true,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "switch"
-      ],
-      "price": 12,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0D9MKC8YY",
-      "dealUrl": "https://slickdeals.net/f/20605050-barbie-project-friendship-nintendo-switch-12-00?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Barbie%20Project%20Friendship%20(Nintendo%20Switch)%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/23117175.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": false,
-      "prime": true,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Amazon [amazon.com] has *Barbie Project Friendship (Nintendo Switch)* for *$12.00*. *Shipping is free* w/ Prime or on $35+ orders. That's a better price than the Popular ",
-      "publishedAt": "2026-12-29T20:21:58.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -774,45 +852,6 @@
       "publishedAt": "2027-01-02T06:46:08.000Z",
       "sources": [
         "DealNews"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "amz-B0B9ZFWMK1",
-      "asin": "B0B9ZFWMK1",
-      "hasDirectAsin": true,
-      "title": "Sonic Frontiers (PS5)",
-      "brand": "PlayStation",
-      "isKnownBrand": true,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "ps"
-      ],
-      "price": 14.99,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0B9ZFWMK1",
-      "dealUrl": "https://slickdeals.net/f/20594214-sonic-frontiers-ps5-14-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Sonic%20Frontiers%20(PS5)%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/1/1/4/9/0/0/1/2/300x300/23088096.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": true,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Amazon [amazon.com] has *Sonic Frontiers (PS5)* on sale for *$14.99*. Shipping is free w/ Prime or on orders $35+. Amazon [ amazon.com ] has Sonic Frontiers (PS5) on sale",
-      "publishedAt": "2026-12-27T08:19:06.000Z",
-      "sources": [
-        "Slickdeals"
       ],
       "curatorPick": false
     },
@@ -1085,6 +1124,45 @@
       "rgb": false,
       "snippet": "Amazon [amazon.com] has *8Bitdo Micro Bluetooth Gamepad Pocket-sized Mini Controller* for *$15.99*. *Shipping is free* with Prime or on $35+ orders. * Blue [amazon.com] *",
       "publishedAt": "2026-12-19T18:52:52.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "amz-B0HCJ2FB7M",
+      "asin": "B0HCJ2FB7M",
+      "hasDirectAsin": true,
+      "title": "Prime Members: ORICO Magnetic M.2 NVMe SSD Enclosure w/ PD 100W Charging Port & 10Gbps Transfer",
+      "brand": "Otra marca",
+      "isKnownBrand": false,
+      "category": "componentes",
+      "categoryLabel": "Componentes y SSD",
+      "platforms": [
+        "pc"
+      ],
+      "price": 16.23,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0HCJ2FB7M",
+      "dealUrl": "https://slickdeals.net/f/20615253-prime-members-orico-magnetic-m-2-nvme-ssd-enclosure-w-pd-100w-charging-port-10gbps-transfer-16-23-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Prime%20Members%3A%20ORICO%20Magnetic%20M.2%20NVMe%20SSD%20Enclosure%20w%2F%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/4/0/4/0/3/4/4/300x300/23145594.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "ORICO Direct US Store via Amazon [amazon.com] has for *Prime Members*: *ORICO Magnetic M.2 NVMe SSD Enclosure w/ PD 100W Charging Port & 10Gbps Transfer (AP42P)* on sale ",
+      "publishedAt": "2027-01-01T10:03:19.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -1791,45 +1869,6 @@
       "publishedAt": "2026-12-28T22:03:55.000Z",
       "sources": [
         "DealNews"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "amz-B0BHMN52LY",
-      "asin": "B0BHMN52LY",
-      "hasDirectAsin": true,
-      "title": "Logitech G840 XL Cloth Gaming Mouse Pad, Stable Rubber Base, Black, 15.7L x 35.4W inches",
-      "brand": "Logitech",
-      "isKnownBrand": true,
-      "category": "sillas",
-      "categoryLabel": "Sillas y Setup",
-      "platforms": [
-        "pc"
-      ],
-      "price": 20,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0BHMN52LY",
-      "dealUrl": "https://slickdeals.net/f/20554824-20-logitech-g840-xl-cloth-gaming-mouse-pad-stable-rubber-base-black-15-7l-x-35-4w-inches-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Logitech%20G840%20XL%20Cloth%20Gaming%20Mouse%20Pad%2C%20Stable%20Rubber%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/2/9/8/1/5/7/1/1/300x300/22990956.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": false,
-      "prime": true,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Amazon.com has Logitech G840 XL Cloth Gaming Mouse Pad, Stable Rubber Base, Black | 0.12in thin mouse and keyboard pad, moderate surface friction, performance-tuned surfa",
-      "publishedAt": "2026-12-18T15:12:07.000Z",
-      "sources": [
-        "Slickdeals"
       ],
       "curatorPick": false
     },
@@ -2772,10 +2811,10 @@
       "curatorPick": false
     },
     {
-      "id": "amz-B0H8ND688Y",
-      "asin": "B0H8ND688Y",
+      "id": "amz-B0H8NK3JT5",
+      "asin": "B0H8NK3JT5",
       "hasDirectAsin": true,
-      "title": "wegear GK470 75% Tri-Mode Wireless Mechanical Gaming Keyboard w/ Hot-Swap Linear Switches",
+      "title": "wegear 75% 79-Key Tri-Mode Wireless Mechanical Gaming Keyboard w/ Hot-Swappable Linear Switches, RGB Backlighting & Knob (Blue or Pink)",
       "brand": "Otra marca",
       "isKnownBrand": false,
       "category": "teclados",
@@ -2784,27 +2823,27 @@
         "pc"
       ],
       "price": 29.99,
-      "originalPrice": 46.99,
-      "discountPct": 36,
-      "savingsUsd": 17,
+      "originalPrice": 62.99,
+      "discountPct": 52,
+      "savingsUsd": 33,
       "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0H8ND688Y",
-      "dealUrl": "https://slickdeals.net/f/20531277-wegear-gk470-75-tri-mode-wireless-mechanical-gaming-keyboard-w-hot-swap-linear-switches-29-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=wegear%20GK470%2075%25%20Tri-Mode%20Wireless%20Mechanical%20Gaming%20Keyboard%20w%2F%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/8/3/9/2/300x300/22928190.thumb",
+      "amazonUrl": "https://www.amazon.com/dp/B0H8NK3JT5",
+      "dealUrl": "https://slickdeals.net/f/20619747-wegear-75-79-key-tri-mode-wireless-mechanical-gaming-keyboard-w-hot-swappable-linear-switches-rgb-backlighting-knob-blue-or-pink-29-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=wegear%2075%25%2079-Key%20Tri-Mode%20Wireless%20Mechanical%20Gaming%20Keyboard%20w%2F%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/2/0/3/1/1/5/0/300x300/23155452.thumb",
       "coupon": {
         "hasCoupon": true,
         "type": "code",
-        "code": "NBY0Q0M1",
-        "label": "Código $17 OFF",
-        "instructions": "Copia el código NBY0Q0M1 y pégalo al finalizar la compra en Amazon."
+        "code": "8KLC5MT4",
+        "label": "Código $33 OFF",
+        "instructions": "Copia el código 8KLC5MT4 y pégalo al finalizar la compra en Amazon."
       },
       "freeShipping": true,
-      "prime": true,
+      "prime": false,
       "wireless": true,
-      "rgb": false,
-      "snippet": "Lenovo Product Marketplace, Inc. via Amazon [amazon.com] has *wegear GK470 75% Tri-Mode Wireless Mechanical Gaming Keyboard w/ Knob & Hot-Swap Linear Switches (Pink)* on ",
-      "publishedAt": "2026-12-14T17:41:20.000Z",
+      "rgb": true,
+      "snippet": "Lenovo Product Marketplace, Inc. via Amazon [amazon.com] has *wegear 75% 79-Key Tri-Mode Wireless Mechanical Gaming Keyboard w/ Hot-Swappable Linear Switches, RGB Backlig",
+      "publishedAt": "2027-01-02T14:29:50.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -3197,6 +3236,46 @@
       "rgb": true,
       "snippet": "Amazon has select mechanical keyboards on sale with promotional discount codes. Shipping is free with Prime or on orders $35+ Coupon expires 10/30 JWULCTY7 https://www.am",
       "publishedAt": "2026-10-15T18:07:54.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "amz-B0H78C37LG",
+      "asin": "B0H78C37LG",
+      "hasDirectAsin": true,
+      "title": "AMZ or Target PS5 or XBOX X Clive Barker's Hellraiser: Revival -",
+      "brand": "PlayStation",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "ps",
+        "xbox"
+      ],
+      "price": 30,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0H78C37LG",
+      "dealUrl": "https://slickdeals.net/f/20619666-30-amz-or-target-ps5-or-xbox-x-clive-barker-s-hellraiser-revival?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=AMZ%20or%20Target%20PS5%20or%20XBOX%20X%20Clive%20Barker's%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/1/2/8/0/9/4/300x300/23155335.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": false,
+      "prime": false,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "https://www.amazon.com/dp/B0H78C37LG?lv also at Target https://www.target.com/p/clive-ba...363871?clk https://www.amazon.com/dp/B0H78C37LG?lv also at Target https://www.t",
+      "publishedAt": "2027-01-02T13:51:31.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -3825,45 +3904,6 @@
       "rgb": false,
       "snippet": "Fans of action RPGs with a deep character-switching combat system will find plenty to dig into here, since both entries let you swap between two playable characters mid-f",
       "publishedAt": "2027-01-01T14:45:58.000Z",
-      "sources": [
-        "DealNews"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "dealnews-5p7wlq",
-      "asin": null,
-      "hasDirectAsin": false,
-      "title": "Martha Is Dead PlayStation 5",
-      "brand": "PlayStation",
-      "isKnownBrand": true,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "ps"
-      ],
-      "price": 39.99,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/s?k=Martha%20Is%20Dead%20PlayStation%205&s=price-asc-rank",
-      "dealUrl": "https://www.dealnews.com/s313/Amazon/22556666.html?iref=rss-c191",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Martha%20Is%20Dead%20PlayStation%205%20coupon",
-      "image": "https://d.dlnws.com/64599/1798805779-draftworks_img_bomt8mdi169nddpldbk.jpeg?h=250&w=250",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": false,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Worth a look if you're into slow-burn psychological horror rather than jump scares, since the story leans on wartime Italy's unsettling atmosphere and folklore to get und",
-      "publishedAt": "2027-01-01T12:16:30.000Z",
       "sources": [
         "DealNews"
       ],
@@ -5749,6 +5789,45 @@
       "curatorPick": false
     },
     {
+      "id": "amz-B0GG4T9LN1",
+      "asin": "B0GG4T9LN1",
+      "hasDirectAsin": true,
+      "title": "[AC] $89.99 | ASUS ROG Harpe II Ace Wireless Esports Gaming Mouse – Lava Red",
+      "brand": "ASUS ROG / TUF",
+      "isKnownBrand": true,
+      "category": "ratones",
+      "categoryLabel": "Mouses / Ratones",
+      "platforms": [
+        "pc"
+      ],
+      "price": 89.99,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0GG4T9LN1",
+      "dealUrl": "https://slickdeals.net/f/20619588-ac-89-99-asus-rog-harpe-ii-ace-wireless-esports-gaming-mouse-lava-red-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=%5BAC%5D%20ASUS%20ROG%20Harpe%20II%20Ace%20Wireless%20Esports%20Gaming%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/1/1/7/1/5/2/7/300x300/23155149.thumb",
+      "coupon": {
+        "hasCoupon": true,
+        "type": "clip",
+        "code": null,
+        "label": "Cupón en página",
+        "instructions": "Activa la casilla del cupón en la página del producto en Amazon."
+      },
+      "freeShipping": false,
+      "prime": false,
+      "wireless": true,
+      "rgb": false,
+      "snippet": "Amazon [amazon.com] has *ASUS ROG Harpe II Ace Wireless Esports Gaming Mouse – Lava Red* for $149.99 - $60.00 when you 'clip' the coupon on product page = *$89.99*. *Ship",
+      "publishedAt": "2027-01-02T13:23:15.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "amz-B0CVRGCGWJ",
       "asin": "B0CVRGCGWJ",
       "hasDirectAsin": true,
@@ -6957,6 +7036,45 @@
       "publishedAt": "2026-11-27T11:26:13.000Z",
       "sources": [
         "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "dealnews-1mxq4o9",
+      "asin": null,
+      "hasDirectAsin": false,
+      "title": "Samsung S30B Series 32\" 1080p FreeSync Flat Monitor",
+      "brand": "Samsung",
+      "isKnownBrand": true,
+      "category": "monitores",
+      "categoryLabel": "Monitores",
+      "platforms": [
+        "pc"
+      ],
+      "price": 140,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/s?k=Samsung%20S30B%20Series%2032%22%201080p%20FreeSync%20Flat%20Monitor&s=price-asc-rank",
+      "dealUrl": "https://www.dealnews.com/Samsung-S30-B-Series-32-1080-p-Free-Sync-Flat-Monitor-for-140-free-shipping/22559696.html?iref=rss-c75",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Samsung%20S30B%20Series%2032%22%201080p%20FreeSync%20Flat%20Monitor%20coupon",
+      "image": "https://d.dlnws.com/64599/1798902867-81rcnsbob4l-ac_sx679.jpg?h=188&w=250",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": false,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "This Samsung monitor has dropped to just $140 today at Amazon. That's $2 less than our September mention and the best deal we've seen for this monitor. Shipping is free, ",
+      "publishedAt": "2027-01-02T15:14:33.000Z",
+      "sources": [
+        "DealNews"
       ],
       "curatorPick": false
     },
@@ -8328,45 +8446,6 @@
       "rgb": false,
       "snippet": "VITURE US via Amazon [amazon.com] has *VITURE Luma Pro XR/AR Glasses + VITURE x 8BitDo Ultimate 2C Controller* for *$339*. *Shipping is free*. *Savings* Free bonus item w",
       "publishedAt": "2026-12-18T08:56:53.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "amz-B0FYDXD9J3",
-      "asin": "B0FYDXD9J3",
-      "hasDirectAsin": true,
-      "title": "FLEXISPOT E6G CyberX 55\" RGB LED Electric Heavy Duty Gaming Standing Desk with 3 Stage Motor and 352lb Capacity",
-      "brand": "Otra marca",
-      "isKnownBrand": false,
-      "category": "sillas",
-      "categoryLabel": "Sillas y Setup",
-      "platforms": [
-        "pc"
-      ],
-      "price": 350.99,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0FYDXD9J3",
-      "dealUrl": "https://slickdeals.net/f/20604384-flexispot-e6g-cyberx-55-rgb-led-electric-heavy-duty-gaming-standing-desk-with-3-stage-motor-and-352lb-capacity-350-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=FLEXISPOT%20E6G%20CyberX%2055%22%20RGB%20LED%20Electric%20Heavy%20Duty%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/3/3/7/7/0/1/3/7/300x300/23114952.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": false,
-      "wireless": false,
-      "rgb": true,
-      "snippet": "Flexispot via Amazon [amazon.com] has the *E6G CyberX 55\" RGB LED Electric Heavy Duty Gaming Standing Desk with 3 Stage Motor and 352lb Capacity* for $350.99 w/ on page c",
-      "publishedAt": "2026-12-29T17:03:19.000Z",
       "sources": [
         "Slickdeals"
       ],
