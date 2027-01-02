@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2027-01-02T01:50:08.866Z",
-  "totalDeals": 223,
+  "updatedAt": "2027-01-02T08:51:00.742Z",
+  "totalDeals": 224,
   "couponDeals": 10,
-  "directAsinDeals": 187,
+  "directAsinDeals": 186,
   "cheapestPrice": 6.99,
   "stats": {
     "minPrice": 6.99,
@@ -10,34 +10,35 @@
     "byCategory": {
       "ratones": 24,
       "teclados": 32,
-      "audifonos": 15,
+      "audifonos": 16,
       "monitores": 29,
-      "mandos": 33,
+      "mandos": 34,
       "consolas": 46,
-      "componentes": 11,
+      "componentes": 10,
       "pc_laptops": 2,
       "streaming": 16,
       "sillas": 15
     },
     "byPlatform": {
-      "pc": 172,
-      "ps": 27,
+      "pc": 173,
+      "ps": 26,
       "xbox": 18,
-      "switch": 29,
+      "switch": 28,
       "handheld": 1,
-      "vr": 0
+      "vr": 1
     },
     "byBrand": {
-      "Nintendo": 19,
       "Redragon": 16,
       "Razer": 10,
-      "Otra marca": 17,
+      "Otra marca": 18,
+      "Nintendo": 18,
       "Logitech G": 24,
       "Corsair": 14,
-      "PlayStation": 21,
+      "PlayStation": 20,
       "Turtle Beach": 18,
-      "Xbox": 8,
+      "Xbox": 9,
       "8BitDo": 12,
+      "Meta Quest": 1,
       "HyperX": 5,
       "Logitech": 4,
       "Glorious": 1,
@@ -69,7 +70,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 993
+      "ms": 926
     },
     {
       "id": "sd_keyboard",
@@ -78,7 +79,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 12,
-      "ms": 848
+      "ms": 943
     },
     {
       "id": "sd_mech_kb",
@@ -87,7 +88,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 4,
-      "ms": 811
+      "ms": 846
     },
     {
       "id": "sd_headset",
@@ -96,7 +97,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 784
+      "ms": 936
     },
     {
       "id": "sd_monitor",
@@ -105,7 +106,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 946
+      "ms": 884
     },
     {
       "id": "sd_oled",
@@ -114,7 +115,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 1200
+      "ms": 828
     },
     {
       "id": "sd_controller",
@@ -123,7 +124,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 6,
-      "ms": 1109
+      "ms": 925
     },
     {
       "id": "sd_ps5",
@@ -132,7 +133,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 903
+      "ms": 893
     },
     {
       "id": "sd_switch",
@@ -140,8 +141,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 14,
-      "ms": 927
+      "itemsKept": 13,
+      "ms": 913
     },
     {
       "id": "sd_xbox",
@@ -150,7 +151,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 7,
-      "ms": 1050
+      "ms": 782
     },
     {
       "id": "sd_chair",
@@ -159,7 +160,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 4,
-      "ms": 648
+      "ms": 802
     },
     {
       "id": "sd_ssd",
@@ -167,8 +168,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 2,
-      "ms": 905
+      "itemsKept": 1,
+      "ms": 1067
     },
     {
       "id": "sd_razer",
@@ -177,7 +178,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 865
+      "ms": 973
     },
     {
       "id": "sd_logitech_g",
@@ -186,7 +187,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 22,
-      "ms": 675
+      "ms": 667
     },
     {
       "id": "sd_corsair",
@@ -195,7 +196,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 1130
+      "ms": 995
     },
     {
       "id": "sd_asus_rog",
@@ -204,7 +205,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 6,
-      "ms": 710
+      "ms": 785
     },
     {
       "id": "sd_steelseries",
@@ -213,7 +214,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 4,
-      "ms": 711
+      "ms": 745
     },
     {
       "id": "sd_hyperx",
@@ -222,7 +223,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 6,
-      "ms": 617
+      "ms": 749
     },
     {
       "id": "sd_8bitdo",
@@ -231,7 +232,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 726
+      "ms": 737
     },
     {
       "id": "sd_turtle_beach",
@@ -240,7 +241,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 21,
-      "ms": 570
+      "ms": 937
     },
     {
       "id": "sd_redragon",
@@ -249,7 +250,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 19,
-      "ms": 519
+      "ms": 588
     },
     {
       "id": "sd_keychron",
@@ -258,7 +259,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 7,
-      "ms": 624
+      "ms": 580
     },
     {
       "id": "sd_elgato",
@@ -267,7 +268,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 773
+      "ms": 772
     },
     {
       "id": "sd_coupons",
@@ -276,16 +277,16 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 14,
-      "ms": 1022
+      "ms": 1026
     },
     {
       "id": "dn_videogames",
       "label": "DN Videojuegos Amazon",
       "ok": true,
       "status": 200,
-      "itemsParsed": 24,
-      "itemsKept": 20,
-      "ms": 496
+      "itemsParsed": 26,
+      "itemsKept": 21,
+      "ms": 761
     },
     {
       "id": "dn_monitors",
@@ -294,7 +295,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 10,
-      "ms": 458
+      "ms": 334
     },
     {
       "id": "dn_input",
@@ -303,49 +304,10 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 14,
-      "ms": 326
+      "ms": 455
     }
   ],
   "deals": [
-    {
-      "id": "amz-B0F256HXCQ",
-      "asin": "B0F256HXCQ",
-      "hasDirectAsin": true,
-      "title": "Game Traveler Nintendo Switch Game Card Case (Mario Kart, Holds 24 Cards)",
-      "brand": "Nintendo",
-      "isKnownBrand": true,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "switch"
-      ],
-      "price": 6.99,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0F256HXCQ",
-      "dealUrl": "https://slickdeals.net/f/20604216-game-traveler-nintendo-switch-game-card-case-mario-kart-holds-24-cards-6-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Game%20Traveler%20Nintendo%20Switch%20Game%20Card%20Case%20(Mario%20Kart%2C%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/23114439.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": false,
-      "prime": true,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Amazon [amazon.com] has *Game Traveler Nintendo Switch Game Card Case (Mario Kart, Holds 24 Cards)* for *$6.99*. *Shipping is free* w/ Prime or on $35+ orders. That's abo",
-      "publishedAt": "2026-12-29T16:28:51.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
     {
       "id": "amz-B0GR4FPHT7",
       "asin": "B0GR4FPHT7",
@@ -536,6 +498,45 @@
       "rgb": false,
       "snippet": "Amazon [amazon.com] has *Logitech G F310 Wired USB PC Gamepad Controller* for *$9.99*. *Shipping is free* with Prime or on $35+ orders. *** Previous *Frontpage Deal* at *",
       "publishedAt": "2026-12-18T13:36:57.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "amz-B0D686GBBL",
+      "asin": "B0D686GBBL",
+      "hasDirectAsin": true,
+      "title": "RIG 300 PRO Universal Multiplatform Wired Gaming Headset (Cosmic Purple)",
+      "brand": "Otra marca",
+      "isKnownBrand": false,
+      "category": "audifonos",
+      "categoryLabel": "Headsets / Audio",
+      "platforms": [
+        "pc"
+      ],
+      "price": 11.99,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0D686GBBL",
+      "dealUrl": "https://slickdeals.net/f/20618973-rig-300-pro-universal-multiplatform-wired-gaming-headset-cosmic-purple-11-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=RIG%20300%20PRO%20Universal%20Multiplatform%20Wired%20Gaming%20Headset%20(Cosmic%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/23153715.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": false,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Amazon [amazon.com] has *RIG 300 PRO Universal Multiplatform Wired Gaming Headset (Cosmic Purple)* for *$11.99*. *Shipping is free* w/ Prime or on $35+ orders. Wired gami",
+      "publishedAt": "2027-01-02T05:28:23.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -738,6 +739,45 @@
       "curatorPick": false
     },
     {
+      "id": "dealnews-17uugcv",
+      "asin": null,
+      "hasDirectAsin": false,
+      "title": "Traffic 360 Expansion Pack for X",
+      "brand": "Otra marca",
+      "isKnownBrand": false,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "pc"
+      ],
+      "price": 14.18,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/s?k=Traffic%20360%20Expansion%20Pack%20for%20X&s=price-asc-rank",
+      "dealUrl": "https://www.dealnews.com/s313/Amazon/22559187.html?iref=rss-c191",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Traffic%20360%20Expansion%20Pack%20for%20X%20coupon",
+      "image": "https://d.dlnws.com/64599/1798872356-draftworks_img_8rvfg21nhg6v9gccmih.jpeg?h=250&w=177",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Worth adding if you're already deep into the base simulation and want more granular control over traffic patterns and congestion, since this pack builds directly on syste",
+      "publishedAt": "2027-01-02T06:46:08.000Z",
+      "sources": [
+        "DealNews"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "amz-B0B9ZFWMK1",
       "asin": "B0B9ZFWMK1",
       "hasDirectAsin": true,
@@ -894,45 +934,6 @@
       "curatorPick": false
     },
     {
-      "id": "dealnews-3kbiom",
-      "asin": null,
-      "hasDirectAsin": false,
-      "title": "Sega Sonic Superstars for PlayStation 5",
-      "brand": "PlayStation",
-      "isKnownBrand": true,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "ps"
-      ],
-      "price": 15,
-      "originalPrice": 30,
-      "discountPct": 50,
-      "savingsUsd": 15,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/s?k=Sega%20Sonic%20Superstars%20for%20PlayStation%205&s=price-asc-rank",
-      "dealUrl": "https://www.dealnews.com/Sega-Sonic-Superstars-for-Play-Station-5-for-15-free-shipping-w-Prime/22545716.html?iref=rss-c191",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Sega%20Sonic%20Superstars%20for%20PlayStation%205%20coupon",
-      "image": "https://d.dlnws.com/64599/1798482228-81nheuqztyl.jpg?h=250&w=195",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": true,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Sonic Superstars for PlayStation 5 is 50% off at Amazon. Up to four players can team up in local co-op, and an online Battle Mode is included. The price is $3 below its 9",
-      "publishedAt": "2026-12-28T18:23:55.000Z",
-      "sources": [
-        "DealNews"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "amz-B0BQK9QGF7",
       "asin": "B0BQK9QGF7",
       "hasDirectAsin": true,
@@ -1084,45 +1085,6 @@
       "rgb": false,
       "snippet": "Amazon [amazon.com] has *8Bitdo Micro Bluetooth Gamepad Pocket-sized Mini Controller* for *$15.99*. *Shipping is free* with Prime or on $35+ orders. * Blue [amazon.com] *",
       "publishedAt": "2026-12-19T18:52:52.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "amz-B0HCJ2FB7M",
-      "asin": "B0HCJ2FB7M",
-      "hasDirectAsin": true,
-      "title": "Prime Members: ORICO Magnetic M.2 NVMe SSD Enclosure w/ PD 100W Charging Port & 10Gbps Transfer",
-      "brand": "Otra marca",
-      "isKnownBrand": false,
-      "category": "componentes",
-      "categoryLabel": "Componentes y SSD",
-      "platforms": [
-        "pc"
-      ],
-      "price": 16.23,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0HCJ2FB7M",
-      "dealUrl": "https://slickdeals.net/f/20615253-prime-members-orico-magnetic-m-2-nvme-ssd-enclosure-w-pd-100w-charging-port-10gbps-transfer-16-23-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Prime%20Members%3A%20ORICO%20Magnetic%20M.2%20NVMe%20SSD%20Enclosure%20w%2F%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/4/0/4/0/3/4/4/300x300/23145594.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": true,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "ORICO Direct US Store via Amazon [amazon.com] has for *Prime Members*: *ORICO Magnetic M.2 NVMe SSD Enclosure w/ PD 100W Charging Port & 10Gbps Transfer (AP42P)* on sale ",
-      "publishedAt": "2027-01-01T10:03:19.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -1320,6 +1282,45 @@
       "publishedAt": "2026-11-29T21:57:47.000Z",
       "sources": [
         "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "dealnews-15no4rt",
+      "asin": null,
+      "hasDirectAsin": false,
+      "title": "MightySkins Vinyl Decal Skin for Oculus Rift S",
+      "brand": "Meta Quest",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "vr"
+      ],
+      "price": 18.19,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/s?k=MightySkins%20Vinyl%20Decal%20Skin%20for%20Oculus%20Rift%20S&s=price-asc-rank",
+      "dealUrl": "https://www.dealnews.com/s313/Amazon/22559037.html?iref=rss-c191",
+      "couponSearchUrl": "https://www.amazon.com/s?k=MightySkins%20Vinyl%20Decal%20Skin%20for%20Oculus%20Rift%20S%20coupon",
+      "image": "https://d.dlnws.com/64599/1798862484-draftworks_img_rno4skdse7fc0ihjefo.jpeg?h=250&w=250",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Anyone who wants to personalize their Oculus Rift S without altering the hardware will find this vinyl skin does the job, applying cleanly and peeling off without leaving",
+      "publishedAt": "2027-01-02T04:01:34.000Z",
+      "sources": [
+        "DealNews"
       ],
       "curatorPick": false
     },
@@ -2421,7 +2422,7 @@
       "id": "slickdeals-cwl6ia",
       "asin": null,
       "hasDirectAsin": false,
-      "title": "Marvel Cosmic Invasion for Nintendo Switch",
+      "title": "Marvel Cosmic Invasion (Nintendo Switch)",
       "brand": "Nintendo",
       "isKnownBrand": true,
       "category": "consolas",
@@ -2450,10 +2451,9 @@
       "wireless": false,
       "rgb": false,
       "snippet": "Amazon [amazon.com] has *Marvel Cosmic Invasion* (Nintendo Switch) for *$24.99*. *Shipping is free* with Prime or on $35+ Amazon [ amazon.com ] has Marvel Cosmic Invasion",
-      "publishedAt": "2026-12-30T16:42:21.000Z",
+      "publishedAt": "2026-12-30T14:25:17.000Z",
       "sources": [
-        "Slickdeals",
-        "DealNews"
+        "Slickdeals"
       ],
       "curatorPick": false
     },
@@ -2844,6 +2844,45 @@
       "rgb": false,
       "snippet": "Amazon [amazon.com] has *Octopath Traveler 0 *(Xbox Series X) for $49.99 - $20.00 when you 'clip' the coupon on product page = *$29.99*. *Shipping is free*. *Savings* Cou",
       "publishedAt": "2026-12-29T13:50:08.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "amz-B0H7FLTB8N",
+      "asin": "B0H7FLTB8N",
+      "hasDirectAsin": true,
+      "title": "Halloween: The Game (PS5)",
+      "brand": "PlayStation",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "ps"
+      ],
+      "price": 29.99,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0H7FLTB8N",
+      "dealUrl": "https://slickdeals.net/f/20618793-halloween-the-game-ps5-29-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Halloween%3A%20The%20Game%20(PS5)%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/1/1/4/9/0/0/1/2/300x300/23153187.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Amazon [amazon.com] has *Halloween: The Game (PS5)* on sale for *$29.99*. Shipping is free w/ Prime or on orders $35+. Amazon [ amazon.com ] has Halloween: The Game (PS5)",
+      "publishedAt": "2027-01-02T03:33:00.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -4104,46 +4143,6 @@
       "curatorPick": false
     },
     {
-      "id": "amz-B0GY5M9P2W",
-      "asin": "B0GY5M9P2W",
-      "hasDirectAsin": true,
-      "title": "Assassin's Creed Black Flag Resynced- Xbox Series X/Ps5 (Physical)",
-      "brand": "PlayStation",
-      "isKnownBrand": true,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "ps",
-        "xbox"
-      ],
-      "price": 40,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0GY5M9P2W",
-      "dealUrl": "https://slickdeals.net/f/20590890-assassin-s-creed-black-flag-resynced-xbox-series-x-ps5-physical-40?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Assassin's%20Creed%20Black%20Flag%20Resynced-%20Xbox%20Series%20X%2FPs5%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/2/7/7/2/6/4/6/300x300/23081973.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": false,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Free shipping available https://www.amazon.com/dp/B0GY5M9P2W Free shipping available https://www.amazon.com/dp/B0GY5M9P2W",
-      "publishedAt": "2026-12-26T10:44:47.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "amz-B0G6QNXFG8",
       "asin": "B0G6QNXFG8",
       "hasDirectAsin": true,
@@ -4532,6 +4531,45 @@
       "publishedAt": "2026-12-29T14:13:45.000Z",
       "sources": [
         "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "dealnews-w6n5oa",
+      "asin": null,
+      "hasDirectAsin": false,
+      "title": "Microsoft Xbox Wireless Controller",
+      "brand": "Xbox",
+      "isKnownBrand": true,
+      "category": "mandos",
+      "categoryLabel": "Mandos / Controles",
+      "platforms": [
+        "xbox"
+      ],
+      "price": 49,
+      "originalPrice": 76.56,
+      "discountPct": 36,
+      "savingsUsd": 27.56,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/s?k=Microsoft%20Xbox%20Wireless%20Controller&s=price-asc-rank",
+      "dealUrl": "https://www.dealnews.com/Microsoft-Xbox-Wireless-Controller-for-49-free-shipping/22462122.html?iref=rss-c191",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Microsoft%20Xbox%20Wireless%20Controller%20coupon",
+      "image": "https://d.dlnws.com/64599/1796295472-product-trimmed.jpg?h=177&w=250",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": false,
+      "wireless": true,
+      "rgb": false,
+      "snippet": "Update: The price has changed to $49.00 since this was originally published. The Xbox Wireless Controller in Velocity Green is $45 on Amazon, 36% off the regular price. T",
+      "publishedAt": "2026-12-03T10:57:59.000Z",
+      "sources": [
+        "DealNews"
       ],
       "curatorPick": false
     },
@@ -6719,7 +6757,7 @@
       "prime": false,
       "wireless": true,
       "rgb": true,
-      "snippet": "Corsair K100 AIR Wireless RGB Mechanical Gaming Keyboard - Ultra-Thin, Sub-1ms Slipstream, Low-Latency Bluetooth, Cherry MX Ultra Low Profile Keyswitches - NA Layout, QWE",
+      "snippet": "Corsair K100 AIR Wireless RGB Mechanical Gaming Keyboard - Ultra-Thin, Sub-1ms Slipstream, Low-Laten... [amazon.com] $129.99 Corsair K100 AIR Wireless RGB Mechanical Gami",
       "publishedAt": "2026-12-28T21:53:11.000Z",
       "sources": [
         "Slickdeals"
