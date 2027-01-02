@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2027-01-01T20:41:59.186Z",
-  "totalDeals": 224,
-  "couponDeals": 9,
-  "directAsinDeals": 188,
+  "updatedAt": "2027-01-02T01:50:08.866Z",
+  "totalDeals": 223,
+  "couponDeals": 10,
+  "directAsinDeals": 187,
   "cheapestPrice": 6.99,
   "stats": {
     "minPrice": 6.99,
@@ -12,7 +12,7 @@
       "teclados": 32,
       "audifonos": 15,
       "monitores": 29,
-      "mandos": 34,
+      "mandos": 33,
       "consolas": 46,
       "componentes": 11,
       "pc_laptops": 2,
@@ -20,7 +20,7 @@
       "sillas": 15
     },
     "byPlatform": {
-      "pc": 173,
+      "pc": 172,
       "ps": 27,
       "xbox": 18,
       "switch": 29,
@@ -36,7 +36,6 @@
       "Corsair": 14,
       "PlayStation": 21,
       "Turtle Beach": 18,
-      "MSI": 4,
       "Xbox": 8,
       "8BitDo": 12,
       "HyperX": 5,
@@ -44,6 +43,7 @@
       "Glorious": 1,
       "ASUS ROG / TUF": 8,
       "Keychron": 7,
+      "MSI": 3,
       "Elgato": 9,
       "Gigabyte / AORUS": 1,
       "Samsung": 10,
@@ -59,7 +59,7 @@
       "AMD": 1
     },
     "couponCodeCount": 3,
-    "couponClipCount": 6
+    "couponClipCount": 7
   },
   "sources": [
     {
@@ -69,7 +69,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 792
+      "ms": 993
     },
     {
       "id": "sd_keyboard",
@@ -78,7 +78,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 12,
-      "ms": 720
+      "ms": 848
     },
     {
       "id": "sd_mech_kb",
@@ -87,7 +87,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 4,
-      "ms": 798
+      "ms": 811
     },
     {
       "id": "sd_headset",
@@ -96,7 +96,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 740
+      "ms": 784
     },
     {
       "id": "sd_monitor",
@@ -105,7 +105,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 730
+      "ms": 946
     },
     {
       "id": "sd_oled",
@@ -114,7 +114,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 828
+      "ms": 1200
     },
     {
       "id": "sd_controller",
@@ -122,8 +122,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 7,
-      "ms": 766
+      "itemsKept": 6,
+      "ms": 1109
     },
     {
       "id": "sd_ps5",
@@ -132,7 +132,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 761
+      "ms": 903
     },
     {
       "id": "sd_switch",
@@ -141,7 +141,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 14,
-      "ms": 700
+      "ms": 927
     },
     {
       "id": "sd_xbox",
@@ -150,7 +150,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 7,
-      "ms": 688
+      "ms": 1050
     },
     {
       "id": "sd_chair",
@@ -159,7 +159,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 4,
-      "ms": 683
+      "ms": 648
     },
     {
       "id": "sd_ssd",
@@ -167,8 +167,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 3,
-      "ms": 797
+      "itemsKept": 2,
+      "ms": 905
     },
     {
       "id": "sd_razer",
@@ -177,7 +177,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 650
+      "ms": 865
     },
     {
       "id": "sd_logitech_g",
@@ -186,7 +186,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 22,
-      "ms": 565
+      "ms": 675
     },
     {
       "id": "sd_corsair",
@@ -195,7 +195,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 756
+      "ms": 1130
     },
     {
       "id": "sd_asus_rog",
@@ -204,7 +204,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 6,
-      "ms": 634
+      "ms": 710
     },
     {
       "id": "sd_steelseries",
@@ -213,7 +213,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 4,
-      "ms": 767
+      "ms": 711
     },
     {
       "id": "sd_hyperx",
@@ -222,7 +222,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 6,
-      "ms": 860
+      "ms": 617
     },
     {
       "id": "sd_8bitdo",
@@ -231,7 +231,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 633
+      "ms": 726
     },
     {
       "id": "sd_turtle_beach",
@@ -240,7 +240,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 21,
-      "ms": 605
+      "ms": 570
     },
     {
       "id": "sd_redragon",
@@ -249,7 +249,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 19,
-      "ms": 541
+      "ms": 519
     },
     {
       "id": "sd_keychron",
@@ -258,7 +258,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 7,
-      "ms": 525
+      "ms": 624
     },
     {
       "id": "sd_elgato",
@@ -267,7 +267,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 446
+      "ms": 773
     },
     {
       "id": "sd_coupons",
@@ -275,8 +275,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 13,
-      "ms": 1023
+      "itemsKept": 14,
+      "ms": 1022
     },
     {
       "id": "dn_videogames",
@@ -285,7 +285,7 @@
       "status": 200,
       "itemsParsed": 24,
       "itemsKept": 20,
-      "ms": 721
+      "ms": 496
     },
     {
       "id": "dn_monitors",
@@ -294,7 +294,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 10,
-      "ms": 548
+      "ms": 458
     },
     {
       "id": "dn_input",
@@ -302,8 +302,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 20,
-      "itemsKept": 13,
-      "ms": 536
+      "itemsKept": 14,
+      "ms": 326
     }
   ],
   "deals": [
@@ -933,45 +933,6 @@
       "curatorPick": false
     },
     {
-      "id": "amz-B09FDCBW6W",
-      "asin": "B09FDCBW6W",
-      "hasDirectAsin": true,
-      "title": "MSI Force GC30V2 White Wireless Gaming Controller",
-      "brand": "MSI",
-      "isKnownBrand": true,
-      "category": "mandos",
-      "categoryLabel": "Mandos / Controles",
-      "platforms": [
-        "pc"
-      ],
-      "price": 15,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B09FDCBW6W",
-      "dealUrl": "https://slickdeals.net/f/20566575-msi-force-gc30v2-white-wireless-gaming-controller-15-00?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=MSI%20Force%20GC30V2%20White%20Wireless%20Gaming%20Controller%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/23017866.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": false,
-      "prime": true,
-      "wireless": true,
-      "rgb": false,
-      "snippet": "Micro Center via Amazon [amazon.com] has *MSI Force GC30V2 White Wireless Gaming Controller* for *$15.00*. *Shipping is free* w/ Prime or on $35+ orders. That's about the",
-      "publishedAt": "2026-12-21T08:49:45.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "amz-B0BQK9QGF7",
       "asin": "B0BQK9QGF7",
       "hasDirectAsin": true,
@@ -1162,6 +1123,45 @@
       "rgb": false,
       "snippet": "ORICO Direct US Store via Amazon [amazon.com] has for *Prime Members*: *ORICO Magnetic M.2 NVMe SSD Enclosure w/ PD 100W Charging Port & 10Gbps Transfer (AP42P)* on sale ",
       "publishedAt": "2027-01-01T10:03:19.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "amz-B0GWFPVFZ4",
+      "asin": "B0GWFPVFZ4",
+      "hasDirectAsin": true,
+      "title": "Nickelodeon Extreme Tennis: Next! (Nintendo Switch)",
+      "brand": "Nintendo",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "switch"
+      ],
+      "price": 16.99,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0GWFPVFZ4",
+      "dealUrl": "https://slickdeals.net/f/20617482-nickelodeon-extreme-tennis-next-nintendo-switch-16-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Nickelodeon%20Extreme%20Tennis%3A%20Next!%20(Nintendo%20Switch)%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/23150919.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": false,
+      "prime": true,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Amazon [amazon.com] has *Nickelodeon Extreme Tennis: Next! (Nintendo Switch)* for *$16.99*. *Shipping is free* w/ Prime or on $35+ orders. That's about the same price as ",
+      "publishedAt": "2027-01-01T20:56:44.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -1751,45 +1751,6 @@
       "publishedAt": "2026-12-29T17:57:48.000Z",
       "sources": [
         "DealNews"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "amz-B0BB13V163",
-      "asin": "B0BB13V163",
-      "hasDirectAsin": true,
-      "title": "$20 AMAZON Sonic Frontiers - Nintendo Switch",
-      "brand": "Nintendo",
-      "isKnownBrand": true,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "switch"
-      ],
-      "price": 20,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0BB13V163",
-      "dealUrl": "https://slickdeals.net/f/20603841-20-amazon-sonic-frontiers-nintendo-switch?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Sonic%20Frontiers%20-%20Nintendo%20Switch%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/1/3/2/7/8/1/1/300x300/23126913.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": false,
-      "prime": false,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "https://www.amazon.com/Sonic-Fron...V163/?_enc https://www.amazon.com/Sonic-Fron...V163/?_enc",
-      "publishedAt": "2026-12-29T15:16:21.000Z",
-      "sources": [
-        "Slickdeals"
       ],
       "curatorPick": false
     },
@@ -2492,45 +2453,6 @@
       "publishedAt": "2026-12-30T16:42:21.000Z",
       "sources": [
         "Slickdeals",
-        "DealNews"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "dealnews-c8kodl",
-      "asin": null,
-      "hasDirectAsin": false,
-      "title": "PJ Masks Power Heroes: Mighty Alliance Xbox Game",
-      "brand": "Xbox",
-      "isKnownBrand": true,
-      "category": "consolas",
-      "categoryLabel": "Consolas y Juegos",
-      "platforms": [
-        "xbox"
-      ],
-      "price": 26.23,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/s?k=PJ%20Masks%20Power%20Heroes%3A%20Mighty%20Alliance%20Xbox%20Game&s=price-asc-rank",
-      "dealUrl": "https://www.dealnews.com/s313/Amazon/22554366.html?iref=rss-c191",
-      "couponSearchUrl": "https://www.amazon.com/s?k=PJ%20Masks%20Power%20Heroes%3A%20Mighty%20Alliance%20Xbox%20Game%20coupon",
-      "image": "https://d.dlnws.com/64599/1798749967-draftworks_img_vqj0b6rint6v7hgafpo.jpeg?h=250&w=184",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": true,
-      "wireless": false,
-      "rgb": false,
-      "snippet": "Update: The price has dropped to $26.23 since this was originally published. Young PJ Masks fans will get the most out of this one, especially kids who already know the c",
-      "publishedAt": "2026-12-31T20:46:17.000Z",
-      "sources": [
         "DealNews"
       ],
       "curatorPick": false
@@ -4300,6 +4222,46 @@
       "curatorPick": false
     },
     {
+      "id": "amz-B0DR8S2DQY",
+      "asin": "B0DR8S2DQY",
+      "hasDirectAsin": true,
+      "title": "[Prime] 8Bitdo Ultimate 2 Wireless Controller for PC, Apple, Steam & Android, White",
+      "brand": "8BitDo",
+      "isKnownBrand": true,
+      "category": "mandos",
+      "categoryLabel": "Mandos / Controles",
+      "platforms": [
+        "pc"
+      ],
+      "price": 43.49,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0DR8S2DQY",
+      "dealUrl": "https://slickdeals.net/f/20514666-43-49-prime-8bitdo-ultimate-2-wireless-controller-for-pc-apple-steam-android-white-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=%5BPrime%5D%208Bitdo%20Ultimate%202%20Wireless%20Controller%20for%20PC%2C%20Apple%2C%20coupon",
+      "image": "https://static.slickdealscdn.com/attachment/2/9/8/1/5/7/1/1/300x300/22887657.thumb",
+      "coupon": {
+        "hasCoupon": true,
+        "type": "clip",
+        "code": null,
+        "label": "Cupón en página",
+        "instructions": "Activa la casilla del cupón en la página del producto en Amazon."
+      },
+      "freeShipping": true,
+      "prime": true,
+      "wireless": true,
+      "rgb": false,
+      "snippet": "Amazon.com has 8Bitdo Ultimate 2 Wireless Controller for PC, Apple, Steam & Android, White, TMR Joysticks, Hall/Tactile Triggers, 8Speed 2.4G, 1000Hz Polling Rate, Motion",
+      "publishedAt": "2026-12-11T11:00:51.000Z",
+      "sources": [
+        "Slickdeals",
+        "DealNews"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "amz-B0GTYV7BG5",
       "asin": "B0GTYV7BG5",
       "hasDirectAsin": true,
@@ -4333,45 +4295,6 @@
       "rgb": false,
       "snippet": "Amazon.com has 8Bitdo Ultimate 2 Wireless Controller for PC, Apple, Steam & Android, White | TMR Joysticks, Hall/Tactile Triggers, 8Speed 2.4G, 1000Hz Polling Rate, Motio",
       "publishedAt": "2026-12-20T08:35:54.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "amz-B0DR8S2DQY",
-      "asin": "B0DR8S2DQY",
-      "hasDirectAsin": true,
-      "title": "[Prime] 8Bitdo Ultimate 2 Wireless Controller for PC, Apple, Steam & Android, White",
-      "brand": "8BitDo",
-      "isKnownBrand": true,
-      "category": "mandos",
-      "categoryLabel": "Mandos / Controles",
-      "platforms": [
-        "pc"
-      ],
-      "price": 43.49,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0DR8S2DQY",
-      "dealUrl": "https://slickdeals.net/f/20514666-43-49-prime-8bitdo-ultimate-2-wireless-controller-for-pc-apple-steam-android-white-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=%5BPrime%5D%208Bitdo%20Ultimate%202%20Wireless%20Controller%20for%20PC%2C%20Apple%2C%20coupon",
-      "image": "https://static.slickdealscdn.com/attachment/2/9/8/1/5/7/1/1/300x300/22887657.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": false,
-      "prime": true,
-      "wireless": true,
-      "rgb": false,
-      "snippet": "Amazon.com has 8Bitdo Ultimate 2 Wireless Controller for PC, Apple, Steam & Android, White, TMR Joysticks, Hall/Tactile Triggers, 8Speed 2.4G, 1000Hz Polling Rate, Motion",
-      "publishedAt": "2026-12-11T11:00:51.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -4924,6 +4847,45 @@
       "publishedAt": "2026-12-28T03:19:56.000Z",
       "sources": [
         "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "dealnews-a6ja9z",
+      "asin": null,
+      "hasDirectAsin": false,
+      "title": "Frostpunk 2 Whiteout Edition Xbox Series X",
+      "brand": "Xbox",
+      "isKnownBrand": true,
+      "category": "consolas",
+      "categoryLabel": "Consolas y Juegos",
+      "platforms": [
+        "xbox"
+      ],
+      "price": 58.51,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/s?k=Frostpunk%202%20Whiteout%20Edition%20Xbox%20Series%20X&s=price-asc-rank",
+      "dealUrl": "https://www.dealnews.com/s313/Amazon/22557442.html?iref=rss-c191",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Frostpunk%202%20Whiteout%20Edition%20Xbox%20Series%20X%20coupon",
+      "image": "https://d.dlnws.com/64599/1798839051-draftworks_img_r5l9b583es9jbjakoil.jpeg?h=250&w=197",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": false,
+      "wireless": false,
+      "rgb": false,
+      "snippet": "Strategy and survival fans will find plenty to dig into here, as this edition packs in the season pass and bonus content for those who want the full city-building experie",
+      "publishedAt": "2027-01-01T21:31:02.000Z",
+      "sources": [
+        "DealNews"
       ],
       "curatorPick": false
     },
